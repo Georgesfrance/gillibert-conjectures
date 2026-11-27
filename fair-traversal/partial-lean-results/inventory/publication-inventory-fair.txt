@@ -1,0 +1,105 @@
+LOCAL PUBLICATION INVENTORY: Fair Traversal remains OPEN.
+Identity: Georges Gillibert @Georgesfrance.
+Parent published PLAN note61784. This agent performed no public action. Source archive not claimed published.
+
+GillibertFairTraversal.fair_cubic_cliqueTruncation_of_traceable_arc_transitive
+  ArcTransitiveTriangleFairness.lean:31 SHA256 db6206bef0106234681bb9e649168de40ae8020fb12e7707abf1c460f3c9af22
+  axioms: propext, Classical.choice, Quot.sound
+  log: arc-triangle-fairness-check.log
+  Finite simple cubic base H; finite group representation into Aut(H), transitive on base darts; an ACTUAL Hamiltonian path of cliqueTruncation(H). Concludes exact Fair(cliqueTruncation(H)). Does not establish traceability.
+
+GillibertFairTraversal.fair_cubic_cliqueTruncation_iff_traceable_arc_transitive
+  ArcTransitiveTriangleFairness.lean:43 SHA256 db6206bef0106234681bb9e649168de40ae8020fb12e7707abf1c460f3c9af22
+  axioms: propext, Classical.choice, Quot.sound
+  log: arc-triangle-fairness-check.log
+  Same finite cubic base and finite arc-transitive base action. Exact equivalence Fair(T(H)) iff T(H) has a Hamiltonian path; it does not assert either property for every such graph.
+
+GillibertFairTraversal.fair_lineGraph_of_regular_bipartite_eulerian_pair_transitive
+  EulerLineGraphBaseFairness.lean:72 SHA256 373c341ed78d61beb85abc7aed9b7635c7c4eee048fa7311a133271edc10bf76
+  axioms: propext, Classical.choice, Quot.sound
+  log: euler-line-base-fairness-check.log
+  Finite simple regular bipartite base B, specified side A, degree d>=2; finite base automorphism action preserving A and transitive on unordered incident edge pairs separately on A and its complement; ACTUAL nonempty closed Eulerian walk p. Concludes exact Fair(B.lineGraph). Euler-tour existence is an input, not formally derived from even regular degree and connectivity.
+
+GillibertFairTraversal.fair_cliqueTruncation_implies_hasHamiltonianPath
+  TruncationReduction.lean:487 SHA256 54428e5864578c92263714f3fb1a44e10e96392b13a4722bfbfaeac3f440ab8f
+  axioms: propext, Classical.choice, Quot.sound
+  log: reduction-check.log
+  Every finite simple d-regular base H with d>0: Fair(cliqueTruncation(H)) implies an actual Hamiltonian path of H. No symmetry or transitivity assumed.
+
+GillibertFairTraversal.traceable_cubic_cliqueTruncation_implies_hasHamiltonianPath
+  CubicTruncationTraceability.lean:10 SHA256 3c833d16822401d785e41372178bf592b40ceb0143a2c775f5f22f1ff001acfb
+  axioms: propext, Classical.choice, Quot.sound
+  log: cubic-traceability-check.log
+  Finite simple cubic H; actual Hamiltonian path in cliqueTruncation(H) implies actual Hamiltonian path in H, without Fair or transitivity assumptions.
+
+GillibertFairTraversal.fair_of_balanced_two_orbit_paths
+  TwoOrbitWalkFairness.lean:10 SHA256 c6316b4a7965d849ac29d147c40f5dff60e351d60ee65d579f030a99fb3e9584
+  axioms: propext, Classical.choice, Quot.sound
+  log: two-orbit-walk-check.log
+  Finite graph and finite automorphism action; two nonempty invariant edge classes, each a genuine orbit under that action; two ACTUAL Hamiltonian paths, nonempty first seed-edge set, natural weight w, exact displayed class-cardinality balance identity. Concludes exact Fair(G). Does not supply paths or the balance.
+
+GillibertFairTraversal.fair_of_two_natural_weighted_families
+  NaturalWeightedFairFamily.lean:9 SHA256 f5f5b88d2768eec1dcb60dcb1221e8a497642540cc675ba1610dad68167be69c
+  axioms: propext, Classical.choice, Quot.sound
+  log: natural-weighted-fair-family-check.log
+  Two finite nonempty indexed ACTUAL Hamiltonian-path families, natural multiplicities c0>0,c1>=0 and positive integer k; every graph edge has weighted total coverage exactly k. Concludes exact Fair(G). This generic theorem does NOT certify the concrete 6250-vertex data in Lean.
+
+GillibertFairTraversal.C5Saturated.saturatedFactor_spec
+  C5SaturatedFactor.lean:187 SHA256 a8e3072a578b42d00071fa87fd4c677031d53f0570c77aadf67b8aa60c9d8498
+  axioms: propext, Classical.choice, Quot.sound
+  log: c5-saturated-factor-check.log
+  Finite blocks B times Fin 5; external map tau involutive, crossing blocks, and preserving the zero-port set. Constructs a spanning degree-2 subgraph of the C5/M ambient graph with exactly 2|B| external edges. No bound on its number of cycles and no Hamiltonian-path conclusion.
+
+GillibertFairTraversal.C5TwoDefect.twoDefectFactor_spec
+  C5TwoDefectFactor.lean:161 SHA256 466d77bfd37fc7c178e0a7eda8f6bbdc192553cfcd2c0340d90fbf9cfc94d8b4
+  axioms: propext, Classical.choice, Quot.sound
+  log: c5-two-defect-factor-check.log
+  Finite blocks B, D subset B with |D|=2; external tau involutive and crossing blocks, preserving active(D,(b,i)) iff b in D or i!=0. Subgraph has degree1 exactly at the two zero ports of D, degree2 elsewhere, and 2|B|+1 external edges. CONNECTIVITY NOT PROVED.
+
+GillibertFairTraversal.C5EndpointAbsorption.endpoint_cycle_absorption
+  C5EndpointCycleAbsorption.lean:59 SHA256 d79a8719ff99cb9b547df783be41bc6feddf09032d4a3f404a21b317462f2a7b
+  axioms: propext, Quot.sound
+  log: c5-endpoint-cycle-absorption-check.log
+  Actual path p and genuine cycle cons(hvw,q) with disjoint supports; actual endpoint chord hav; removed and added edges internal to the color blocks. Constructs an actual simple path on their exact support union, preserving the total external-edge count. Does not force this incidence.
+
+GillibertFairTraversal.C5DefectTransportActual.defect_transport_actual
+  C5DefectTransportActual.lean:20 SHA256 3100c29443d7820d4bcce34d08141ff539b22d3353f0c8cec1d97be99c1f5b56
+  axioms: propext, Classical.choice, Quot.sound
+  log: c5-defect-transport-actual-check.log
+  Globally ordered actual source path A.M.B and actual disjoint cycle F.C.F.D, plus displayed chords. Constructs reverse(B).F.A.F.reverse(D).M.C with exact support union and unchanged external-edge total. Required source order/chords are inputs, not consequences of VT.
+
+GillibertFairTraversal.C5EndpointRestoration.matching_restoration_inside_path
+  C5EndpointMatchingRestoration.lean:20 SHA256 21f272d044db54fb0bd5b31cc2fb52a45aa44e94945aeebef8966985243e84b9
+  axioms: propext, Classical.choice, Quot.sound
+  log: c5-endpoint-matching-restoration-check.log
+  Actual path supplied as q.append(cons huf r); its incoming edge at the displayed interior vertex is F and the new endpoint chord is M. Genuine rotation preserves the path support and increases M count by1. Oriented split is an explicit input.
+
+GillibertFairTraversal.C5EndpointRestoration.matching_restoration_other_cycle
+  C5EndpointMatchingRestoration.lean:40 SHA256 21f272d044db54fb0bd5b31cc2fb52a45aa44e94945aeebef8966985243e84b9
+  axioms: propext, Classical.choice, Quot.sound
+  log: c5-endpoint-matching-restoration-check.log
+  Actual path and disjoint genuine cycle; remove an F cycle edge and add an M endpoint chord. Constructs simple path on exact support union, increasing total M count by1.
+
+GillibertFairTraversal.C5EndpointRestoration.rotate_then_absorb
+  C5EndpointMatchingRestoration.lean:60 SHA256 21f272d044db54fb0bd5b31cc2fb52a45aa44e94945aeebef8966985243e84b9
+  axioms: propext, Classical.choice, Quot.sound
+  log: c5-endpoint-matching-restoration-check.log
+  Actual oriented source path and disjoint cycle; initial F rotation removes an M edge, then an F chord absorbs the cycle while removing F. Constructs path on exact union with M deficit exactly1. Does not itself prove restoration or global propagation.
+
+GillibertFairTraversal.C5InteriorRestorationExtraction.matching_restoration_at_visited_vertex
+  C5InteriorRestorationExtraction.lean:25 SHA256 9d0708bc651195981b915fd9a9e63bd2cc0b465981572509e20ee16021f50a82
+  axioms: propext, Classical.choice, Quot.sound
+  log: c5-interior-restoration-extraction-check.log
+  Actual simple path p, visited vertex f, actual M chord from initial endpoint to f, and all selected incident edges at f internal. Extracts the oriented split and constructs a same-support actual path with M+1. No unproved split assumption remains.
+
+GillibertFairTraversal.C5AdjacentMixedStandalone.adjacent_mixed_absorption
+  C5AdjacentMixedStandalone.lean:94 SHA256 7114d9f7095e2bd36582621272e27cbd588cb0b42126d0b6422dc1d3640d455c
+  axioms: propext, Classical.choice, Quot.sound
+  log: c5-adjacent-mixed-standalone-check.log
+  Actual path b-d-h-R and disjoint actual cycle x-y-q, with actual chords b-x and y-h; all displayed local edges internal. Constructs d-b-x-reverse(q)-y-h-R, proves IsPath, exact full support union and unchanged external-edge total. Imports only SimpleGraph.Paths and Tauto. Local crossingCount has exactly the old definition body; the old/new equality bridge was not imported or separately compiled.
+
+GillibertFairTraversal.C5Augmentation.three_edge_augmentation
+  C5ThreeEdgeAugmentation.lean:64 SHA256 47970d6398b1d14f28c715aa6adb0d714399c53ccffdbd32091709750095f3e2
+  axioms: propext, Quot.sound
+  log: c5-three-edge-augmentation-check.log
+  Actual Hamiltonian path with four explicitly ordered segments and three displayed replacement chords, with specified F/M types. Constructs actual Hamiltonian path with one fewer M edge. Does not show that VT or global optimality forces this configuration.

@@ -1,0 +1,6 @@
+'GillibertFairTraversal.traceable_cubic_cliqueTruncation_implies_hasHamiltonianPath' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.traceable_cubic_cliqueTruncation_has_minimal_transition_path' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

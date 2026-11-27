@@ -1,0 +1,4 @@
+'GillibertFairTraversal.C5Saturated.saturatedFactor_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.C5Saturated.keptMatching_card_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.C5Saturated.saturatedFactor_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.C5Saturated.omittedBlockMate_involutive' depends on axioms: [propext]

@@ -1,0 +1,500 @@
+{
+  "title": "Fair Traversal partial Lean research archive",
+  "prepared_date": "2026-11-28",
+  "identity": "Georges Gillibert",
+  "github_login": "Georgesfrance",
+  "full_catalogue_resolution": false,
+  "publication_performed_by_this_agent": false,
+  "public_source_url": null,
+  "theorem_count": 17,
+  "local_module_count": 34,
+  "toolchain": "leanprover/lean4:v4.33.1",
+  "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "root_modules": [
+    "ArcTransitiveTriangleFairness.lean",
+    "C5AdjacentMixedStandalone.lean",
+    "C5DefectTransportActual.lean",
+    "C5EndpointCycleAbsorption.lean",
+    "C5EndpointMatchingRestoration.lean",
+    "C5InteriorRestorationExtraction.lean",
+    "C5SaturatedFactor.lean",
+    "C5ThreeEdgeAugmentation.lean",
+    "C5TwoDefectFactor.lean",
+    "CubicTruncationTraceability.lean",
+    "EulerLineGraphBaseFairness.lean",
+    "NaturalWeightedFairFamily.lean",
+    "TruncationReduction.lean",
+    "TwoOrbitWalkFairness.lean"
+  ],
+  "local_imports": {
+    "C5InteriorRestorationExtraction.lean": [
+      "C5EndpointMatchingRestoration"
+    ],
+    "C5EndpointMatchingRestoration.lean": [
+      "C5EndpointCycleAbsorption"
+    ],
+    "C5EndpointCycleAbsorption.lean": [
+      "TriangleTraceabilityRotation"
+    ],
+    "TriangleTraceabilityRotation.lean": [
+      "Mathlib"
+    ],
+    "TruncationReduction.lean": [
+      "Mathlib"
+    ],
+    "ArcTransitiveTriangleFairness.lean": [
+      "CliqueTruncationFairness",
+      "CliqueTruncationSymmetry",
+      "CubicArcPairTransitivity"
+    ],
+    "CubicArcPairTransitivity.lean": [
+      "CliqueTruncationAutomorphisms",
+      "TriangleTruncationInstantiation"
+    ],
+    "TriangleTruncationInstantiation.lean": [
+      "TruncationReduction",
+      "TriangleTraceabilityRotation",
+      "TriangleBlockIntervals"
+    ],
+    "TriangleBlockIntervals.lean": [
+      "Mathlib"
+    ],
+    "CliqueTruncationAutomorphisms.lean": [
+      "TruncationReduction"
+    ],
+    "CliqueTruncationSymmetry.lean": [
+      "CubicTruncationOrbitCounts",
+      "CliqueTruncationAutomorphisms"
+    ],
+    "CubicTruncationOrbitCounts.lean": [
+      "AutEdgeAction",
+      "CubicTruncationTwoPaths"
+    ],
+    "CubicTruncationTwoPaths.lean": [
+      "CubicTruncationTraceability"
+    ],
+    "CubicTruncationTraceability.lean": [
+      "TriangleTruncationInstantiation",
+      "TriangleBlockProjection"
+    ],
+    "TriangleBlockProjection.lean": [
+      "TruncationReduction",
+      "TriangleBlockIntervals"
+    ],
+    "AutEdgeAction.lean": [
+      "Mathlib"
+    ],
+    "CliqueTruncationFairness.lean": [
+      "TwoOrbitWalkFairness",
+      "CubicTruncationOrbitCounts"
+    ],
+    "TwoOrbitWalkFairness.lean": [
+      "TwoOrbitFairness",
+      "FiniteFairFamily",
+      "AutEdgeAction"
+    ],
+    "FiniteFairFamily.lean": [
+      "TruncationReduction"
+    ],
+    "TwoOrbitFairness.lean": [
+      "Symmetrization"
+    ],
+    "Symmetrization.lean": [
+      "Mathlib"
+    ],
+    "C5SaturatedFactor.lean": [
+      "Mathlib"
+    ],
+    "EulerLineGraphBaseFairness.lean": [
+      "EulerLineGraphFairness",
+      "LineGraphAutomorphisms",
+      "LineGraphStarClasses"
+    ],
+    "LineGraphStarClasses.lean": [
+      "LineGraphAutomorphisms"
+    ],
+    "LineGraphAutomorphisms.lean": [
+      "TruncationReduction"
+    ],
+    "EulerLineGraphFairness.lean": [
+      "EulerLineGraphCounts",
+      "TwoOrbitWalkFairness",
+      "CubicTruncationOrbitCounts"
+    ],
+    "EulerLineGraphCounts.lean": [
+      "EulerLineGraphWalk"
+    ],
+    "EulerLineGraphWalk.lean": [
+      "Mathlib"
+    ],
+    "C5ThreeEdgeAugmentation.lean": [
+      "TriangleTraceabilityRotation"
+    ],
+    "C5DefectTransportActual.lean": [
+      "C5DefectTransport"
+    ],
+    "C5DefectTransport.lean": [
+      "C5EndpointCycleAbsorption"
+    ],
+    "C5AdjacentMixedStandalone.lean": [
+      "Mathlib.Combinatorics.SimpleGraph.Paths",
+      "Mathlib.Tactic.Tauto"
+    ],
+    "C5TwoDefectFactor.lean": [
+      "C5SaturatedFactor"
+    ],
+    "NaturalWeightedFairFamily.lean": [
+      "FiniteFairFamily"
+    ]
+  },
+  "external_imports": [
+    "Mathlib",
+    "Mathlib.Combinatorics.SimpleGraph.Paths",
+    "Mathlib.Tactic.Tauto"
+  ],
+  "local_topological_compile_order": [
+    "Symmetrization.lean",
+    "TwoOrbitFairness.lean",
+    "TruncationReduction.lean",
+    "FiniteFairFamily.lean",
+    "AutEdgeAction.lean",
+    "TwoOrbitWalkFairness.lean",
+    "TriangleTraceabilityRotation.lean",
+    "TriangleBlockIntervals.lean",
+    "TriangleTruncationInstantiation.lean",
+    "TriangleBlockProjection.lean",
+    "CubicTruncationTraceability.lean",
+    "CubicTruncationTwoPaths.lean",
+    "CubicTruncationOrbitCounts.lean",
+    "CliqueTruncationFairness.lean",
+    "CliqueTruncationAutomorphisms.lean",
+    "CliqueTruncationSymmetry.lean",
+    "CubicArcPairTransitivity.lean",
+    "ArcTransitiveTriangleFairness.lean",
+    "C5AdjacentMixedStandalone.lean",
+    "C5EndpointCycleAbsorption.lean",
+    "C5DefectTransport.lean",
+    "C5DefectTransportActual.lean",
+    "C5EndpointMatchingRestoration.lean",
+    "C5InteriorRestorationExtraction.lean",
+    "C5SaturatedFactor.lean",
+    "C5ThreeEdgeAugmentation.lean",
+    "C5TwoDefectFactor.lean",
+    "EulerLineGraphWalk.lean",
+    "EulerLineGraphCounts.lean",
+    "EulerLineGraphFairness.lean",
+    "LineGraphAutomorphisms.lean",
+    "LineGraphStarClasses.lean",
+    "EulerLineGraphBaseFairness.lean",
+    "NaturalWeightedFairFamily.lean"
+  ],
+  "files": [
+    {
+      "path": "inventory/publication-inventory-fair.json",
+      "sha256": "82ec14385f6a1f9037ec23903e9c6fea23d0e00aec1c0578f717067b52232978",
+      "bytes": 34945
+    },
+    {
+      "path": "inventory/publication-inventory-fair.txt",
+      "sha256": "7a42090a39dc655639633506435094879c7aeaaafa878be8f1e48cabae2c66cc",
+      "bytes": 9248
+    },
+    {
+      "path": "inventory/publication-plan-fair.txt",
+      "sha256": "d30d52ec93a5ecef3fe3b0e860dc09bbc1023895d3e88c8ec006e810ae6ecc1e",
+      "bytes": 3158
+    },
+    {
+      "path": "lean/ArcTransitiveTriangleFairness.lean",
+      "sha256": "db6206bef0106234681bb9e649168de40ae8020fb12e7707abf1c460f3c9af22",
+      "bytes": 2943
+    },
+    {
+      "path": "lean/AutEdgeAction.lean",
+      "sha256": "2b1d124e8d4c7ad44c499378c372138bfaa234d8b0d2a12fa861e09ade5e1ca0",
+      "bytes": 2581
+    },
+    {
+      "path": "lean/C5AdjacentMixedStandalone.lean",
+      "sha256": "7114d9f7095e2bd36582621272e27cbd588cb0b42126d0b6422dc1d3640d455c",
+      "bytes": 5414
+    },
+    {
+      "path": "lean/C5DefectTransport.lean",
+      "sha256": "97b7e8ed164f228035d5af1cf6efc7404c672e96a54a1e1d7c3d764622e1285d",
+      "bytes": 5643
+    },
+    {
+      "path": "lean/C5DefectTransportActual.lean",
+      "sha256": "3100c29443d7820d4bcce34d08141ff539b22d3353f0c8cec1d97be99c1f5b56",
+      "bytes": 2338
+    },
+    {
+      "path": "lean/C5EndpointCycleAbsorption.lean",
+      "sha256": "d79a8719ff99cb9b547df783be41bc6feddf09032d4a3f404a21b317462f2a7b",
+      "bytes": 3185
+    },
+    {
+      "path": "lean/C5EndpointMatchingRestoration.lean",
+      "sha256": "21f272d044db54fb0bd5b31cc2fb52a45aa44e94945aeebef8966985243e84b9",
+      "bytes": 4530
+    },
+    {
+      "path": "lean/C5InteriorRestorationExtraction.lean",
+      "sha256": "9d0708bc651195981b915fd9a9e63bd2cc0b465981572509e20ee16021f50a82",
+      "bytes": 2175
+    },
+    {
+      "path": "lean/C5SaturatedFactor.lean",
+      "sha256": "a8e3072a578b42d00071fa87fd4c677031d53f0570c77aadf67b8aa60c9d8498",
+      "bytes": 8256
+    },
+    {
+      "path": "lean/C5ThreeEdgeAugmentation.lean",
+      "sha256": "47970d6398b1d14f28c715aa6adb0d714399c53ccffdbd32091709750095f3e2",
+      "bytes": 3945
+    },
+    {
+      "path": "lean/C5TwoDefectFactor.lean",
+      "sha256": "466d77bfd37fc7c178e0a7eda8f6bbdc192553cfcd2c0340d90fbf9cfc94d8b4",
+      "bytes": 7677
+    },
+    {
+      "path": "lean/CliqueTruncationAutomorphisms.lean",
+      "sha256": "f57829aa3472f2a16b74c1ae0dd68454ad493ab682835f0e7e3e554c4235663c",
+      "bytes": 1947
+    },
+    {
+      "path": "lean/CliqueTruncationFairness.lean",
+      "sha256": "3fe573ed1caa87504459327e3f2288cf3e28adf007e52b2d897c6ea7c8b259df",
+      "bytes": 1784
+    },
+    {
+      "path": "lean/CliqueTruncationSymmetry.lean",
+      "sha256": "8808c4226dab90892fb60fb09f99027c2ac6b08e224f800e8f9a925e65b236da",
+      "bytes": 3565
+    },
+    {
+      "path": "lean/CubicArcPairTransitivity.lean",
+      "sha256": "3018bd7b5a058ae0e2be5277fecccd2fcb0b52e99aea6bba92086afc007ddf99",
+      "bytes": 3765
+    },
+    {
+      "path": "lean/CubicTruncationOrbitCounts.lean",
+      "sha256": "a3d8730c3f3412387fb5d77df30f4bc14e796ee7b0d89d48f3bd5a56cba13188",
+      "bytes": 7399
+    },
+    {
+      "path": "lean/CubicTruncationTraceability.lean",
+      "sha256": "3c833d16822401d785e41372178bf592b40ceb0143a2c775f5f22f1ff001acfb",
+      "bytes": 2640
+    },
+    {
+      "path": "lean/CubicTruncationTwoPaths.lean",
+      "sha256": "e197f719b8da284e9f96d1ffc9a3268ea1e6ca6703badcf3ca80cb6b2039981a",
+      "bytes": 6469
+    },
+    {
+      "path": "lean/EulerLineGraphBaseFairness.lean",
+      "sha256": "373c341ed78d61beb85abc7aed9b7635c7c4eee048fa7311a133271edc10bf76",
+      "bytes": 5358
+    },
+    {
+      "path": "lean/EulerLineGraphCounts.lean",
+      "sha256": "cf00a33db07123c301a0d4c7b9d75491d561596d001e54ba90a347b32d6e6713",
+      "bytes": 5547
+    },
+    {
+      "path": "lean/EulerLineGraphFairness.lean",
+      "sha256": "f2dce33587670d956da9ef07dd0e907f8f7ee22c511c7813ca14c634fd805fa8",
+      "bytes": 5985
+    },
+    {
+      "path": "lean/EulerLineGraphWalk.lean",
+      "sha256": "7e2d597c67f611a258fe188060363b3a5e0fe4be224ede7f74eca1bd9978d448",
+      "bytes": 3829
+    },
+    {
+      "path": "lean/FiniteFairFamily.lean",
+      "sha256": "01920d4810e193db2fe22f9b056b5f2974aa2432c431930a852f960ca1aa716e",
+      "bytes": 2933
+    },
+    {
+      "path": "lean/LineGraphAutomorphisms.lean",
+      "sha256": "6e9c2e3f3661634c39f8a3867612ec93ba849489ea4061d2fe5e495616d91030",
+      "bytes": 1264
+    },
+    {
+      "path": "lean/LineGraphStarClasses.lean",
+      "sha256": "a8373d145ed50275bbafd11494718c3d02ee323ac3a52189d24414601cee4294",
+      "bytes": 8167
+    },
+    {
+      "path": "lean/NaturalWeightedFairFamily.lean",
+      "sha256": "f5f5b88d2768eec1dcb60dcb1221e8a497642540cc675ba1610dad68167be69c",
+      "bytes": 2497
+    },
+    {
+      "path": "lean/Symmetrization.lean",
+      "sha256": "eae1a56b89fe3b94658e6b0f40baa46e83a17a597fe2eb5e49f301fa4a4950ce",
+      "bytes": 3084
+    },
+    {
+      "path": "lean/TriangleBlockIntervals.lean",
+      "sha256": "10c07b2a3b19ca328f142f36a1a24b0309838454cc041c1db2091331d5299699",
+      "bytes": 2889
+    },
+    {
+      "path": "lean/TriangleBlockProjection.lean",
+      "sha256": "25fe83c30ffe9965e61e44b4be8d180776596ee1e94ada25985b3b77dfd94f4d",
+      "bytes": 2853
+    },
+    {
+      "path": "lean/TriangleTraceabilityRotation.lean",
+      "sha256": "bbcd745276f977caf8ef11de8cb3a5ff07ab004246f9d8d887c6ded1689230dd",
+      "bytes": 10087
+    },
+    {
+      "path": "lean/TriangleTruncationInstantiation.lean",
+      "sha256": "6a73275d6e60ed770a6b0d48fa94b714d18ae169a232e431adfaa9e769ea9c5a",
+      "bytes": 4546
+    },
+    {
+      "path": "lean/TruncationReduction.lean",
+      "sha256": "54428e5864578c92263714f3fb1a44e10e96392b13a4722bfbfaeac3f440ab8f",
+      "bytes": 20277
+    },
+    {
+      "path": "lean/TwoOrbitFairness.lean",
+      "sha256": "8b40002390fec6fe6545981ba0d1796ceb664186021726483a55c0bc72d0d2d7",
+      "bytes": 5041
+    },
+    {
+      "path": "lean/TwoOrbitWalkFairness.lean",
+      "sha256": "c6316b4a7965d849ac29d147c40f5dff60e351d60ee65d579f030a99fb3e9584",
+      "bytes": 2198
+    },
+    {
+      "path": "logs/arc-triangle-fairness-check.log",
+      "sha256": "6e9de7d41748b6f97921ab112d763fad0c4e3128f5d0b58f606ae088892088f8",
+      "bytes": 428
+    },
+    {
+      "path": "logs/c5-adjacent-mixed-standalone-check.log",
+      "sha256": "856ce7e6f7ae37cd6164f600d4c0d290c1fb6f72f8dbcc6da2636921858c0089",
+      "bytes": 138
+    },
+    {
+      "path": "logs/c5-defect-transport-actual-check.log",
+      "sha256": "8d3b90235370d4444b38c09bb8c5c89dbf4cca4b88c54e88a827293563856e6e",
+      "bytes": 134
+    },
+    {
+      "path": "logs/c5-endpoint-cycle-absorption-check.log",
+      "sha256": "3e1f42fddf821b7835b30366c5b84ad515b7d9b3d63704bf45a1bb1dcfc5cb76",
+      "bytes": 113
+    },
+    {
+      "path": "logs/c5-endpoint-matching-restoration-check.log",
+      "sha256": "7f5949948a361cb2ef75a4c712df33abb2844cee93682949f1e00d2c287204af",
+      "bytes": 409
+    },
+    {
+      "path": "logs/c5-interior-restoration-extraction-check.log",
+      "sha256": "7468ccd1487f41e84f05811a04807992f34ec1db72a846eaaf45983eeb29b334",
+      "bytes": 300
+    },
+    {
+      "path": "logs/c5-saturated-factor-check.log",
+      "sha256": "57df87400628c160652b3737f888fd198ae0bf49d4468b9756c6362a70852339",
+      "bytes": 450
+    },
+    {
+      "path": "logs/c5-three-edge-augmentation-check.log",
+      "sha256": "9b4c02daf6a48e7ec2a13456206ed436e4ccc31665e3d9c082b6fa6608837720",
+      "bytes": 105
+    },
+    {
+      "path": "logs/c5-two-defect-factor-check.log",
+      "sha256": "72c05c1369d4041d1cc5f5d717cbeda18f699d92669ac85697a39c4211f02cc7",
+      "bytes": 356
+    },
+    {
+      "path": "logs/cubic-traceability-check.log",
+      "sha256": "9a04e8ccd11a80711126d8e22c67b85b015d201b6a1f6f3b9af43d17d0c19ebd",
+      "bytes": 293
+    },
+    {
+      "path": "logs/euler-line-base-fairness-check.log",
+      "sha256": "40a929e1083ee14abd16dbab31e63d63a2fc28ed54d778944efbae73e34cae6e",
+      "bytes": 367
+    },
+    {
+      "path": "logs/natural-weighted-fair-family-check.log",
+      "sha256": "44af069cb4c4ad208479a8ef826c135c6c711d86c43eb473c29705c4e21e545c",
+      "bytes": 124
+    },
+    {
+      "path": "logs/reduction-check.log",
+      "sha256": "2f0e7e5d049e442719d45fcb9a14dadddf0d96019e09e5d6edb1a6063553163d",
+      "bytes": 2709
+    },
+    {
+      "path": "logs/two-orbit-walk-check.log",
+      "sha256": "58f6b9cb90dda902d7807d7da3bed8c43f6f09835f945596d0e13dc342452492",
+      "bytes": 117
+    },
+    {
+      "path": "README.md",
+      "sha256": "2c70a49738c4f76d0a6b7c3666d2714f32d089a17a830c8d5864e12278cce7d0",
+      "bytes": 3650
+    },
+    {
+      "path": "reviews/ADJACENT-MIXED-STANDALONE-ROOT-REVIEW.txt",
+      "sha256": "9116575f549af81089cd8e230376971b84350bc6260dd1397f681873ea8378ee",
+      "bytes": 1658
+    },
+    {
+      "path": "reviews/C5-ADJACENT-MIXED-STANDALONE-READOUT.txt",
+      "sha256": "3ee919a69b84a5d83ed1e71f1d2b4efae608d2bd99c7d188755bd186d6ec177a",
+      "bytes": 1916
+    },
+    {
+      "path": "reviews/C5-DEFECT-TRANSPORT-INDEPENDENT-ROOT-REVIEW.txt",
+      "sha256": "faeec4e354656fff61a3dc0b4bdc0d969b30da3d068cf449fc6d8b34a8336d4c",
+      "bytes": 1547
+    },
+    {
+      "path": "reviews/C5-ENDPOINT-ABSORPTION-INDEPENDENT-ROOT-REVIEW.txt",
+      "sha256": "b759f8409844c77082e11aa9db5764fc526c909ad26f49bcf0ea68cc47781c0f",
+      "bytes": 1085
+    },
+    {
+      "path": "reviews/C5-SATURATED-FACTOR-INDEPENDENT-ROOT-REVIEW.txt",
+      "sha256": "8a368038e9302eef09a30e9d8db2b848b87b81f04e6c04deebc5bb97b10f7cf8",
+      "bytes": 1134
+    },
+    {
+      "path": "reviews/C5-TWO-DEFECT-INDEPENDENT-ROOT-REVIEW.txt",
+      "sha256": "20fbe1339af2f3620b98db10397786e2b496c86afa95fe5ee6990faae1885457",
+      "bytes": 1538
+    },
+    {
+      "path": "reviews/CHECKPOINT-CONDITIONAL-FAIR.txt",
+      "sha256": "fe5fdb5a274d2e2685fb4b8154219c0972706aad82878c349d81f61d08716933",
+      "bytes": 5271
+    },
+    {
+      "path": "reviews/CHECKPOINT-EULER-LINE-BASE-FAIRNESS.txt",
+      "sha256": "c7f1a7da09dfe72eb226aa71ea5694e44fa194a746641c78f8af2cb87a3185c8",
+      "bytes": 3881
+    },
+    {
+      "path": "reviews/CHECKPOINT-TRIANGLE-TRACEABILITY.txt",
+      "sha256": "9d7f6e66cc319461b7b24cd1e3ebe151c2121907a881e888696886c897e3a20b",
+      "bytes": 4305
+    }
+  ],
+  "scope": "17 previously compiled partial theorems; no full catalogue proof/counterexample; no new build during packaging."
+}

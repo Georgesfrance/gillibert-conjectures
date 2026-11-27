@@ -1,0 +1,407 @@
+{
+  "problem": "gillibert-fair-traversal",
+  "catalogue_target": "OMA.S_gillibert_fair_traversal.main",
+  "prepared_date": "2026-11-28",
+  "display_identity": "Georges Gillibert",
+  "github_login": "Georgesfrance",
+  "github_profile_url": "https://github.com/Georgesfrance",
+  "publication_status": "Identity confirmed. Parent published Fair PLAN note61784; this agent performed no push/POST. Source archive/public source URLs are not claimed published.",
+  "published_plan_note_id": 61784,
+  "full_catalogue_resolution": false,
+  "catalogue_status": "OPEN: no full proof or counterexample obtained.",
+  "novelty_claim": false,
+  "prior_work": {
+    "source_brief": "C:\\Projets C\\gillibert\\gillibert-fair-traversal-publication-brief.txt",
+    "archive": "https://github.com/lucasfreund2-cmd/open-math-agents/tree/895effb095a9e76d19ba4c4d76c7ebfe64263462/research/fair-traversal-2026-11-27",
+    "scope": "Brief records prior ordinary abelian/Dedekind arguments and4780 finite certificates. These are NOT new Lean results in this inventory; priority/novelty not claimed."
+  },
+  "verification_policy": "Theorem names and axioms parsed from preserved check logs; current frozen source/log SHA256 computed locally. No Lean build/network in this task. Historical logs may contain linter warnings, explicitly recorded.",
+  "entries": [
+    {
+      "theorem": "GillibertFairTraversal.fair_cubic_cliqueTruncation_of_traceable_arc_transitive",
+      "category": "conditional_family",
+      "full_catalogue_resolution": false,
+      "source_file": "ArcTransitiveTriangleFairness.lean",
+      "source_absolute_path": "C:\\Projets C\\gillibert\\fair-traversal\\ArcTransitiveTriangleFairness.lean",
+      "source_sha256": "db6206bef0106234681bb9e649168de40ae8020fb12e7707abf1c460f3c9af22",
+      "source_line": 31,
+      "source_signature": "theorem fair_cubic_cliqueTruncation_of_traceable_arc_transitive\n    {V Γ : Type} [Fintype V] [DecidableEq V] [Group Γ] [Fintype Γ]\n    (H : SimpleGraph V) [DecidableRel H.Adj]\n    (hreg : ∀ v, H.degree v = 3) (ρ : Γ →* (H ≃g H))\n    (harc : ∀ a b : H.Dart, ∃ g : Γ, dartAutomorphism H (ρ g) a = b)\n    (htrace : ∃ a b : H.Dart, ∃ p : (cliqueTruncation H).Walk a b, p.IsHamiltonian) :\n    Fair (cliqueTruncation H)",
+      "signature_note": "Exact source declaration; section variables and instances are supplied by the linked source module.",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_log": "arc-triangle-fairness-check.log",
+      "check_log_sha256": "6e9de7d41748b6f97921ab112d763fad0c4e3128f5d0b58f606ae088892088f8",
+      "warnings_in_check_log": false,
+      "scope_and_hypotheses": "Finite simple cubic base H; finite group representation into Aut(H), transitive on base darts; an ACTUAL Hamiltonian path of cliqueTruncation(H). Concludes exact Fair(cliqueTruncation(H)). Does not establish traceability.",
+      "public_source_url": null,
+      "verification": "Existing successful Lean check and session review; no recompilation performed for publication inventory."
+    },
+    {
+      "theorem": "GillibertFairTraversal.fair_cubic_cliqueTruncation_iff_traceable_arc_transitive",
+      "category": "conditional_family",
+      "full_catalogue_resolution": false,
+      "source_file": "ArcTransitiveTriangleFairness.lean",
+      "source_absolute_path": "C:\\Projets C\\gillibert\\fair-traversal\\ArcTransitiveTriangleFairness.lean",
+      "source_sha256": "db6206bef0106234681bb9e649168de40ae8020fb12e7707abf1c460f3c9af22",
+      "source_line": 43,
+      "source_signature": "theorem fair_cubic_cliqueTruncation_iff_traceable_arc_transitive\n    {V Γ : Type} [Fintype V] [DecidableEq V] [Group Γ] [Fintype Γ]\n    (H : SimpleGraph V) [DecidableRel H.Adj]\n    (hreg : ∀ v, H.degree v = 3) (ρ : Γ →* (H ≃g H))\n    (harc : ∀ a b : H.Dart, ∃ g : Γ, dartAutomorphism H (ρ g) a = b) :\n    Fair (cliqueTruncation H) ↔\n      ∃ a b : H.Dart, ∃ p : (cliqueTruncation H).Walk a b, p.IsHamiltonian",
+      "signature_note": "Exact source declaration; section variables and instances are supplied by the linked source module.",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_log": "arc-triangle-fairness-check.log",
+      "check_log_sha256": "6e9de7d41748b6f97921ab112d763fad0c4e3128f5d0b58f606ae088892088f8",
+      "warnings_in_check_log": false,
+      "scope_and_hypotheses": "Same finite cubic base and finite arc-transitive base action. Exact equivalence Fair(T(H)) iff T(H) has a Hamiltonian path; it does not assert either property for every such graph.",
+      "public_source_url": null,
+      "verification": "Existing successful Lean check and session review; no recompilation performed for publication inventory."
+    },
+    {
+      "theorem": "GillibertFairTraversal.fair_lineGraph_of_regular_bipartite_eulerian_pair_transitive",
+      "category": "conditional_family",
+      "full_catalogue_resolution": false,
+      "source_file": "EulerLineGraphBaseFairness.lean",
+      "source_absolute_path": "C:\\Projets C\\gillibert\\fair-traversal\\EulerLineGraphBaseFairness.lean",
+      "source_sha256": "373c341ed78d61beb85abc7aed9b7635c7c4eee048fa7311a133271edc10bf76",
+      "source_line": 72,
+      "source_signature": "theorem fair_lineGraph_of_regular_bipartite_eulerian_pair_transitive\n    {Γ : Type} [Group Γ] [Fintype Γ]\n    (A : Set V)\n    (hcross : ∀ {u v}, B.Adj u v → (u ∈ A ↔ v ∉ A))\n    (d : ℕ) (hreg : ∀ u, B.degree u = d) (hd : 2 ≤ d)\n    (ρ : Γ →* (B ≃g B))\n    (hA : ∀ g u, ρ g u ∈ A ↔ u ∈ A)\n    (hpairA : StarPairTransitive B ρ A)\n    (hpairC : StarPairTransitive B ρ Aᶜ)\n    {a : V} (p : B.Walk a a) (hp : p.IsEulerian) (hpos : 0 < p.length) :\n    Fair B.lineGraph",
+      "signature_note": "Exact source declaration; section variables and instances are supplied by the linked source module.",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_log": "euler-line-base-fairness-check.log",
+      "check_log_sha256": "40a929e1083ee14abd16dbab31e63d63a2fc28ed54d778944efbae73e34cae6e",
+      "warnings_in_check_log": false,
+      "scope_and_hypotheses": "Finite simple regular bipartite base B, specified side A, degree d>=2; finite base automorphism action preserving A and transitive on unordered incident edge pairs separately on A and its complement; ACTUAL nonempty closed Eulerian walk p. Concludes exact Fair(B.lineGraph). Euler-tour existence is an input, not formally derived from even regular degree and connectivity.",
+      "public_source_url": null,
+      "verification": "Existing successful Lean check and session review; no recompilation performed for publication inventory."
+    },
+    {
+      "theorem": "GillibertFairTraversal.fair_cliqueTruncation_implies_hasHamiltonianPath",
+      "category": "structural_reduction",
+      "full_catalogue_resolution": false,
+      "source_file": "TruncationReduction.lean",
+      "source_absolute_path": "C:\\Projets C\\gillibert\\fair-traversal\\TruncationReduction.lean",
+      "source_sha256": "54428e5864578c92263714f3fb1a44e10e96392b13a4722bfbfaeac3f440ab8f",
+      "source_line": 487,
+      "source_signature": "theorem fair_cliqueTruncation_implies_hasHamiltonianPath\n    {V : Type} [Fintype V] [DecidableEq V]\n    (H : SimpleGraph V) [DecidableRel H.Adj] (d : ℕ) (hd : 0 < d)\n    (hreg : ∀ v : V, H.degree v = d)\n    (hfair : Fair (cliqueTruncation H)) :\n    ∃ a b : V, ∃ p : H.Walk a b, p.IsHamiltonian",
+      "signature_note": "Exact source declaration; section variables and instances are supplied by the linked source module.",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_log": "reduction-check.log",
+      "check_log_sha256": "2f0e7e5d049e442719d45fcb9a14dadddf0d96019e09e5d6edb1a6063553163d",
+      "warnings_in_check_log": true,
+      "scope_and_hypotheses": "Every finite simple d-regular base H with d>0: Fair(cliqueTruncation(H)) implies an actual Hamiltonian path of H. No symmetry or transitivity assumed.",
+      "public_source_url": null,
+      "verification": "Existing successful Lean check and session review; no recompilation performed for publication inventory."
+    },
+    {
+      "theorem": "GillibertFairTraversal.traceable_cubic_cliqueTruncation_implies_hasHamiltonianPath",
+      "category": "structural_reduction",
+      "full_catalogue_resolution": false,
+      "source_file": "CubicTruncationTraceability.lean",
+      "source_absolute_path": "C:\\Projets C\\gillibert\\fair-traversal\\CubicTruncationTraceability.lean",
+      "source_sha256": "3c833d16822401d785e41372178bf592b40ceb0143a2c775f5f22f1ff001acfb",
+      "source_line": 10,
+      "source_signature": "theorem traceable_cubic_cliqueTruncation_implies_hasHamiltonianPath\n    {V : Type} [Fintype V] [DecidableEq V]\n    (H : SimpleGraph V) [DecidableRel H.Adj]\n    (hreg : ∀ v : V, H.degree v = 3)\n    (htrace : ∃ a b : H.Dart, ∃ p : (cliqueTruncation H).Walk a b,\n      p.IsHamiltonian) :\n    ∃ a b : V, ∃ p : H.Walk a b, p.IsHamiltonian",
+      "signature_note": "Exact source declaration; section variables and instances are supplied by the linked source module.",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_log": "cubic-traceability-check.log",
+      "check_log_sha256": "9a04e8ccd11a80711126d8e22c67b85b015d201b6a1f6f3b9af43d17d0c19ebd",
+      "warnings_in_check_log": false,
+      "scope_and_hypotheses": "Finite simple cubic H; actual Hamiltonian path in cliqueTruncation(H) implies actual Hamiltonian path in H, without Fair or transitivity assumptions.",
+      "public_source_url": null,
+      "verification": "Existing successful Lean check and session review; no recompilation performed for publication inventory."
+    },
+    {
+      "theorem": "GillibertFairTraversal.fair_of_balanced_two_orbit_paths",
+      "category": "generic_fair_criterion",
+      "full_catalogue_resolution": false,
+      "source_file": "TwoOrbitWalkFairness.lean",
+      "source_absolute_path": "C:\\Projets C\\gillibert\\fair-traversal\\TwoOrbitWalkFairness.lean",
+      "source_sha256": "c6316b4a7965d849ac29d147c40f5dff60e351d60ee65d579f030a99fb3e9584",
+      "source_line": 10,
+      "source_signature": "theorem fair_of_balanced_two_orbit_paths\n    {W Γ : Type} [Fintype W] [DecidableEq W] [Group Γ] [Fintype Γ]\n    (G : SimpleGraph W) [DecidableRel G.Adj]\n    (ρ : Γ →* (G ≃g G)) (F : Finset G.edgeSet)\n    {a₀ b₀ a₁ b₁ : W} (p₀ : G.Walk a₀ b₀) (p₁ : G.Walk a₁ b₁)\n    (hp₀ : p₀.IsHamiltonian) (hp₁ : p₁.IsHamiltonian) (w : ℕ)\n    (hF : F.Nonempty) (hC : Fᶜ.Nonempty) (hS : (walkSeedEdges G p₀).Nonempty)\n    (hstable : ∀ (g : Γ) e, (ρ g).mapEdgeSet e ∈ F ↔ e ∈ F)\n    (htransF : ∀ x ∈ F, ∀ y ∈ F, ∃ g : Γ, (ρ g).mapEdgeSet x = y)\n    (htransC : ∀ x ∈ Fᶜ, ∀ y ∈ Fᶜ, ∃ g : Γ, (ρ g).mapEdgeSet x = y)\n    (hbalance : Fᶜ.card * (((walkSeedEdges G p₀) ∩ F).card +\n        w * ((walkSeedEdges G p₁) ∩ F).card) =\n      F.card * (((walkSeedEdges G p₀) ∩ Fᶜ).card +\n        w * ((walkSeedEdges G p₁) ∩ Fᶜ).card)) :\n    Fair G",
+      "signature_note": "Exact source declaration; section variables and instances are supplied by the linked source module.",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_log": "two-orbit-walk-check.log",
+      "check_log_sha256": "58f6b9cb90dda902d7807d7da3bed8c43f6f09835f945596d0e13dc342452492",
+      "warnings_in_check_log": false,
+      "scope_and_hypotheses": "Finite graph and finite automorphism action; two nonempty invariant edge classes, each a genuine orbit under that action; two ACTUAL Hamiltonian paths, nonempty first seed-edge set, natural weight w, exact displayed class-cardinality balance identity. Concludes exact Fair(G). Does not supply paths or the balance.",
+      "public_source_url": null,
+      "verification": "Existing successful Lean check and session review; no recompilation performed for publication inventory."
+    },
+    {
+      "theorem": "GillibertFairTraversal.fair_of_two_natural_weighted_families",
+      "category": "generic_fair_criterion",
+      "full_catalogue_resolution": false,
+      "source_file": "NaturalWeightedFairFamily.lean",
+      "source_absolute_path": "C:\\Projets C\\gillibert\\fair-traversal\\NaturalWeightedFairFamily.lean",
+      "source_sha256": "f5f5b88d2768eec1dcb60dcb1221e8a497642540cc675ba1610dad68167be69c",
+      "source_line": 9,
+      "source_signature": "theorem fair_of_two_natural_weighted_families\n    {V J : Type} [Fintype V] [DecidableEq V] [Fintype J] [Nonempty J]\n    (G : SimpleGraph V) (a₀ b₀ a₁ b₁ : J → V)\n    (P₀ : ∀ j, G.Walk (a₀ j) (b₀ j)) (P₁ : ∀ j, G.Walk (a₁ j) (b₁ j))\n    (hP₀ : ∀ j, (P₀ j).IsHamiltonian) (hP₁ : ∀ j, (P₁ j).IsHamiltonian)\n    (c₀ c₁ k : ℕ) (hc₀ : 0 < c₀) (hk : 0 < k)\n    (hcov : ∀ e ∈ G.edgeSet,\n      c₀ * (Finset.univ.filter fun j : J => e ∈ (P₀ j).edges).card +\n      c₁ * (Finset.univ.filter fun j : J => e ∈ (P₁ j).edges).card = k) :\n    Fair G",
+      "signature_note": "Exact source declaration; section variables and instances are supplied by the linked source module.",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_log": "natural-weighted-fair-family-check.log",
+      "check_log_sha256": "44af069cb4c4ad208479a8ef826c135c6c711d86c43eb473c29705c4e21e545c",
+      "warnings_in_check_log": false,
+      "scope_and_hypotheses": "Two finite nonempty indexed ACTUAL Hamiltonian-path families, natural multiplicities c0>0,c1>=0 and positive integer k; every graph edge has weighted total coverage exactly k. Concludes exact Fair(G). This generic theorem does NOT certify the concrete 6250-vertex data in Lean.",
+      "public_source_url": null,
+      "verification": "Existing successful Lean check and session review; no recompilation performed for publication inventory."
+    },
+    {
+      "theorem": "GillibertFairTraversal.C5Saturated.saturatedFactor_spec",
+      "category": "C5_factor_construction",
+      "full_catalogue_resolution": false,
+      "source_file": "C5SaturatedFactor.lean",
+      "source_absolute_path": "C:\\Projets C\\gillibert\\fair-traversal\\C5SaturatedFactor.lean",
+      "source_sha256": "a8e3072a578b42d00071fa87fd4c677031d53f0570c77aadf67b8aa60c9d8498",
+      "source_line": 187,
+      "source_signature": "theorem saturatedFactor_spec :\n    saturatedFactor τ hinv hcross hzero ≤ ambientGraph τ hinv hcross ∧\n    (∀ x, (saturatedFactor τ hinv hcross hzero).degree x = 2) ∧\n    (saturatedFactor τ hinv hcross hzero ⊓ externalGraph τ hinv hcross).edgeFinset.card =\n      2 * Fintype.card B",
+      "signature_note": "Exact source declaration; section variables and instances are supplied by the linked source module.",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_log": "c5-saturated-factor-check.log",
+      "check_log_sha256": "57df87400628c160652b3737f888fd198ae0bf49d4468b9756c6362a70852339",
+      "warnings_in_check_log": false,
+      "scope_and_hypotheses": "Finite blocks B times Fin 5; external map tau involutive, crossing blocks, and preserving the zero-port set. Constructs a spanning degree-2 subgraph of the C5/M ambient graph with exactly 2|B| external edges. No bound on its number of cycles and no Hamiltonian-path conclusion.",
+      "public_source_url": null,
+      "verification": "Existing successful Lean check and session review; no recompilation performed for publication inventory."
+    },
+    {
+      "theorem": "GillibertFairTraversal.C5TwoDefect.twoDefectFactor_spec",
+      "category": "C5_factor_construction",
+      "full_catalogue_resolution": false,
+      "source_file": "C5TwoDefectFactor.lean",
+      "source_absolute_path": "C:\\Projets C\\gillibert\\fair-traversal\\C5TwoDefectFactor.lean",
+      "source_sha256": "466d77bfd37fc7c178e0a7eda8f6bbdc192553cfcd2c0340d90fbf9cfc94d8b4",
+      "source_line": 161,
+      "source_signature": "theorem twoDefectFactor_spec (hD : D.card = 2) :\n    twoDefectFactor D τ hinv hcross hkeep ≤ C5Saturated.ambientGraph τ hinv hcross ∧\n    (∀ x, (twoDefectFactor D τ hinv hcross hkeep).degree x =\n      if x.1 ∈ D ∧ x.2 = 0 then 1 else 2) ∧\n    (twoDefectFactor D τ hinv hcross hkeep ⊓ C5Saturated.externalGraph τ hinv hcross).edgeFinset.card =\n      2 * Fintype.card B + 1",
+      "signature_note": "Exact source declaration; section variables and instances are supplied by the linked source module.",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_log": "c5-two-defect-factor-check.log",
+      "check_log_sha256": "72c05c1369d4041d1cc5f5d717cbeda18f699d92669ac85697a39c4211f02cc7",
+      "warnings_in_check_log": false,
+      "scope_and_hypotheses": "Finite blocks B, D subset B with |D|=2; external tau involutive and crossing blocks, preserving active(D,(b,i)) iff b in D or i!=0. Subgraph has degree1 exactly at the two zero ports of D, degree2 elsewhere, and 2|B|+1 external edges. CONNECTIVITY NOT PROVED.",
+      "public_source_url": null,
+      "verification": "Existing successful Lean check and session review; no recompilation performed for publication inventory."
+    },
+    {
+      "theorem": "GillibertFairTraversal.C5EndpointAbsorption.endpoint_cycle_absorption",
+      "category": "C5_conditional_walk_surgery",
+      "full_catalogue_resolution": false,
+      "source_file": "C5EndpointCycleAbsorption.lean",
+      "source_absolute_path": "C:\\Projets C\\gillibert\\fair-traversal\\C5EndpointCycleAbsorption.lean",
+      "source_sha256": "d79a8719ff99cb9b547df783be41bc6feddf09032d4a3f404a21b317462f2a7b",
+      "source_line": 59,
+      "source_signature": "theorem endpoint_cycle_absorption (f : W → V)\n    (p : G.Walk a z) (q : G.Walk w v)\n    (hvw : G.Adj v w) (hav : G.Adj a v)\n    (hp : p.IsPath) (hc : (Walk.cons hvw q).IsCycle)\n    (hdisj : ∀ x ∈ p.support, x ∉ q.support)\n    (hcut : f v = f w) (hjoin : f a = f v) :\n    ∃ r : G.Walk z w, r.IsPath ∧\n      (∀ x, x ∈ r.support ↔ x ∈ p.support ∨ x ∈ (Walk.cons hvw q).support) ∧\n      crossingCount f r = crossingCount f p + crossingCount f (Walk.cons hvw q)",
+      "signature_note": "Exact source declaration; section variables and instances are supplied by the linked source module.",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "check_log": "c5-endpoint-cycle-absorption-check.log",
+      "check_log_sha256": "3e1f42fddf821b7835b30366c5b84ad515b7d9b3d63704bf45a1bb1dcfc5cb76",
+      "warnings_in_check_log": false,
+      "scope_and_hypotheses": "Actual path p and genuine cycle cons(hvw,q) with disjoint supports; actual endpoint chord hav; removed and added edges internal to the color blocks. Constructs an actual simple path on their exact support union, preserving the total external-edge count. Does not force this incidence.",
+      "public_source_url": null,
+      "verification": "Existing successful Lean check and session review; no recompilation performed for publication inventory."
+    },
+    {
+      "theorem": "GillibertFairTraversal.C5DefectTransportActual.defect_transport_actual",
+      "category": "C5_conditional_walk_surgery",
+      "full_catalogue_resolution": false,
+      "source_file": "C5DefectTransportActual.lean",
+      "source_absolute_path": "C:\\Projets C\\gillibert\\fair-traversal\\C5DefectTransportActual.lean",
+      "source_sha256": "3100c29443d7820d4bcce34d08141ff539b22d3353f0c8cec1d97be99c1f5b56",
+      "source_line": 20,
+      "source_signature": "theorem defect_transport_actual (color : W → V)\n    (A : G.Walk a b) (B : G.Walk c z) (C : G.Walk d e) (D : G.Walk f g)\n    (hbc : G.Adj b c) (hef : G.Adj e f) (hgd : G.Adj g d)\n    (hca : G.Adj c a) (hbg : G.Adj b g) (hfd : G.Adj f d)\n    (hp : (sourcePath A B hbc).IsPath)\n    (hc : (Walk.cons hgd (openedCycle C D hef)).IsCycle)\n    (hdisj : ∀ x ∈ (sourcePath A B hbc).support,\n      x ∉ (openedCycle C D hef).support)\n    (hbcM : color b ≠ color c) (hfdM : color f ≠ color d)\n    (hefF : color e = color f) (hgdF : color g = color d)\n    (hcaF : color c = color a) (hbgF : color b = color g) :\n    ∃ r : G.Walk z e, r.IsPath ∧\n      (∀ x, x ∈ r.support ↔ x ∈ (sourcePath A B hbc).support ∨\n        x ∈ (Walk.cons hgd (openedCycle C D hef)).support) ∧\n      crossingCount color r = crossingCount color (sourcePath A B hbc) +\n        crossingCount color (Walk.cons hgd (openedCycle C D hef))",
+      "signature_note": "Exact source declaration; section variables and instances are supplied by the linked source module.",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_log": "c5-defect-transport-actual-check.log",
+      "check_log_sha256": "8d3b90235370d4444b38c09bb8c5c89dbf4cca4b88c54e88a827293563856e6e",
+      "warnings_in_check_log": false,
+      "scope_and_hypotheses": "Globally ordered actual source path A.M.B and actual disjoint cycle F.C.F.D, plus displayed chords. Constructs reverse(B).F.A.F.reverse(D).M.C with exact support union and unchanged external-edge total. Required source order/chords are inputs, not consequences of VT.",
+      "public_source_url": null,
+      "verification": "Existing successful Lean check and session review; no recompilation performed for publication inventory."
+    },
+    {
+      "theorem": "GillibertFairTraversal.C5EndpointRestoration.matching_restoration_inside_path",
+      "category": "C5_conditional_walk_surgery",
+      "full_catalogue_resolution": false,
+      "source_file": "C5EndpointMatchingRestoration.lean",
+      "source_absolute_path": "C:\\Projets C\\gillibert\\fair-traversal\\C5EndpointMatchingRestoration.lean",
+      "source_sha256": "21f272d044db54fb0bd5b31cc2fb52a45aa44e94945aeebef8966985243e84b9",
+      "source_line": 20,
+      "source_signature": "theorem matching_restoration_inside_path (color : W → V)\n    (q : G.Walk a u) (r : G.Walk f z)\n    (huf : G.Adj u f) (haf : G.Adj a f)\n    (hp : (q.append (Walk.cons huf r)).IsPath)\n    (hcut : color u = color f) (hjoin : color a ≠ color f) :\n    ∃ s : G.Walk u z, s.IsPath ∧\n      (∀ x, x ∈ s.support ↔ x ∈ (q.append (Walk.cons huf r)).support) ∧\n      crossingCount color s = crossingCount color (q.append (Walk.cons huf r)) + 1",
+      "signature_note": "Exact source declaration; section variables and instances are supplied by the linked source module.",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_log": "c5-endpoint-matching-restoration-check.log",
+      "check_log_sha256": "7f5949948a361cb2ef75a4c712df33abb2844cee93682949f1e00d2c287204af",
+      "warnings_in_check_log": false,
+      "scope_and_hypotheses": "Actual path supplied as q.append(cons huf r); its incoming edge at the displayed interior vertex is F and the new endpoint chord is M. Genuine rotation preserves the path support and increases M count by1. Oriented split is an explicit input.",
+      "public_source_url": null,
+      "verification": "Existing successful Lean check and session review; no recompilation performed for publication inventory."
+    },
+    {
+      "theorem": "GillibertFairTraversal.C5EndpointRestoration.matching_restoration_other_cycle",
+      "category": "C5_conditional_walk_surgery",
+      "full_catalogue_resolution": false,
+      "source_file": "C5EndpointMatchingRestoration.lean",
+      "source_absolute_path": "C:\\Projets C\\gillibert\\fair-traversal\\C5EndpointMatchingRestoration.lean",
+      "source_sha256": "21f272d044db54fb0bd5b31cc2fb52a45aa44e94945aeebef8966985243e84b9",
+      "source_line": 40,
+      "source_signature": "theorem matching_restoration_other_cycle (color : W → V)\n    (p : G.Walk a z) (q : G.Walk w v)\n    (hvw : G.Adj v w) (hav : G.Adj a v)\n    (hp : p.IsPath) (hc : (Walk.cons hvw q).IsCycle)\n    (hdisj : ∀ x ∈ p.support, x ∉ q.support)\n    (hcut : color v = color w) (hjoin : color a ≠ color v) :\n    ∃ s : G.Walk z w, s.IsPath ∧\n      (∀ x, x ∈ s.support ↔ x ∈ p.support ∨ x ∈ (Walk.cons hvw q).support) ∧\n      crossingCount color s = crossingCount color p +\n        crossingCount color (Walk.cons hvw q) + 1",
+      "signature_note": "Exact source declaration; section variables and instances are supplied by the linked source module.",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_log": "c5-endpoint-matching-restoration-check.log",
+      "check_log_sha256": "7f5949948a361cb2ef75a4c712df33abb2844cee93682949f1e00d2c287204af",
+      "warnings_in_check_log": false,
+      "scope_and_hypotheses": "Actual path and disjoint genuine cycle; remove an F cycle edge and add an M endpoint chord. Constructs simple path on exact support union, increasing total M count by1.",
+      "public_source_url": null,
+      "verification": "Existing successful Lean check and session review; no recompilation performed for publication inventory."
+    },
+    {
+      "theorem": "GillibertFairTraversal.C5EndpointRestoration.rotate_then_absorb",
+      "category": "C5_conditional_walk_surgery",
+      "full_catalogue_resolution": false,
+      "source_file": "C5EndpointMatchingRestoration.lean",
+      "source_absolute_path": "C:\\Projets C\\gillibert\\fair-traversal\\C5EndpointMatchingRestoration.lean",
+      "source_sha256": "21f272d044db54fb0bd5b31cc2fb52a45aa44e94945aeebef8966985243e84b9",
+      "source_line": 60,
+      "source_signature": "theorem rotate_then_absorb (color : W → V)\n    (q : G.Walk a u) (r : G.Walk f z) (k : G.Walk w v)\n    (huf : G.Adj u f) (haf : G.Adj a f)\n    (hvw : G.Adj v w) (huv : G.Adj u v)\n    (hp : (q.append (Walk.cons huf r)).IsPath)\n    (hc : (Walk.cons hvw k).IsCycle)\n    (hdisj : ∀ x ∈ (q.append (Walk.cons huf r)).support, x ∉ k.support)\n    (hremoved : color u ≠ color f) (hfirst : color a = color f)\n    (hcut : color v = color w) (hsecond : color u = color v) :\n    ∃ s : G.Walk z w, s.IsPath ∧\n      (∀ x, x ∈ s.support ↔ x ∈ (q.append (Walk.cons huf r)).support ∨\n        x ∈ (Walk.cons hvw k).support) ∧\n      crossingCount color s + 1 = crossingCount color (q.append (Walk.cons huf r)) +\n        crossingCount color (Walk.cons hvw k)",
+      "signature_note": "Exact source declaration; section variables and instances are supplied by the linked source module.",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_log": "c5-endpoint-matching-restoration-check.log",
+      "check_log_sha256": "7f5949948a361cb2ef75a4c712df33abb2844cee93682949f1e00d2c287204af",
+      "warnings_in_check_log": false,
+      "scope_and_hypotheses": "Actual oriented source path and disjoint cycle; initial F rotation removes an M edge, then an F chord absorbs the cycle while removing F. Constructs path on exact union with M deficit exactly1. Does not itself prove restoration or global propagation.",
+      "public_source_url": null,
+      "verification": "Existing successful Lean check and session review; no recompilation performed for publication inventory."
+    },
+    {
+      "theorem": "GillibertFairTraversal.C5InteriorRestorationExtraction.matching_restoration_at_visited_vertex",
+      "category": "C5_structural_walk_helper",
+      "full_catalogue_resolution": false,
+      "source_file": "C5InteriorRestorationExtraction.lean",
+      "source_absolute_path": "C:\\Projets C\\gillibert\\fair-traversal\\C5InteriorRestorationExtraction.lean",
+      "source_sha256": "9d0708bc651195981b915fd9a9e63bd2cc0b465981572509e20ee16021f50a82",
+      "source_line": 25,
+      "source_signature": "theorem matching_restoration_at_visited_vertex\n    {W V : Type*} [DecidableEq V] {G : SimpleGraph W} {a z f : W}\n    (color : W → V) (p : G.Walk a z) (hp : p.IsPath)\n    (hf : f ∈ p.support) (haf : G.Adj a f)\n    (hjoin : color a ≠ color f)\n    (hselected : ∀ u, s(u,f) ∈ p.edges → color u = color f) :\n    ∃ u, ∃ q : G.Walk u z, q.IsPath ∧\n      (∀ x, x ∈ q.support ↔ x ∈ p.support) ∧\n      crossingCount color q = crossingCount color p + 1",
+      "signature_note": "Exact source declaration; section variables and instances are supplied by the linked source module.",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_log": "c5-interior-restoration-extraction-check.log",
+      "check_log_sha256": "7468ccd1487f41e84f05811a04807992f34ec1db72a846eaaf45983eeb29b334",
+      "warnings_in_check_log": false,
+      "scope_and_hypotheses": "Actual simple path p, visited vertex f, actual M chord from initial endpoint to f, and all selected incident edges at f internal. Extracts the oriented split and constructs a same-support actual path with M+1. No unproved split assumption remains.",
+      "public_source_url": null,
+      "verification": "Existing successful Lean check and session review; no recompilation performed for publication inventory."
+    },
+    {
+      "theorem": "GillibertFairTraversal.C5AdjacentMixedStandalone.adjacent_mixed_absorption",
+      "category": "C5_conditional_walk_surgery_standalone",
+      "full_catalogue_resolution": false,
+      "source_file": "C5AdjacentMixedStandalone.lean",
+      "source_absolute_path": "C:\\Projets C\\gillibert\\fair-traversal\\C5AdjacentMixedStandalone.lean",
+      "source_sha256": "7114d9f7095e2bd36582621272e27cbd588cb0b42126d0b6422dc1d3640d455c",
+      "source_line": 94,
+      "source_signature": "theorem adjacent_mixed_absorption (color : W → V)\n    (R : G.Walk h z) (q : G.Walk y x)\n    (hbd : G.Adj b d) (hdh : G.Adj d h) (hxy : G.Adj x y)\n    (hbx : G.Adj b x) (hyh : G.Adj y h)\n    (hp : (Walk.cons hbd (Walk.cons hdh R)).IsPath)\n    (hc : (Walk.cons hxy q).IsCycle)\n    (hdisj : ∀ v ∈ (Walk.cons hbd (Walk.cons hdh R)).support, v ∉ q.support)\n    (hbdF : color b = color d) (hdhF : color d = color h)\n    (hxyF : color x = color y) (hbxF : color b = color x)\n    (hyhF : color y = color h) :\n    ∃ p : G.Walk d z, p.IsPath ∧\n      (∀ v, v ∈ p.support ↔ v ∈ (Walk.cons hbd (Walk.cons hdh R)).support ∨\n        v ∈ (Walk.cons hxy q).support) ∧\n      crossingCount color p = crossingCount color (Walk.cons hbd (Walk.cons hdh R)) +\n        crossingCount color (Walk.cons hxy q)",
+      "signature_note": "Exact source declaration; section variables and instances are supplied by the linked source module.",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_log": "c5-adjacent-mixed-standalone-check.log",
+      "check_log_sha256": "856ce7e6f7ae37cd6164f600d4c0d290c1fb6f72f8dbcc6da2636921858c0089",
+      "warnings_in_check_log": false,
+      "scope_and_hypotheses": "Actual path b-d-h-R and disjoint actual cycle x-y-q, with actual chords b-x and y-h; all displayed local edges internal. Constructs d-b-x-reverse(q)-y-h-R, proves IsPath, exact full support union and unchanged external-edge total. Imports only SimpleGraph.Paths and Tauto. Local crossingCount has exactly the old definition body; the old/new equality bridge was not imported or separately compiled.",
+      "public_source_url": null,
+      "verification": "Existing successful Lean check and session review; no recompilation performed for publication inventory."
+    },
+    {
+      "theorem": "GillibertFairTraversal.C5Augmentation.three_edge_augmentation",
+      "category": "C5_conditional_walk_surgery",
+      "full_catalogue_resolution": false,
+      "source_file": "C5ThreeEdgeAugmentation.lean",
+      "source_absolute_path": "C:\\Projets C\\gillibert\\fair-traversal\\C5ThreeEdgeAugmentation.lean",
+      "source_sha256": "47970d6398b1d14f28c715aa6adb0d714399c53ccffdbd32091709750095f3e2",
+      "source_line": 64,
+      "source_signature": "theorem three_edge_augmentation (f : W → V)\n    (A : G.Walk z y) (B : G.Walk w v) (C : G.Walk u s) (D : G.Walk t x)\n    (hyw : G.Adj y w) (hvu : G.Adj v u) (hst : G.Adj s t)\n    (hsw : G.Adj s w) (hvz : G.Adj v z) (hyx : G.Adj y x)\n    (hp : (sourcePath A B C D hyw hvu hst).IsHamiltonian)\n    (hywF : f y = f w) (hvuM : f v ≠ f u) (hstM : f s ≠ f t)\n    (hswF : f s = f w) (hvzF : f v = f z) (hyxM : f y ≠ f x) :\n    ∃ q : G.Walk u t, q.IsHamiltonian ∧\n      crossingCount f q + 1 = crossingCount f (sourcePath A B C D hyw hvu hst)",
+      "signature_note": "Exact source declaration; section variables and instances are supplied by the linked source module.",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "check_log": "c5-three-edge-augmentation-check.log",
+      "check_log_sha256": "9b4c02daf6a48e7ec2a13456206ed436e4ccc31665e3d9c082b6fa6608837720",
+      "warnings_in_check_log": false,
+      "scope_and_hypotheses": "Actual Hamiltonian path with four explicitly ordered segments and three displayed replacement chords, with specified F/M types. Constructs actual Hamiltonian path with one fewer M edge. Does not show that VT or global optimality forces this configuration.",
+      "public_source_url": null,
+      "verification": "Existing successful Lean check and session review; no recompilation performed for publication inventory."
+    }
+  ],
+  "excluded": [
+    {
+      "file": "C5AdjacentMixedAbsorption.lean",
+      "reason": "Old global-import version not certified; import-only baseline also exceeded memory caps. Include the separately certified Standalone instead."
+    },
+    {
+      "scope": "6250-vertex concrete Fair certificate, other finite graph certificates and non-VT auxiliary counterexamples",
+      "reason": "Python/algebra ordinary results only; not concrete Lean certificates. Generic weighted-family theorem does not certify these data."
+    },
+    {
+      "scope": "Global C5 propagation, global minimum-cycle escape, actual invariant weighted-HP inequality for arbitrary vertex-transitive graphs",
+      "reason": "Not proved. Conditional surgeries and factors do not establish required connectivity/existence."
+    }
+  ]
+}

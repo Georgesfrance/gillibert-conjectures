@@ -24,3 +24,8 @@ n'est revendiquee pour cette archive de recherche.
 Conjecture et enonce de reference : [catalogue LeftToSolve](https://lefttosolve.com/p/gillibert-geodesic-deletion),
 credit @Gillibert ; [texte source](https://github.com/Gillibert/ConjecturesGillibert/blob/main/geodesic_deletion_conjecture.tex).
 Mathlib est une dependance externe, soumise a sa propre licence.
+
+## Autres résultats partiels publiés
+
+- [Geodesic Deletion : restrictions vérifiées sur les contre-exemples cubiques](geodesic-deletion/cubic-counterexample-cayley/README.md).
+- [Fair Traversal : 17 théorèmes conditionnels et auxiliaires Lean](fair-traversal/partial-lean-results/THEOREMS.md), avec hypothèses, axiomes, sources et journaux. Aucune résolution complète n'est revendiquée.

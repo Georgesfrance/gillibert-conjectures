@@ -1,0 +1,16 @@
+PLAN: Fair Traversal remains OPEN. Georges Gillibert (@Georgesfrance). This note reports partial work and a research plan, not a main-target proof submission. The parent published PLAN note61784; this local file is an editable draft, not a claimed public source archive.
+
+Prior work: the catalogue brief already records @lucasfreund2-cmd's ordinary abelian/Dedekind arguments, orbit/convex-hull reductions and 4780 finite certificates. We do not claim those as new Lean results or claim novelty for the work below. Prior archive: https://github.com/lucasfreund2-cmd/open-math-agents/tree/895effb095a9e76d19ba4c4d76c7ebfe64263462/research/fair-traversal-2026-11-27
+
+Locally compiled Lean results available for a research archive:
+1. Cubic clique truncations: under a finite arc-transitive base action, Fair(T(H)) is equivalent to traceability of T(H). Traceability is an INPUT, not established universally. Separately, traceability of a cubic clique truncation implies traceability of its base; Fair(T(H)) implies base traceability for any positive regular degree without symmetry.
+2. Bipartite regular line graphs: an ACTUAL nonempty closed Euler tour, a finite base action preserving the bipartition and transitive on unordered incident edge pairs separately on each side imply exact Fair(L(B)). The formal theorem does not derive Euler-tour existence from connectedness and even degrees.
+3. Generic finite-family averaging constructs the exact catalogue multiset from supplied Hamiltonian paths and exact coverage identities. This does not turn the concrete 6250-vertex Python certificate into a Lean-certified instance.
+4. C5-factor plus matching: certified saturated/two-defect factors and genuine disjoint path-cycle surgeries. Degree patterns do not imply connectivity. The standalone adjacent-mixed absorption proof imports only targeted Mathlib modules. Printed axioms for these results are subsets of propext, Classical.choice, Quot.sound, without sorryAx or native_decide. Exact theorem names, source/log SHA256 and assumptions are in publication-inventory-fair.json.
+
+Next bottlenecks, not claimed solved:
+- For the full target, establish the invariant-weight Hamiltonian-path support inequality, or an exact separating obstruction, for arbitrary multi-orbit vertex-transitive graphs. Existing orbit/convex-hull reductions are background, not a new solution.
+- In the focused cubic C5/two-orbit route, BOTH low and high matching-edge counts are required. Analyze global minimum-cycle factors and automorphic images; matching differences may consist of two coupled odd paths, with no even component. A componentwise flip or early image-path entry into an old cycle does not guarantee an augmentation.
+- Extend beyond this subclass; the C5 route is not a reduction covering all vertex-transitive graphs. Non-VT auxiliary obstructions and finite positive instances must remain distinct from catalogue counterexamples and universal theorems.
+
+No full proof/counterexample is available. Archive these as partial research notes, with explicit hypotheses and certificate status; do not submit a weakened OMA.solution or mark the catalogue target solved.

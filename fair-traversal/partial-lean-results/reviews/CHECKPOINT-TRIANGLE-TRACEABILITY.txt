@@ -1,0 +1,75 @@
+2026-11-27 — Sustained structural phase after global census oracle
+
+Goal remains FULL Fair Traversal; no universal proof/counterexample claimed.
+Root independently accepted the mathematical triangle-truncation argument in
+TRIANGLE-TRACEABILITY-REDUCTION.txt. For cubic H, traceable(T(H)) implies
+traceable(H), by transition-minimal Posa endpoint normalization and triangle
+segment counts. Together with the reviewed lollipop/symmetrization argument
+this proves conditional traceable(X)=>Fair(X) for cubic VT graphs with an
+invariant triangle factor, as ordinary mathematics. Full Lean contraction
+is now fully Lean verified as recorded in the final update below.
+
+New verified Lean files, preserving frozen TruncationReduction.lean:
+ TriangleTraceabilityRotation.lean
+  rotation_isHamiltonian (actual Walk.IsHamiltonian preserved)
+  rotation_crossingCount_decreases (exactly one fewer crossing edge)
+  exists_crossingCount_minimal (global minimum over actual HPs)
+  minimal_no_reentry_endpoint_block
+  internal_vertex_has_block_neighbor
+  exists_entering_edge
+  minimal_first_edge_stays_in_block
+  minimal_indices_have_block_neighbor (both endpoints and internal indices)
+  Axioms propext, Quot.sound, plus Classical.choice for selection/minimizer.
+
+ TriangleTruncationInstantiation.lean
+  cubic_dart_fiber_card =3
+  cubic_dart_other
+  truncation_unique_external_neighbor
+  cubic_path_fiber_indices_le_three
+  cubic_hamiltonian_length_pos
+  traceable_cubic_truncation_has_interval_path
+  The final theorem has only finite simple cubic H and existence of actual
+  HP of T(H) as assumptions. Conclusion: an actual Hamiltonian path p of
+  T(H) for which fst(p_i)=fst(p_k), i<=j<=k<=length, implies fst(p_j)=fst(p_i).
+  Standard3 axioms only; no sorry. Final check-triangle-instantiation.sh exit0.
+
+Parent independently supplied and verified TriangleBlockIntervals.lean:
+ triangle_colour_interval converts fiber capacity<=3 and no singleton run
+ into the interval property. This is already imported by instantiation.
+Parent is implementing TriangleBlockProjection.lean for interval⇒projected
+Hamiltonian path; do not duplicate that work.
+
+Local .olean modules TruncationReduction, TriangleTraceabilityRotation,
+TriangleBlockIntervals are compiled, usable by setting LEAN_PATH to current
+fair-traversal directory. check-triangle-instantiation.sh specifies -R there.
+Logs triangle-rotation-check.log, triangle-import-check.log,
+triangle-instantiation-check.log. Remaining warnings are unused-section-variable
+linters/deprecation, not axioms or unresolved proof obligations.
+
+Auxiliary scope check (NOT VT, NOT catalogue counterexample): eight-diamond
+ring is cubic32 and traceable, but one perfect matching occurs at least13
+times in every HP, exceeding31/3. Exhaustively all28672 oriented HP checked.
+diamond_matching_obstruction.py/json. It prevents using mere traceability
+without the actual symmetry/port conditions in the low matching bound.
+Its complementary C4 blocks have a mixture of internal/external M edges,
+which cannot occur for an invariant 2-factor in connected VT with multiple
+cycles. A small random nonVT scope probe tested4000 cubic graphs10..16
+without finding such an obstruction, illustrating why gadget reasoning
+was needed; not a theorem and not a principal result.
+
+No external submission, message, lease, PR, push or Tanuki use. No live
+calculations from this child at checkpoint time.
+
+FINAL UPDATE: assembled parent projection helper and compiled full theorem.
+ CubicTruncationTraceability.lean
+ SHA256 3C833D16822401D785E41372178BF592B40CEB0143A2C775F5F22F1FF001ACFB
+ check-cubic-traceability.sh EXIT0.
+ cubic-traceability-check.log: exactly two axiom prints, standard3 each,
+ no warnings, errors, sorryAx or additional axioms.
+ GillibertFairTraversal.traceable_cubic_cliqueTruncation_implies_hasHamiltonianPath
+  For any finite simple cubic H, an actual HP of T(H) yields an actual HP of H.
+ GillibertFairTraversal.traceable_cubic_cliqueTruncation_has_minimal_transition_path
+  Also supplies an actual HP of T(H) using exactly |V(H)|-1 external transitions.
+ Neither theorem assumes VT, Fair, or unproved combinatorial hypotheses.
+ Files and dependencies frozen for parent's independent recompile.
+ This is a verified structural reduction, NOT a resolution of Fair Traversal.

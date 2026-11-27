@@ -1,0 +1,32 @@
+2026-11-27
+
+Read the complete C5AdjacentMixedStandalone.lean.
+Only imports: Mathlib.Combinatorics.SimpleGraph.Paths and
+Mathlib.Tactic.Tauto. It imports no frozen C5 framework or global Mathlib.
+
+Main theorem:
+GillibertFairTraversal.C5AdjacentMixedStandalone.adjacent_mixed_absorption
+
+Exact source is a genuine path b--d--h followed by R, together with a
+disjoint genuine cycle x--y followed by q. Assuming actual graph edges
+b--x and y--h, all displayed local edges within a common block label,
+the constructed path is d--b--x, reverse(q), y--h, then R. It is simple,
+its support is exactly the source path/cycle union, and its number of
+crossing edges equals the sum of the two original crossing counts.
+
+This certifies the absorption at a middle block with adjacent omitted
+centre. It does not supply the initial oriented access or restore the
+temporarily removed matching edge; those remain separate operations.
+The local crossingCount has the same defining expression as the frozen
+TriangleTraceability version. A bridge importing both environments has
+not been compiled, and no concrete VT instance is claimed here.
+
+Child reports terminal exit0 without warnings under -j1 -M3000, axioms
+[propext, Classical.choice, Quot.sound]. Root source review accepted.
+Root independent recompilation session25752 TERMINATED exit0 without
+warnings. Its exact axiom report is [propext, Classical.choice,
+Quot.sound], with no sorryAx. No replacement job was started.
+
+The earlier source C5AdjacentMixedAbsorption.lean remains unverified;
+success of this standalone source does not retroactively certify it.
+Full Fair Traversal remains open; no external submission.

@@ -1,0 +1,22 @@
+2026-11-27
+Source: C5SaturatedFactor.lean
+Main theorem: GillibertFairTraversal.C5Saturated.saturatedFactor_spec
+
+Root independently read the entire source and reran
+check-c5-saturated-factor.sh: terminal exit0, no warnings.
+Main theorem, degree theorem and keptMatching_card_edges use exactly
+propext, Classical.choice, Quot.sound; no sorryAx.
+
+Scope: finite vertex set B times Fin5, an involution tau taking each
+vertex to another block, and tau preserving port-zero status iff.
+The explicit graph K keeps internal edges 0-1,0-4,2-3 in every block
+and all external matching edges except those at port zero. It is a
+spanning degree-two subgraph of the ambient pentagons-plus-matching
+graph, with exactly 2*card(B) external edges. The omitted zero ports
+induce a fixed-point-free involution of the blocks.
+
+The zero-port compatibility condition is substantive: it encodes
+the selected perfect matching of the quotient after local rotation.
+No assertion that such a matching always exists, that K has at most
+two cycles, or that HIGH/Fair follows without further work is made.
+No finite6250 instance is certified by this theorem alone.

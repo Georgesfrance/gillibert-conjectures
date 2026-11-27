@@ -1,0 +1,37 @@
+Verified standalone adjacent mixed-block absorption; 2026-11-27.
+No external submission.
+
+FILE / THEOREM
+C5AdjacentMixedStandalone.lean, namespace
+GillibertFairTraversal.C5AdjacentMixedStandalone.adjacent_mixed_absorption.
+SHA256 7114d9f7095e2bd36582621272e27cbd588cb0b42126d0b6422dc1d3640d455c.
+check-c5-adjacent-mixed-standalone.sh terminal exit0, no warnings,4.98s.
+Resource cap-j1-M3000. Log c5-adjacent-mixed-standalone-check.log.
+Printed axioms exactly propext, Classical.choice, Quot.sound.
+No sorryAx/native_decide. Source frozen; older sources unchanged.
+
+ONLY IMPORTS
+Mathlib.Combinatorics.SimpleGraph.Paths and Mathlib.Tactic.Tauto.
+No global Mathlib import or preceding C5 module. Local crossingCount
+has the exact same body as the frozen original. Append/reverse/internal
+cons lemmas are proved locally. The definitionally immediate equality
+to the original is not compiled via a bridge, avoiding the old imports.
+
+ACTUAL CONCLUSION
+Input actual path b-d-h-R, actual cycle x-y-q (q:y..x), disjoint supports,
+and new actual graph edges b-x,y-h. Construct d-b-x-reverse(q)-y-h-R.
+Proves IsPath, EXACT union of old path and full old cycle support, and
+crossingCount equal to the old total when the displayed local edges
+are internal to one block. This certifies the combined absorption and
+following Posa rotation for adjacent-centre mixed blocks.
+
+The full theorem for nearperfect factors, including extraction of the
+prefix from selected local degrees and global component bookkeeping,
+is not asserted. No proof that VT supplies this incidence or an escape.
+
+MEMORY DIAGNOSIS
+Parent import-only probes of the old chain (import and two #checks,
+NO new proof) failed at1500,3000 and6000MB. These failures were not
+evidence of complexity or incorrectness of the adjacent proof.
+Old C5AdjacentMixedAbsorption.lean remains uncertified in that environment;
+the new standalone file is the verified deliverable.

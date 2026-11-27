@@ -1,0 +1,9 @@
+'GillibertFairTraversal.C5EndpointRestoration.matching_restoration_inside_path' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.C5EndpointRestoration.matching_restoration_other_cycle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.C5EndpointRestoration.rotate_then_absorb' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

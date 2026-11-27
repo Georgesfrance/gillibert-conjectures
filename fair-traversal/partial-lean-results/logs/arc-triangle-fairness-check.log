@@ -1,0 +1,9 @@
+'GillibertFairTraversal.fair_cubic_cliqueTruncation_of_traceable_base_symmetries' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.fair_cubic_cliqueTruncation_of_traceable_arc_transitive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.fair_cubic_cliqueTruncation_iff_traceable_arc_transitive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

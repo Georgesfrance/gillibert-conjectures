@@ -1,0 +1,29 @@
+2026-11-27
+Source: C5TwoDefectFactor.lean
+SHA256: 466d77bfd37fc7c178e0a7eda8f6bbdc192553cfcd2c0340d90fbf9cfc94d8b4
+Main theorem: GillibertFairTraversal.C5TwoDefect.twoDefectFactor_spec
+
+Root read the entire source and reran check-c5-two-defect-factor.sh.
+Terminal exit0, no warnings. All three axiom reports exactly propext,
+Classical.choice, Quot.sound; no sorryAx. Source hash matches the
+child's frozen certificate.
+
+Exact model: vertices B times Fin5, two distinguished blocks D,
+an involutive external matching tau between different blocks, and
+compatibility preserving active D x := block(x) in D or port(x)!=0.
+Ordinary blocks keep internal edges 0-1,0-4,2-3; distinguished blocks
+keep 1-2,3-4. All active external matching edges are retained.
+
+The theorem proves inclusion in the ambient pentagons-plus-matching
+graph, degree ONE exactly at D times port-zero, degree TWO elsewhere,
+and exactly 2*card(B)+1 external matching edges. These are genuine
+construction and count results, not merely hypotheses restated.
+
+Connectivity is NOT proved or assumed by the theorem. A component
+containing the two endpoints and additional cycle components remains
+possible. Thus no Hamiltonian-path or HIGH/Fair conclusion follows
+from the Lean degree/count result alone. Compatibility of active
+ports is substantive and encodes the quotient near-perfect matching.
+The stronger extremal-HP equivalence in the child's ordinary readout
+has not been formalized by this theorem and is not claimed Lean-checked.
+No external submission or Tanuki use.

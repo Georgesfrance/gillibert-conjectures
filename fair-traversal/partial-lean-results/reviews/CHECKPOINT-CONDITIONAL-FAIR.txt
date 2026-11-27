@@ -1,0 +1,85 @@
+2026-11-27 — Exact conditional Fair theorem, now fully Lean verified
+
+MAIN VERIFIED RESULT (not the universal catalogue conjecture):
+GillibertFairTraversal.fair_cubic_cliqueTruncation_of_traceable_arc_transitive
+in ArcTransitiveTriangleFairness.lean.
+Finite simple cubic base H; finite group representation rho into Aut(H)
+transitive on darts; an actual Hamiltonian path of the triangle truncation
+T(H). Conclusion is the EXACT catalogue Fair(T(H)) property: a positive
+finite family of genuine Hamiltonian paths with one positive integer
+multiplicity on every edge. No extra local-pair hypothesis remains in cubic.
+Related theorem fair_cubic_cliqueTruncation_iff_traceable_arc_transitive
+proves Fair(T(H)) iff T(H) itself is traceable under these symmetry assumptions.
+It does not assert that all vertex-transitive graphs are traceable.
+
+Only axioms propext, Classical.choice, Quot.sound. No sorry or sorryAx.
+check-arc-triangle-fairness.sh exit0 without warnings.
+Root independently reviewed scope and reran this check, PASS.
+ArcTransitiveTriangleFairness.lean SHA256
+DB6206BEF0106234681BB9E649168DE40AE8020FB12E7707ABF1C460F3C9AF22
+
+PORTABLE VERIFIED ARTIFACT (imports only Mathlib):
+TriangleFairnessStandalone.lean,1963 lines, SHA256
+d6dbc71b0a1faf9eb2f7e208d973da92ac6375895bd625f83fffb72f7b8cf8ee
+check-triangle-fairness-standalone.sh exit0. Standard3 final axiom prints.
+Warnings are inherited unused-section-variable/deprecation linters from
+the separately frozen modules, not proof holes or added axioms.
+assemble_triangle_fairness.py reproduces this artifact; manifest
+triangle-fairness-standalone-manifest.json gives every source SHA256.
+Original reviewed modules were never edited by the assembler.
+
+KEY NEW CONSTRUCTION, all formalized:
+Choose an actual Hamiltonian path P minimizing the count of external M edges.
+Triangle interval normalization gives exactly N-1 external edges. Its global
+start a begins with an internal edge. Split P just before the matching
+partner a.symm. Its predecessor cannot be external: unique external neighbor
+would make that predecessor a, forcing P's first edge to be external.
+Thus rotate at a.symm, adding one external edge and removing an internal
+edge. This gives another actual Hamiltonian path with exactly N external
+edges. No separate lollipop port-lifting construction was needed.
+Translate one copy of the first and two copies of the second over the group.
+Exact two-orbit counting gives the common positive integer edge multiplicity.
+Parent formalized the local-pair consequence of cubic arc transitivity by
+mapping the complementary third port, eliminating the extra pair hypothesis.
+
+MODULES completed in this phase:
+Child: CubicTruncationTwoPaths.lean, AutEdgeAction.lean,
+ CubicTruncationOrbitCounts.lean, CliqueTruncationAutomorphisms.lean,
+ CliqueTruncationSymmetry.lean, ArcTransitiveTriangleFairness.lean.
+Parent: TwoOrbitFairness.lean, FiniteFairFamily.lean,
+ TwoOrbitWalkFairness.lean, CliqueTruncationFairness.lean,
+ CubicArcPairTransitivity.lean.
+Earlier verified reduction CubicTruncationTraceability.lean and all its
+dependencies remain frozen. All current mathematical proof modules frozen.
+CliquePortOrdering.lean separately proves explicit local complete-port
+ordering, but is not used by the main theorem; do not report it as principal.
+
+NEXT ACTIVE RESEARCH: beyond triangles, C4 cycle factor plus matching.
+Root supplied and child audited: every finite connected C4-factor+matching
+graph has an HC containing ALL matching edges. Start from matching plus a
+chosen internal perfect matching in each C4. If several cycles, connectivity
+gives an unused internal edge between cycles; switching that C4's internal
+matching merges exactly two cycles. Repeating gives one HC. Deleting an
+internal edge yields an HP with2N matching edges (N C4 blocks). Thus high
+matching bound is automatic even without VT; low bound is the real issue.
+
+Child further ordinary-math reduction (not Lean, root informed), with all M
+edges external to the C4 blocks as guaranteed by connected VT with an
+invariant C4 factor and more than one block: in a minimum-matching HP,
+endpoint C4 blocks occur contiguously. If endpoint uses
+M, its singleton block segment forces the first encountered F-neighbor to
+be an entry port, so an F rotation removes M, contradiction. If endpoint
+block has2+2 segments, rotating its unused F edge either directly removes M
+or keeps cost but creates an endpoint using M, also impossible. Every
+nonendpoint block is either one4-vertex run or two2-vertex runs. If t blocks
+split2+2, minimum matching count is N-1+t. The desired lower Fair bracket is
+EXACTLY 3t<=N+2. This inequality is NOT proved. Mere traceability and a
+C4 factor do not imply the lower matching bound without the actual VT/
+external-port conditions: diamond-matching-obstruction.json has N8,
+minM13>31/3. Its middle blocks have two F-edge runs connected by an
+internal matching chord, so t=6 counts F-runs, not disconnected block visits.
+The diamond obstruction has some M edges inside its F cycles, which cannot
+occur for an invariant cycle factor of a connected VT graph with>1 cycles.
+
+No external submission, lease, PR, push or message; no Tanuki use. General
+Fair Traversal remains open and the pursuing goal continues.

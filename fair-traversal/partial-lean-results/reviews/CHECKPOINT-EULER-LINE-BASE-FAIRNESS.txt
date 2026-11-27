@@ -1,0 +1,69 @@
+2026-11-27 — Eulerian bipartite line graphs: verified natural-action wrapper
+
+FULL CATALOGUE TARGET REMAINS OPEN. This is a genuine conditional Fair theorem,
+not a resolution of all finite connected vertex-transitive graphs.
+
+MAIN VERIFIED THEOREM
+GillibertFairTraversal.fair_lineGraph_of_regular_bipartite_eulerian_pair_transitive
+EulerLineGraphBaseFairness.lean
+SHA256 373c341ed78d61beb85abc7aed9b7635c7c4eee048fa7311a133271edc10bf76
+
+Inputs: a finite simple bipartite graph B with specified side A, degree d>=2;
+a finite group acting by BASE graph automorphisms, preserving A; transitivity
+on unordered pairs of distinct edges incident at a vertex of A, and separately
+at a vertex of its complement; an ACTUAL nonempty closed Eulerian walk of B.
+Conclusion: Fair B.lineGraph, precisely the catalogue indexed-Hamiltonian-path
+definition imported from frozen TruncationReduction.lean.
+
+No line-graph orbit/transitivity hypothesis remains as an unexplained input.
+StarPairTransitive explicitly describes unordered incident base-edge pairs.
+The induced graph automorphism representation, class stability, and class
+transitivity are constructed and proved in Lean. Equal class cardinalities
+and nonemptiness follow from regularity and the root StarClasses module.
+
+The Euler walk is essential input here: Mathlib's inspected Eulerian file
+does not provide its existence from connectedness and even degrees. We have
+not inserted such an existence principle as an axiom. Thus this statement
+should NOT be advertised as an unconditional formal theorem from those two
+graph hypotheses alone. Ordinary Euler's theorem yields that corollary in
+usual mathematics, but a Lean construction/existence proof is still required.
+
+PROOF MECHANISM
+1. EulerLineGraphWalk.lean builds an actual Hamiltonian walk of the line graph
+   from the edge-support list of the Euler tour.
+2. EulerLineGraphCounts.lean proves exact counts for consecutive incident-edge
+   pairs and interior vertices, including the complementary count identity
+   for the Euler walk and its one-edge cyclic shift.
+3. EulerLineGraphFairness.lean uses those TWO actual Hamiltonian paths and
+   the frozen TwoOrbitWalkFairness construction. Their sums on each side are
+   |E(B)|-1; averaging the genuine finite action and clearing denominators
+   gives the exact Fair property.
+4. EulerLineGraphBaseFairness.lean discharges abstract class/action conditions
+   from the natural base symmetry and regularity hypotheses.
+
+VALIDATION
+check-euler-line-base-fairness.sh completed exit 0, no warnings in final file.
+euler-line-base-fairness-check.log prints only the standard axioms:
+  propext, Classical.choice, Quot.sound
+No sorryAx, declared axiom, native_decide, or external solver oracle is used.
+Parent independently read the final natural-action wrapper and reran
+check-euler-line-base-fairness.sh: exit 0, no warnings in the final file,
+and exactly the standard three axioms printed above. The generic
+EulerLineGraphFairness theorem was also independently rerun earlier.
+
+ROOT DEPENDENCIES (READ ONLY)
+LineGraphAutomorphisms.lean, LineGraphStarClasses.lean,
+TwoOrbitWalkFairness.lean and earlier frozen modules.
+All frozen triangle-truncation results remain unchanged.
+
+RESEARCH IMPLICATION AND LIMIT
+This converts a balanced cycle/Euler mechanism into an exact Fair result for
+an infinite structured family, without assuming the base is vertex-transitive
+or swapping its bipartition classes. It therefore reaches semisymmetric-base
+line graphs when the stated stronger incident-pair symmetry holds. It does
+not settle arbitrary multi-orbit vertex-transitive graphs. In particular,
+Folkman's line graph has three genuine edge orbits; its previous finite
+Python certificate should not be mislabeled as an instance of this two-class
+pair-transitive theorem.
+
+No external submission or Tanuki use. No Erdos, Collatz, or Geo writes.

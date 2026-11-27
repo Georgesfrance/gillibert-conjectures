@@ -1,0 +1,5 @@
+'GillibertFairTraversal.fair_lineGraph_of_regular_bipartite_eulerian_pair_transitive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.lineGraphStar_map_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.lineGraphStarClass_transitive' depends on axioms: [propext, Classical.choice, Quot.sound]

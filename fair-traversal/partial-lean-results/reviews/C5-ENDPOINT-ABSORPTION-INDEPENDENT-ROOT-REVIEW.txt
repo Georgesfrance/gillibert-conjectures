@@ -1,0 +1,21 @@
+2026-11-27
+Source: C5EndpointCycleAbsorption.lean
+Theorem: GillibertFairTraversal.C5EndpointAbsorption.endpoint_cycle_absorption
+
+Root independently read the entire source and reran
+check-c5-endpoint-cycle-absorption.sh: terminal exit0, no warnings.
+Exact axioms: propext, Quot.sound. No sorryAx or Classical.choice.
+
+The inputs are an actual simple path p, an actual cycle (edge v-w
+followed by q), a chord from endpoint a of p to v, disjoint p/q
+supports, and equal block labels at the cut and joining edge.
+The explicit new path is p.reverse followed by the joining chord
+and q.reverse. It is proved simple, its support is EXACTLY the union
+of the old path and cycle, and its inter-block crossing count is
+the sum of their crossing counts. The two exchanged edges are
+internal to blocks; this models absorption at zero matching-edge cost.
+
+The existence of an eligible chord/cycle or applicability to every
+remaining cycle in the C5 model is not proved here. In particular
+no global connectivity or Fair conclusion is inferred from this lemma.
+No external submission or Tanuki use.

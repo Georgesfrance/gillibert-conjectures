@@ -1,0 +1,28 @@
+Independent root review, 2026-11-27
+
+Read the complete C5DefectTransport.lean and C5DefectTransportActual.lean.
+The actual bridge colors are F,F,M in the constructed path; the removed
+bridges have colors M,F,F. The underlying walks are partitioned into
+disjoint path segments A,B and disjoint opened-cycle segments C,D.
+The new order reverse(B), A, reverse(D), C therefore preserves simplicity
+and covers exactly the union of the original path and cycle supports.
+The counted crossing edges are precisely those whose endpoint labels
+differ. The theorem asserts equality of their total count, not existence
+of the required bridges or global segment order in arbitrary graphs.
+
+Reran check-c5-defect-transport-actual.sh independently in WSL:
+terminal exit 0; no warnings; theorem
+GillibertFairTraversal.C5DefectTransportActual.defect_transport_actual
+depends exactly on [propext, Classical.choice, Quot.sound].
+No sorryAx. This is a conditional surgery lemma, not Fair itself.
+
+Read the complete independent Python replay script. It reconstructs
+degrees, matching counts, components, 1125 distinct near-perfect states,
+and checks all 180 reported locally minimal cyclic states are repaired.
+For the 120 three-edge repairs it reconstructs the four walk segments
+and checks the final exact Hamiltonian path and bridge colors.
+The 60 four-edge repairs are outside the Lean surgery theorem's scope.
+The finite replay is not a universal existence proof and does not
+instantiate the concrete VT30 graph inside Lean.
+
+No external submission or Tanuki use.
