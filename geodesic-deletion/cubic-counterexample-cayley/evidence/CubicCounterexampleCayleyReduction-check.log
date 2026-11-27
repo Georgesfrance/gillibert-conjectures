@@ -1,0 +1,10 @@
+'GillibertGeodesicDeletion.cubic_counterexample_has_free_automorphism_action' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertGeodesicDeletion.cubic_counterexample_is_cayley' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertGeodesicDeletion.cubic_counterexample_has_three_cayley_generators' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertGeodesicDeletion.cubic_counterexample_has_even_girth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
