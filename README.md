@@ -1,2 +1,26 @@
-# gillibert-conjectures
-Partial Lean-verified research on the conjectures of Luc Gillibert; full conjectures remain open.
+# Conjectures de Luc Gillibert — recherche
+
+Georges Gillibert (@Georgesfrance), avec l'assistance de Codex.
+
+Fair Traversal et Geodesic Deletion restent ouvertes dans leur generalite.
+Ce depot contient des resultats partiels et leurs preuves Lean ; il ne
+revendique aucune resolution complete ni nouveaute mathematique.
+
+## Geodesic Deletion : classe cubique avec stabilisateur non trivial
+
+Tous les graphes simples finis connexes cubiques sommet-transitifs ayant
+un stabilisateur de sommet non trivial satisfont la propriete, sans
+restriction de maille. Les sommets du chemin geodesique sont tous supprimes,
+extremites comprises ; le graphe induit survivant est connexe et non vide.
+
+Theoreme Lean :
+`GillibertGeodesicDeletion.hasGeodesicDeletion_of_cubic_nontrivial_vertex_stabilizer`.
+
+[Sources, hypotheses exactes, environnement et journaux](geodesic-deletion/cubic-nontrivial-stabilizer/README.md).
+Deux verifications locales ont reussi avec seulement `propext`,
+`Classical.choice`, `Quot.sound`. Aucune acceptation du verificateur OMA
+n'est revendiquee pour cette archive de recherche.
+
+Conjecture et enonce de reference : [catalogue LeftToSolve](https://lefttosolve.com/p/gillibert-geodesic-deletion),
+credit @Gillibert ; [texte source](https://github.com/Gillibert/ConjecturesGillibert/blob/main/geodesic_deletion_conjecture.tex).
+Mathlib est une dependance externe, soumise a sa propre licence.

@@ -1,0 +1,619 @@
+{
+  "kind": "partial research artifact; not full conjecture solution",
+  "author_identity": "Georges Gillibert (@Georgesfrance)",
+  "root": "CubicNontrivialStabilizerDeletion",
+  "lean_version": "4.33.1",
+  "mathlib_revision": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "module_compile_order": [
+    "CartesianScaffold",
+    "LocalBypass",
+    "GeodesicNeighbourBound",
+    "SquareBypass",
+    "OddGirthBypass",
+    "CubicArcOddGirth",
+    "EvenThetaRigidity",
+    "EvenPairTransport",
+    "EvenThetaRigidityOn",
+    "PairOrbitRigidity",
+    "MixedCycleOrbitSupply",
+    "TwoRegularCycleSupply",
+    "TwoRegularMinimumCycleLength",
+    "MinimumCycleFactor",
+    "MinimumCycleLocalLink",
+    "NeighbourOrbitSelection",
+    "OddCycleSelection",
+    "CycleNeighbourSelection",
+    "MinimumCyclePairTransport",
+    "MinimumCycleSourceBranches",
+    "EvenGirthRigidity",
+    "MixedCycleContact",
+    "MixedCycleTheta",
+    "ThetaSelectedGraph",
+    "MinimumCyclePairSupply",
+    "EvenNonFullLinkBypass",
+    "EvenNonFullCycleAvoidance",
+    "EvenNonFullResidualBypass",
+    "EndpointMatchingRestriction",
+    "ConnectedQuotientFibres",
+    "AutomorphismGeodesicDeletion",
+    "GenericVTNoCutVertex",
+    "ConnectedFibreDeletion",
+    "FactorComponentQuotient",
+    "ConnectedCoreAttachment",
+    "FactorSubsetDeletion",
+    "EndpointDeletionTools",
+    "GeodesicEndpointReturnGeometry",
+    "GeodesicEndpointReturnSupport",
+    "EndpointReturnCornerTools",
+    "MatchingFactorComponent",
+    "MatchingEdgeSwapAvoidance",
+    "ReversedEdgeGeodesics",
+    "ReversedPrefixGeodesics",
+    "ComponentAvoidance",
+    "ReflectedPrefixUncrossing",
+    "CubicFactorComplement",
+    "TwoPairEvenLocalSwapDeletion",
+    "LocalStabilizerPropagation",
+    "CubicMatchingLocalSwap",
+    "NoOddTwoPairGlobal",
+    "CanonicalTwoPairMatchingSelection",
+    "TwoPairEvenNontrivialStabilizerDeletion",
+    "FactorTwoStepCycle",
+    "TwoFactorPrefixAlignment",
+    "EvenFactorMixedContact",
+    "EvenFactorNoBypassContact",
+    "HalfFactorCycleChart",
+    "TwoFactorCycleRotation",
+    "EquivariantOddOrientation",
+    "OrientedEvenFactorHalfTurn",
+    "EndpointReturnComponents",
+    "EndpointReturnUncrossing",
+    "EvenFactorHalfTurnReturn",
+    "EvenFactorRunBound",
+    "EvenMinimumFactorExternalNeighbour",
+    "EvenHalfFactorPrefixExclusion",
+    "EvenFactorPairOrbitSource",
+    "FiniteOrientationBalance",
+    "SelectedOrientationBalance",
+    "SelectedMixedBoundary",
+    "ThetaMixedOrientationWitness",
+    "MixedPairDartOrbit",
+    "ThetaMixedPairOrbitWitness",
+    "ThetaMatchingPair",
+    "ThetaCompletePairOrbitWitness",
+    "EvenFactorHalfPrefixReduction",
+    "CycleMixedOrbitSupply",
+    "MixedCycleExistence",
+    "EndpointFactorRestriction",
+    "SingleMinimumPairNonFull",
+    "SingleMinimumPairFirstEdge",
+    "SinglePairEvenCompleteOrbitDeletion",
+    "EvenMixedSourceDichotomy",
+    "NonmutualFactorSelection",
+    "BidirectionalOrientedEvenHalfTurn",
+    "OrientedEvenHalfPrefixExclusion",
+    "OrientedEvenMixedBypass",
+    "SinglePairEvenOrientedDeletion",
+    "SinglePairEvenResidualReduction",
+    "ComplementaryMutualSelection",
+    "TwoFactorCycleOffsetRotation",
+    "SinglePairEvenFreeActionReduction",
+    "EvenGirthTheta",
+    "EvenPairGeodesicDeletion",
+    "FullLinkCompleteMixedOrbitBypass",
+    "CubicMatchingCompleteDartOrbit",
+    "FFNoBypassStabilizer",
+    "FullLinkEvenLocalSwapDeletion",
+    "CubicEquivariantNeighbour",
+    "CubicInvariantMatchingDichotomy",
+    "PairTransitiveGeodesicDeletion",
+    "FullLinkEvenNontrivialStabilizerDeletion",
+    "CubicEvenNontrivialStabilizerDeletion",
+    "OddCycleLocalBypass",
+    "OddFactorLocalAssembly",
+    "MixedPairOrbitSource",
+    "CompleteOrbitMixedBypass",
+    "OrientedMixedBypass",
+    "InvariantOddFactorMixedBypass",
+    "OddFactorGeodesicDeletion",
+    "MinimumOddFactorGeodesicDeletion",
+    "InvariantMinimumTwoFactorDeletion",
+    "SingleMinimumPairDeletion",
+    "AllMinimumPairsDeletion",
+    "CubicOddGirthGeodesicDeletion",
+    "CubicNontrivialStabilizerDeletion"
+  ],
+  "external_imports": [
+    "Mathlib",
+    "Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected",
+    "Mathlib.Combinatorics.SimpleGraph.Finite",
+    "Mathlib.Combinatorics.SimpleGraph.Paths"
+  ],
+  "static_source_scan": "No sorry, admit, sorryAx, native_decide, or custom axiom tokens outside comments/strings in all bundled Lean sources. This scan supplements kernel evidence.",
+  "files": {
+    "README.md": {
+      "sha256": "5831cc7b230c90f4ab423751f9ecf0e13e2ca027d6edc8548f4fb40d474dc1a1",
+      "bytes": 1586
+    },
+    "evidence/CubicNontrivialStabilizerDeletion-check.log": {
+      "sha256": "91b40e8c3505553882dbb1a202a6675dec2c4092f082d8ba1f853a763c209742",
+      "bytes": 147
+    },
+    "evidence/check-cubic-nontrivial-stabilizer-deletion.sh": {
+      "sha256": "cb88d4e20c4121dada827c1faf6f087a2f382842ef7e6a72b30c6a2ff25581cd",
+      "bytes": 679
+    },
+    "evidence/independent-CubicNontrivialStabilizerDeletion-check.log": {
+      "sha256": "91b40e8c3505553882dbb1a202a6675dec2c4092f082d8ba1f853a763c209742",
+      "bytes": 147
+    },
+    "lean/AllMinimumPairsDeletion.lean": {
+      "sha256": "1a82ca344d8083bc498633ba5baf53cd174a931ea3422dd62572da543f3d0f61",
+      "bytes": 887
+    },
+    "lean/AutomorphismGeodesicDeletion.lean": {
+      "sha256": "7ae6c8277d8624642a676299415444907c90b044643cf403ac2d3864cb7d8b38",
+      "bytes": 2547
+    },
+    "lean/BidirectionalOrientedEvenHalfTurn.lean": {
+      "sha256": "eea732a4597e156501ea4baf52c855976ce38225f894e1637bd97acbca76457e",
+      "bytes": 2541
+    },
+    "lean/CanonicalTwoPairMatchingSelection.lean": {
+      "sha256": "1a2e3528172e0063a145eed51c7487d230d171f52b10cbedd7709b1bd00660ba",
+      "bytes": 4055
+    },
+    "lean/CartesianScaffold.lean": {
+      "sha256": "e2e610dc9e235daa881e1cd95ed7465f9933f6c72d4c88b142405da1c1deb259",
+      "bytes": 4698
+    },
+    "lean/ComplementaryMutualSelection.lean": {
+      "sha256": "9def0b98be3458876c2fca907d0493a56e4b352da36be7919fc32eaec3c4e666",
+      "bytes": 2328
+    },
+    "lean/CompleteOrbitMixedBypass.lean": {
+      "sha256": "b0f763b6faa37724d0300a708057186b658e2424668ee0121f5afdbe202ce793",
+      "bytes": 4176
+    },
+    "lean/ComponentAvoidance.lean": {
+      "sha256": "c83b89f1320d62278d513b080c9bb95ae2f861b551bfcda3e3032f864b1ed4fc",
+      "bytes": 1194
+    },
+    "lean/ConnectedCoreAttachment.lean": {
+      "sha256": "e9ade509929e2f9294bda8833d54b1c2fda521c052e6fca7cbf8ed4b14eeed68",
+      "bytes": 1100
+    },
+    "lean/ConnectedFibreDeletion.lean": {
+      "sha256": "22082546dac147203bcd7728de4a707b3e360a37cc6064f83c4b7ce12897a8f9",
+      "bytes": 2212
+    },
+    "lean/ConnectedQuotientFibres.lean": {
+      "sha256": "abcad745f2483a7aab00ecb9cd8ed15dd4544ae78bb91f712ab2fb0e2e4e180c",
+      "bytes": 1583
+    },
+    "lean/CubicArcOddGirth.lean": {
+      "sha256": "047f6248794ff65e8d25e5c2915da3daca9d44b5758e5b725a675be18b614686",
+      "bytes": 6337
+    },
+    "lean/CubicEquivariantNeighbour.lean": {
+      "sha256": "b9f2021702fc1f7fda73126e4dd4c75cb12b126cea3b46885f68a329744e1b0a",
+      "bytes": 3534
+    },
+    "lean/CubicEvenNontrivialStabilizerDeletion.lean": {
+      "sha256": "4e0daf6b4834eca7bcd5afb3b900abe74f7cb41ab8f9253fa4687c8317a8f9c9",
+      "bytes": 2678
+    },
+    "lean/CubicFactorComplement.lean": {
+      "sha256": "e0352ac6b1d7a36461fdef8f1692e0d29c7afdec78da96e6db3378abf2241127",
+      "bytes": 1816
+    },
+    "lean/CubicInvariantMatchingDichotomy.lean": {
+      "sha256": "3b204b8df6266ac1680376c137cf624c30b660a439f7a9865b0978e0439dce54",
+      "bytes": 3653
+    },
+    "lean/CubicMatchingCompleteDartOrbit.lean": {
+      "sha256": "6fe7bcc0acdade51370c06af71ff5a0f60d381723828b0e526f8a939b95c9e90",
+      "bytes": 2125
+    },
+    "lean/CubicMatchingLocalSwap.lean": {
+      "sha256": "e48fa2e8eeecc4757e85037991e58bee7c7137a9962d5ee672fe2d01541388ad",
+      "bytes": 2289
+    },
+    "lean/CubicNontrivialStabilizerDeletion.lean": {
+      "sha256": "5c7e096ba111c8b2452a631432771425e4c0d72abed5f314ee1a5e1204ad0477",
+      "bytes": 1612
+    },
+    "lean/CubicOddGirthGeodesicDeletion.lean": {
+      "sha256": "9aee4962ced59ed3f69c5fb30c0d4e4d1622648e3cd81061eac0eddf2a0f4583",
+      "bytes": 2599
+    },
+    "lean/CycleMixedOrbitSupply.lean": {
+      "sha256": "f82c62d00ca1e5b4c0225143a2d94b6c66702140e00e60c5cfe31373841af3df",
+      "bytes": 8659
+    },
+    "lean/CycleNeighbourSelection.lean": {
+      "sha256": "e7f116774c7c336e2bee0124a1ebb0638c955d7dc1b343067aec37e64a641747",
+      "bytes": 6372
+    },
+    "lean/EndpointDeletionTools.lean": {
+      "sha256": "babd358403d1f1df28a7e89a9992e52da8e13ac43b6fce910d8ef0ac34ace9cf",
+      "bytes": 6311
+    },
+    "lean/EndpointFactorRestriction.lean": {
+      "sha256": "965f832578adaa8a7589f2a52295f2d81d89949841a7f3007333b50354b4fb51",
+      "bytes": 3721
+    },
+    "lean/EndpointMatchingRestriction.lean": {
+      "sha256": "8fdbcab62fa13817a985f96fc6871c67968bc00fc874211b5b2e1de3e3fec78d",
+      "bytes": 3557
+    },
+    "lean/EndpointReturnComponents.lean": {
+      "sha256": "92397922f34752f968ef6873e7eb0c67ae12aa5dcd2f138fe632fdc921d29a68",
+      "bytes": 5435
+    },
+    "lean/EndpointReturnCornerTools.lean": {
+      "sha256": "1b748d30861f5b1b0b939704fcd0ccdcededf93c3e60014035f5cce6f3833f55",
+      "bytes": 7998
+    },
+    "lean/EndpointReturnUncrossing.lean": {
+      "sha256": "dc3fe65ef2fecadb5362d49463fc39ec10ed55432f1b15c60ba1340184f2d849",
+      "bytes": 5688
+    },
+    "lean/EquivariantOddOrientation.lean": {
+      "sha256": "0dd970e6b86cbc5be2751285d518ecdaad0369a74fa7e8713f0c484994c4b1b2",
+      "bytes": 3780
+    },
+    "lean/EvenFactorHalfPrefixReduction.lean": {
+      "sha256": "f4be13de7e306e99ba8c28a205ba41348d6a5063f0ec74aae6668d282b211a34",
+      "bytes": 6821
+    },
+    "lean/EvenFactorHalfTurnReturn.lean": {
+      "sha256": "993fbe3b638fc2f713d1d9d6886395e1fb98e4b107c160ca40874ef305549f42",
+      "bytes": 4989
+    },
+    "lean/EvenFactorMixedContact.lean": {
+      "sha256": "79dca63549ec1bca35f34ed31200325724145b4ee6c14736a95cc7f9db7ddfb9",
+      "bytes": 8451
+    },
+    "lean/EvenFactorNoBypassContact.lean": {
+      "sha256": "0fbff852e16feb6cc8cadc6888b70c5c78354e92c135520fb05a3d012092d429",
+      "bytes": 4354
+    },
+    "lean/EvenFactorPairOrbitSource.lean": {
+      "sha256": "87c1d027fb33da2974c1f5f1afdddd6d563ac937216c8f3406c97faaa132812c",
+      "bytes": 5150
+    },
+    "lean/EvenFactorRunBound.lean": {
+      "sha256": "2e5a3640e78c5f61167cc0d1b8827471acc59425bbe5904bacf2b18ba44441ab",
+      "bytes": 3899
+    },
+    "lean/EvenGirthRigidity.lean": {
+      "sha256": "ed03576310b156945a96f4f9a1741828a129bad8d154744c8a81acb1340bd8d9",
+      "bytes": 8795
+    },
+    "lean/EvenGirthTheta.lean": {
+      "sha256": "2825ca5cfa43f0f659d42f55923c2988efd726d79074d4adb23f7928354eb0b7",
+      "bytes": 5127
+    },
+    "lean/EvenHalfFactorPrefixExclusion.lean": {
+      "sha256": "3222f19b6e078a93e1dbbf5b701c31c61642cbedc6a8cc93921d1eeb3eeb3b48",
+      "bytes": 4018
+    },
+    "lean/EvenMinimumFactorExternalNeighbour.lean": {
+      "sha256": "977b95d226ce4fea75389171b8281e9af2ba5a75d5a6111eeeac374c876702f9",
+      "bytes": 2884
+    },
+    "lean/EvenMixedSourceDichotomy.lean": {
+      "sha256": "36e63bcedfcb2792df5da7bf361326ba615501b870a4119fb8a620389a5b9a2a",
+      "bytes": 4379
+    },
+    "lean/EvenNonFullCycleAvoidance.lean": {
+      "sha256": "2809426da6f405818f1cbdee2f8077fd83f3b8e5b562e1f419501cc9cb193c15",
+      "bytes": 4066
+    },
+    "lean/EvenNonFullLinkBypass.lean": {
+      "sha256": "7723deeead674d3a05712fe75d1cf563ab1d2a92ddaad598b1c60f568bdc291f",
+      "bytes": 4305
+    },
+    "lean/EvenNonFullResidualBypass.lean": {
+      "sha256": "76da934aa799d00172c6c90b133c2624040794e3a151c62d2b00339a4302e0d6",
+      "bytes": 3688
+    },
+    "lean/EvenPairGeodesicDeletion.lean": {
+      "sha256": "0e3b0000b89d91e203e6e8301318467163351ea9da5e5a1d6269a23076f62313",
+      "bytes": 4031
+    },
+    "lean/EvenPairTransport.lean": {
+      "sha256": "8e98409f684f361034108302a481e4a4a6c5e9e911b025053b8aba4d03114937",
+      "bytes": 7789
+    },
+    "lean/EvenThetaRigidity.lean": {
+      "sha256": "80513f40fb3062fc70793daffef453b7cc35d04bf5981e43efcd59fa6732785e",
+      "bytes": 4095
+    },
+    "lean/EvenThetaRigidityOn.lean": {
+      "sha256": "4ca777a62983180bf2f68c5024d2f5d07cc5607654c5664788d55268d596543d",
+      "bytes": 4151
+    },
+    "lean/FFNoBypassStabilizer.lean": {
+      "sha256": "c52389e183eb5e32fd1220bc312204907867e221566865edd94fa832e54a8bd6",
+      "bytes": 8141
+    },
+    "lean/FactorComponentQuotient.lean": {
+      "sha256": "a5cb3faee288b359730b50c7104f285efeabc650fe972ec5e91c7976f05a27e4",
+      "bytes": 5618
+    },
+    "lean/FactorSubsetDeletion.lean": {
+      "sha256": "7f9c7e5b7a942898e2a0418d7eea1e308cc9e6d837a87fe649b7278364ae22a9",
+      "bytes": 1521
+    },
+    "lean/FactorTwoStepCycle.lean": {
+      "sha256": "b56ecf0a0f86b4489a0bc2b9e6d4b2d4c3f89eaada69e3a142d76ddf2c9214c0",
+      "bytes": 1164
+    },
+    "lean/FiniteOrientationBalance.lean": {
+      "sha256": "906d2f256ecb557674178a77d267611251afe6f48fa4cfa2738da8ba771c1c98",
+      "bytes": 968
+    },
+    "lean/FullLinkCompleteMixedOrbitBypass.lean": {
+      "sha256": "388741244b4c1edf07642a3c7aa034979a67f99dee12f3c56a4053b6c3ca89d0",
+      "bytes": 2266
+    },
+    "lean/FullLinkEvenLocalSwapDeletion.lean": {
+      "sha256": "932ba1e5ff0f94fc016beb5a2a83443c81c6a0fe04032867b6d297db469bf186",
+      "bytes": 3989
+    },
+    "lean/FullLinkEvenNontrivialStabilizerDeletion.lean": {
+      "sha256": "a9fa5b0e24c59899a2169169c15f792d9d13574dd726b758c0f4949d8d6d0cd8",
+      "bytes": 2079
+    },
+    "lean/GenericVTNoCutVertex.lean": {
+      "sha256": "a6241a6a72c004354de1caf53d4157b69636743ca7c52809bf172387ef535b5b",
+      "bytes": 2678
+    },
+    "lean/GeodesicEndpointReturnGeometry.lean": {
+      "sha256": "cc3d75626f9ceda23349bc92dce540396c264505633ce06f233e9c998261abfa",
+      "bytes": 4323
+    },
+    "lean/GeodesicEndpointReturnSupport.lean": {
+      "sha256": "9d3cc86159bd7d898a541922d0f75c3d0d16ce1a44c22c45515fe22b0130cf4b",
+      "bytes": 3960
+    },
+    "lean/GeodesicNeighbourBound.lean": {
+      "sha256": "0e8ddb29cbcf3a135486b5e34c26cc5d41ca6abf648d9cdbcf6e9869c6850c04",
+      "bytes": 4698
+    },
+    "lean/HalfFactorCycleChart.lean": {
+      "sha256": "72d0db67bd508076ce6b636a0cbce20bba3f432f9e988deed74a61e641e09488",
+      "bytes": 1620
+    },
+    "lean/InvariantMinimumTwoFactorDeletion.lean": {
+      "sha256": "2524d86948579167f3fd93a6014e29f2f2c10ee3701dd2fbb02427fdcf3b3a06",
+      "bytes": 1213
+    },
+    "lean/InvariantOddFactorMixedBypass.lean": {
+      "sha256": "81859f82001089bfa835f01d0274dafc1b4ac6a559b7614c1bdd6deada8d11e6",
+      "bytes": 3037
+    },
+    "lean/LocalBypass.lean": {
+      "sha256": "5c728f7ff6b0bbae42bf4b3a6240be34f9442903924d1958f84a72ad2688f373",
+      "bytes": 4473
+    },
+    "lean/LocalStabilizerPropagation.lean": {
+      "sha256": "ded664e8d6511b75d36f1b523bbd763b0365cef374e7cd4e479ee225c7fb5004",
+      "bytes": 2307
+    },
+    "lean/MatchingEdgeSwapAvoidance.lean": {
+      "sha256": "25ba2b517dab578a4827752eb9d0ad865d4f4d9fbe59f078595c8d099f48038b",
+      "bytes": 1209
+    },
+    "lean/MatchingFactorComponent.lean": {
+      "sha256": "17d7dbbc234d3227868a0b9b80023ced769fbf439a1e82c61d74239c20c8a0fb",
+      "bytes": 3111
+    },
+    "lean/MinimumCycleFactor.lean": {
+      "sha256": "5ba457b8345c0f698b83700d4783c421715d8341cb0f325c441fbb8783920c7a",
+      "bytes": 6513
+    },
+    "lean/MinimumCycleLocalLink.lean": {
+      "sha256": "db7531dbff020bbcf940ed53abf5c83fee820215afab8669126301b48d358805",
+      "bytes": 2515
+    },
+    "lean/MinimumCyclePairSupply.lean": {
+      "sha256": "7fef0988ec6f3bc614027ce21b6484946ded4e3125fafaf1f89111f3af542f1c",
+      "bytes": 852
+    },
+    "lean/MinimumCyclePairTransport.lean": {
+      "sha256": "24e188251bb33ab3e8855a31dfde2be659c34caad70fc3f82e9ee9a40d2c2b85",
+      "bytes": 5296
+    },
+    "lean/MinimumCycleSourceBranches.lean": {
+      "sha256": "045f036dbd4a3331026eff785c7cb4c354102c8fa37d813ecfe0850983a6674e",
+      "bytes": 3027
+    },
+    "lean/MinimumOddFactorGeodesicDeletion.lean": {
+      "sha256": "1ed6618ba57c3a81f681178e4a9f7937076a5f5830ece14a2f01662d461bd551",
+      "bytes": 2281
+    },
+    "lean/MixedCycleContact.lean": {
+      "sha256": "d94017557c6668e047fa2b2b0b5c8b8b5b6bb7748f7ef6551b8239d8a483f001",
+      "bytes": 14090
+    },
+    "lean/MixedCycleExistence.lean": {
+      "sha256": "b518762757b7c46e2ec854881b682aa2b2a6c63170b4c36c8cf594b1c5876946",
+      "bytes": 5291
+    },
+    "lean/MixedCycleOrbitSupply.lean": {
+      "sha256": "abc4e82717b52f42d0aaa5e0ba72c2dcc253f82d37359bddf9ba0b69e6ceffdb",
+      "bytes": 3765
+    },
+    "lean/MixedCycleTheta.lean": {
+      "sha256": "5a762028f3e547bc958fbacd63958ae4f764c77eac1f4182dd977db13c9711cf",
+      "bytes": 8373
+    },
+    "lean/MixedPairDartOrbit.lean": {
+      "sha256": "cf24f72573c065e0644b3c691ea5f6bc44ce3cdf64005377423f4b0c8625a03a",
+      "bytes": 3743
+    },
+    "lean/MixedPairOrbitSource.lean": {
+      "sha256": "87104075196a3281c006e642c3d275b73dfda6607a3dd647b7e08420c0d379fa",
+      "bytes": 4806
+    },
+    "lean/NeighbourOrbitSelection.lean": {
+      "sha256": "5fba459dad78ac5d5d2b7268d13fd54a7c969c61ff2dfb1077050ffb3147d449",
+      "bytes": 4191
+    },
+    "lean/NoOddTwoPairGlobal.lean": {
+      "sha256": "ee2b0f9fd44e2d9eb22df5059c44029e06cb3ac7d18c5ce20e1780a88eb6b4b2",
+      "bytes": 3208
+    },
+    "lean/NonmutualFactorSelection.lean": {
+      "sha256": "a7c51f622b06f9a747fc5e709a1fd74ad6936afda571ac1fe589d5e0932fb698",
+      "bytes": 1836
+    },
+    "lean/OddCycleLocalBypass.lean": {
+      "sha256": "e1ed2429871ff798f26b061ace9b30e0d103812ae5c89cc82c2ac6b2c238348b",
+      "bytes": 2697
+    },
+    "lean/OddCycleSelection.lean": {
+      "sha256": "ec4e9dd33a9c60968c431f9ebebe8cc3713d56e20a1ec919a12a5dc3ddc87875",
+      "bytes": 2748
+    },
+    "lean/OddFactorGeodesicDeletion.lean": {
+      "sha256": "331db805587160d0cfe521c1df30a519a53a5932ee6841be4cd42e0365777715",
+      "bytes": 3073
+    },
+    "lean/OddFactorLocalAssembly.lean": {
+      "sha256": "34ed677cabaf8684bfbaded243398ac98bdaf84136e6a4e6f03650eff036c08f",
+      "bytes": 2426
+    },
+    "lean/OddGirthBypass.lean": {
+      "sha256": "52a891b8300f0065b872f9e40d0ff422e124611c213772ca0bfcb2bfe13eef00",
+      "bytes": 9537
+    },
+    "lean/OrientedEvenFactorHalfTurn.lean": {
+      "sha256": "bc98f1c4dfe7f7ff6eabce06b92ef87ae4079c764208653e47e6e50ecb1c2fbb",
+      "bytes": 2037
+    },
+    "lean/OrientedEvenHalfPrefixExclusion.lean": {
+      "sha256": "dcb2a5969651d974bdeef8d7a74c74413f4c6b940aa22e9b6806991e4af225ee",
+      "bytes": 1684
+    },
+    "lean/OrientedEvenMixedBypass.lean": {
+      "sha256": "8681308a578b5399b9d7cbcaeaf0e50fb45eafe15934a5ffee426a2eedf0d29b",
+      "bytes": 2451
+    },
+    "lean/OrientedMixedBypass.lean": {
+      "sha256": "b26aa2149f7a30affb3cf7a639f4465ad096562807771ae167b44adb6f691ef9",
+      "bytes": 2310
+    },
+    "lean/PairOrbitRigidity.lean": {
+      "sha256": "9a94e44911e172dfd1c669be50d614be0893daad9d2a9bf323233135c0d46140",
+      "bytes": 1790
+    },
+    "lean/PairTransitiveGeodesicDeletion.lean": {
+      "sha256": "a8bf16208352a8f6344e064c866303c3b0ca2ed2c0e564bb408e0c16d938866c",
+      "bytes": 2253
+    },
+    "lean/ReflectedPrefixUncrossing.lean": {
+      "sha256": "943e114c3e4eb722540b6a347639f0ffc34879d611ffabf3dc0152fb937b2e37",
+      "bytes": 5006
+    },
+    "lean/ReversedEdgeGeodesics.lean": {
+      "sha256": "737aaa24c852c249ee9d4e2e7d8143d9ff7e65f9e79456de047da9618c5d33ba",
+      "bytes": 1588
+    },
+    "lean/ReversedPrefixGeodesics.lean": {
+      "sha256": "b198ca6c90b8b3b0a1e0ce5c29e5568511898cf145cba76b51df349f844309d9",
+      "bytes": 2560
+    },
+    "lean/SelectedMixedBoundary.lean": {
+      "sha256": "4f46af69e79020ce07c005bc355d14414b8f2a096d5f5171a62c372391a66b5a",
+      "bytes": 4354
+    },
+    "lean/SelectedOrientationBalance.lean": {
+      "sha256": "cddc40d6ed923576ca6f0968702479aa416d4a33ecbfef1592ec2b7e73d555a9",
+      "bytes": 2557
+    },
+    "lean/SingleMinimumPairDeletion.lean": {
+      "sha256": "04ed7949f10add40a901f8ac195eaadfa854727daf055a0d27db01230596ad85",
+      "bytes": 1459
+    },
+    "lean/SingleMinimumPairFirstEdge.lean": {
+      "sha256": "6b4d505348a1ce58993fef00523fc6363c2577cea46317ef07ae0dfb1e4e2a51",
+      "bytes": 2217
+    },
+    "lean/SingleMinimumPairNonFull.lean": {
+      "sha256": "c22f60a8a598072c88fae8dd4d69003ee131f63a92c2fb8303e52a217512e004",
+      "bytes": 2840
+    },
+    "lean/SinglePairEvenCompleteOrbitDeletion.lean": {
+      "sha256": "7f800ce8a209cc287f3aaefe3f6bd99aba847b9f73f2f5daf378c4e1be557a0e",
+      "bytes": 7334
+    },
+    "lean/SinglePairEvenFreeActionReduction.lean": {
+      "sha256": "4eb61265c60dc490c47c8f5e68169d042ea6c107b6fd63af97708edf12560e9a",
+      "bytes": 4313
+    },
+    "lean/SinglePairEvenOrientedDeletion.lean": {
+      "sha256": "c0817ba1b0a9ad2e9bf051a8a0a0df4c526df6c593f51c00251a2504eb9a5430",
+      "bytes": 6186
+    },
+    "lean/SinglePairEvenResidualReduction.lean": {
+      "sha256": "8f322f0fc085ff7a587ea9838f4e78e8482ead9591e2e1a22cba5eb7ab04fe49",
+      "bytes": 2999
+    },
+    "lean/SquareBypass.lean": {
+      "sha256": "ea7e18280bcf9616d1ce7440285f566bbcd2e04def4f341fd80fb59ca546585b",
+      "bytes": 10807
+    },
+    "lean/ThetaCompletePairOrbitWitness.lean": {
+      "sha256": "02478052aee8012a17e0578383df9b1dd1d8818ecc3fa979281fa5fc9ec1c85b",
+      "bytes": 2379
+    },
+    "lean/ThetaMatchingPair.lean": {
+      "sha256": "8475ae6a623c5e5b290376965ef6023476271b760670e40368897d16c7395241",
+      "bytes": 2859
+    },
+    "lean/ThetaMixedOrientationWitness.lean": {
+      "sha256": "2a43d06e11e1d84e8e4e024742d84e79e269adb5ee138403bf53e602a7200328",
+      "bytes": 3573
+    },
+    "lean/ThetaMixedPairOrbitWitness.lean": {
+      "sha256": "a72824bba3425d0c88ce86bf99e82fdbaf15ebf8f0b11a62b5865ebeccf9677f",
+      "bytes": 3026
+    },
+    "lean/ThetaSelectedGraph.lean": {
+      "sha256": "94644e54b380d7b620a6edf12f5e05f34a59428a9651a67bb7ba1749d4746462",
+      "bytes": 18596
+    },
+    "lean/TwoFactorCycleOffsetRotation.lean": {
+      "sha256": "66a410cec32d1630eb40f1800c505ecbec717c8584c1a78317a843920c9b67dd",
+      "bytes": 5082
+    },
+    "lean/TwoFactorCycleRotation.lean": {
+      "sha256": "ab95e1f3ebdae9c38abc9e39e95562cc4c11be0e8c9d89938103cfc7d78c304d",
+      "bytes": 5994
+    },
+    "lean/TwoFactorPrefixAlignment.lean": {
+      "sha256": "aa9afa58d05198a5f02ed718de94659e17eb699d1ee8d1654191f9ffd707fe72",
+      "bytes": 4365
+    },
+    "lean/TwoPairEvenLocalSwapDeletion.lean": {
+      "sha256": "afa18cb09145fdc214d1e329bac6d523a121b6bb2c2209242d01e4cae7eab272",
+      "bytes": 6137
+    },
+    "lean/TwoPairEvenNontrivialStabilizerDeletion.lean": {
+      "sha256": "01d41ed25b1620242875b9c83a6fdfd3fc707e8f07900133b418f41e4da02903",
+      "bytes": 1414
+    },
+    "lean/TwoRegularCycleSupply.lean": {
+      "sha256": "3bb12182c9241ca66fd38178fb97799ea5ef9bd468a02ad070cfc1e1b354d021",
+      "bytes": 2232
+    },
+    "lean/TwoRegularMinimumCycleLength.lean": {
+      "sha256": "03f385385508bc75d2cda253a2c14483ef5dc8bd827e27617b7e5632ffae8b30",
+      "bytes": 2893
+    }
+  }
+}
