@@ -1,0 +1,17 @@
+/mnt/c/Projets C/gillibert/fair-traversal/isolated-odd-gp-involutory-audit/Symmetrization.lean:14:0: warning: automatically included section variable(s) unused in theorem `GillibertFairTraversal.averagedCoverage_smul`:
+  [Fintype E]
+  [DecidableEq Γ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype E] [DecidableEq Γ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'GillibertFairTraversal.averagedCoverage_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.exists_uniform_positive_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+/mnt/c/Projets C/gillibert/fair-traversal/isolated-odd-gp-involutory-audit/Symmetrization.lean:50:0: warning: automatically included section variable(s) unused in theorem `GillibertFairTraversal.total_averagedCoverage`:
+  [DecidableEq Γ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq Γ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'GillibertFairTraversal.total_averagedCoverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.transitive_coverage_equation' depends on axioms: [propext, Classical.choice, Quot.sound]

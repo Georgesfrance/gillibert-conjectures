@@ -1,0 +1,2 @@
+'GillibertFairTraversal.GeneralizedPetersen.outer_adj' depends on axioms: [propext, Quot.sound]
+'GillibertFairTraversal.GeneralizedPetersen.inner_adj' depends on axioms: [propext, Quot.sound]

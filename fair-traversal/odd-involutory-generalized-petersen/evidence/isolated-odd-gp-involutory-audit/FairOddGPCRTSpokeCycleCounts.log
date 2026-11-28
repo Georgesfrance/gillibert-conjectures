@@ -1,0 +1,4 @@
+'GillibertFairTraversal.OddGPCRT.pairCycle_spoke_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.OddGPCRT.tripleCycle_spoke_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.OddGPCRT.pairCut_spoke_step_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.OddGPCRT.tripleCut_spoke_step_count' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'GillibertFairTraversal.GeneralizedPetersen.split_coprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.GeneralizedPetersen.split_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.GeneralizedPetersen.split_crt_step' depends on axioms: [propext, Classical.choice, Quot.sound]

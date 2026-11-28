@@ -1,0 +1,2 @@
+'GillibertFairTraversal.GeneralizedPetersen.graph' depends on axioms: [propext, Quot.sound]
+'GillibertFairTraversal.GeneralizedPetersen.spoke_adj' depends on axioms: [propext, Quot.sound]

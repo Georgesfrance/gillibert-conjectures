@@ -1,0 +1,110 @@
+INDEPENDENT MATHEMATICAL AUDIT OF THE ODD INVOLUTORY GP NOTE
+Ordinary mathematical review only. No Lean check, numerical campaign,
+external submission, novelty claim, or modification of gelled sources.
+
+VERDICT
+ODD-INVOLUTORY-GP-HIGH-FAIR-PROOF.txt supplies a complete ordinary proof
+for every odd n>=3 and k with k^2=1 modulo n. The full Fair Traversal
+conjecture remains open. The finite implementation replays are not used
+as a substitute for any argument below.
+
+CRT AND DEGREES
+Each odd prime power dividing n divides exactly one of k-1,k+1, since
+their gcd divides 2. Thus r=gcd(n,k-1), s=gcd(n,k+1) are coprime odd
+integers with rs=n. Also gcd(n,k)=1. On either ring, the selected edge
+starting at i is chosen exactly when i mod r is even. At a vertex with
+residue t, its two ring-edge starts have residues t and t-1 mod r.
+For t=0 both are even (0 and r-1); for every nonzero t exactly one is
+even. Deleting just the spokes at residue 0 therefore makes every
+vertex have degree 2. This degree calculation alone does not establish
+connectivity; the note's following explicit classification does.
+
+THE 6s-CYCLE
+For x in D={0,r,...,(s-1)r}, the six vertices before the next segment are
+ u_x, u_(x+1), v_(x+1), v_(x+1-k), v_(x+1-2k), u_(x+1-2k).
+Their (layer,residue mod r) pairs are respectively
+ (u,0),(u,1),(v,1),(v,0),(v,-1),(u,-1).
+These are six different categories because r>=3. Each consecutive pair
+is a selected edge: the two backwards inner edges start at residues 0
+and -1=r-1, both even; both spokes lie outside D; the last outer edge
+starts at -1 and ends at 0. The next segment begins at x+2(1-k).
+Since gcd(n,1-k)=r and n is odd, translation by 2(1-k) has exact order
+s and acts transitively on D. Within each of the six categories, the
+labels are fixed translates of x, hence are injective in x. The first
+6s vertices are therefore distinct and exhaust that triple band; only
+the endpoint at the end of all s segments returns to u_x. This is an
+actual simple cycle of length 6s.
+
+THE 4s-CYCLES
+For an even a in {2,4,...,r-3}, start with any x congruent to a mod r.
+The four vertices before the next segment are
+ u_x,u_(x+1),v_(x+1),v_(x+1-k).
+Their distinct categories are (u,a),(u,a+1),(v,a+1),(v,a).
+All four segment edges are selected, and the next segment starts at
+x+(1-k). This translation has exact order s on the residue-a class.
+The same categorywise injectivity proves one actual cycle of length 4s,
+not several shorter cycles. These pair bands together with {-1,0,1}
+partition all residues. Total length is
+ 6s+4s*(r-3)/2=2rs=2n.
+Thus every connected component has been classified.
+
+CUTS AND JOINS REALLY PRODUCE ONE HP
+There are (r-1)/2 components. Cutting the selected outer edges at labels
+0,2,...,r-3 cuts exactly one edge per component: label 0 in the triple
+band and label a in its own pair band. Every component becomes a
+spanning path with endpoints (u_a,u_(a+1)). The actual outer edges at
+odd starts 1,3,...,r-4 were absent from the factor. Adding them chains
+the component paths in band order, from u_0 to u_(r-2). Distinct paths
+have disjoint vertices, so this concatenation visits every vertex once.
+For r=3 there is one component, one cut and no added joins. No spoke
+is removed or added during reconnection; exactly h=n-s spokes remain.
+As r>=3, 3h>=2n, strictly greater than 2n-1.
+
+PRISM BOUNDARY CASES
+If r=1 or s=1 then k=-1 or +1 modulo n respectively. The listed quartets
+with odd starts 1,3,...,n-2 cover both layers on labels 1,...,n-1.
+Successive quartets join by a genuine inner +/-1 edge. The last v_(n-1)
+joins to v_0, then its spoke reaches u_0. Thus all 2n vertices and all n
+spokes are used once. This includes n=3 with exactly one quartet.
+
+OPTIONAL UNIFICATION, NOT NEEDED FOR CORRECTNESS
+The band classification and cut argument actually need only r>=3 and
+odd s>=1. When s=1 each displayed translation has order 1, and the
+category argument still proves the 6- and 4-cycles. It yields h=n-1 in
+the prism k=1 case, enough for the Fair mixture. Replacing k by -k does
+not change the undirected graph; doing this when r=1 ensures r>=3.
+Consequently all cases could be proved by the band construction alone,
+but the separate prism proof in the reviewed note is already valid.
+
+FAIR FAMILY AND THE STRICTNESS POINT
+The one-spoke LOW is actual: its two ring traversals are bijective
+because k is a unit, and the joining spoke is at label 0. For the HIGH
+constructed above, 3h>2n-1. Hence A=3h-2n+1>0 and B=2n-4>0. The
+weak abstract bound h>=ceil((2n-1)/3) would allow A=0 in an equality
+case, but the witnesses here satisfy the strict inequality. There is
+therefore no gap in the claim that both actual repetition counts are
+positive; retaining this strict witness estimate avoids ambiguity.
+
+The maps rho^j and rho^j sigma are 2n distinct automorphisms: the first
+preserve layers, the second swap them, and sigma^2=1 because k^2=1.
+They form the semidirect action with sigma rho sigma=rho^k. The n
+spokes are one orbit. Sigma maps an outer edge to an inner edge, and
+rotations cover all n edges in each ring, giving the second orbit of
+size 2n. Neither orbit statement assumes a classification of the full
+automorphism group.
+
+The weighted spoke total is
+ A+B*h=(h-1)(2n-1),
+and the weighted ring-edge total is twice this number. Averaging over
+the actual 2n-element action gives every actual edge exactly
+ K=2(h-1)(2n-1)>0
+uses. The number of paths, counting repetitions, is
+ R=2n*(A+B)=6n(h-1).
+The consistency identity K*(3n)=R*(2n-1) also holds. This is a genuine
+finite Fair family; no degree-only or component-count-only inference
+is hidden in the proof.
+
+SCOPE
+All odd n>=3 with k^2=1 modulo n are covered. Primality, squarefreeness,
+and a classification of all vertex-transitive GP parameters are not
+assumed. Odd k^2=-1 modulo n and universal Fair Traversal are not proved.

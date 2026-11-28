@@ -1,0 +1,1 @@
+'GillibertFairTraversal.OddGPCRT.globalBandPartitionEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]

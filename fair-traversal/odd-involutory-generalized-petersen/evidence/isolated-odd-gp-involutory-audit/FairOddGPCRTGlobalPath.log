@@ -1,0 +1,9 @@
+'GillibertFairTraversal.OddGPCRT.bridge_triple_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.OddGPCRT.bridge_pair_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.OddGPCRT.globalHighOrder_consecutive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.OddGPCRT.globalHighWalk_isHamiltonian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.OddGPCRT.exists_actual_odd_crt_hamiltonian_path' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

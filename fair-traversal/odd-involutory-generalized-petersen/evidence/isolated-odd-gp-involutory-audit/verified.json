@@ -1,0 +1,17 @@
+{
+  "status": "VERIFIED_EXACT_SOURCE_ISOLATED_BUILD",
+  "theorem": "GillibertFairTraversal.GeneralizedPetersen.fair_odd_generalized_petersen_of_square_one",
+  "modules_recompiled": 41,
+  "source_hashes_match_live_worktree": true,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "dependency_warning_counts": {
+    "TruncationReduction": 2,
+    "Symmetrization": 2
+  },
+  "scope": "Odd-ring involutory GP family only; not the full Fair Traversal catalogue conjecture.",
+  "full_catalogue_solution": false
+}

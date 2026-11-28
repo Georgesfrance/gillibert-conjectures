@@ -1,0 +1,97 @@
+﻿ODD INVOLUTORY GENERALIZED PETERSEN GRAPHS: HIGH-SPOKE HP
+Readable ordinary proof, 2026-11-28. Lean instantiation recorded below.
+No novelty claim.
+
+Let n>=3 be odd and k^2=1 modulo n. GP(n,k) has outer vertices u_i,
+inner vertices v_i, outer edges u_i u_(i+1), inner edges v_i v_(i+k),
+and matching spokes u_i v_i, all indices modulo n.
+
+Claim: a genuine Hamilton path exists with at least ceil((2n-1)/3)
+spokes. Consequently GP(n,k) is Fair, by the explicit finite family below.
+This is a conditional parameter class, not the complete Fair conjecture.
+
+1. CRT splitting and exceptional prisms.
+Put r=gcd(n,k-1), s=gcd(n,k+1). Since n is odd and gcd(k-1,k+1)|2,
+each prime-power factor of n divides exactly one of k-1,k+1. Hence
+rs=n, gcd(r,s)=1, k=1 mod r, k=-1 mod s. If r=1 or s=1, then k=-1
+or +1 modulo n; both describe the ordinary prism, not a new twisted
+case. There is an HP using every spoke:
+concatenate the quartets (v_i,u_i,u_(i+1),v_(i+1)) for i=1,3,...,n-2,
+then append (v_0,u_0). The joins are inner +/-1 edges. Every vertex
+occurs exactly once, including n=3. So assume r,s>=3 henceforth.
+
+2. An explicit saturated partial factor.
+Delete precisely the spokes at labels D={0,r,2r,...,(s-1)r}.
+For both layers select the cycle edge starting at label i iff the least
+nonnegative residue i mod r is even. In the outer layer its endpoint is
+i+1; in the inner layer its endpoint is i+k. Since k=1 mod r, a vertex
+of residue0 has two selected cycle edges; every other vertex has exactly
+one. Together with the retained spokes, every vertex has degree two.
+No connectivity inference from degrees alone is used below.
+
+3. Actual connected components of that factor.
+The residue classes {-1,0,1} form one cycle of length6s. Starting at
+u_x with x=0 mod r, the six-edge segment is
+u_x, u_(x+1), v_(x+1), v_(x+1-k), v_(x+1-2k),
+u_(x+1-2k), u_(x+2-2k).
+It advances x by 2(1-k). This translation has order s on D because
+1-k has gcd r with n and s is odd. Its s translates visit all2s vertices
+of residue0 and all4s vertices of residues +/-1. They are distinct
+before return; thus this is genuinely one6s-cycle.
+
+For each even a in {2,4,...,r-3}, residues {a,a+1} form one cycle4s.
+The four-edge segment
+u_x, u_(x+1), v_(x+1), v_(x+1-k), u_(x+1-k)
+advances x by 1-k. Its order is s, so it exhausts the4s vertices of
+that band before return. These bands and the triple band partition
+all vertices. This proves the full component classification, not just
+a numerical count suggested by examples.
+
+4. Reconnect all bands, with zero further spoke loss.
+Cut the outer edges (u_0,u_1),(u_2,u_3),...,(u_(r-3),u_(r-2)).
+There is exactly one cut edge in each of the previously proved cycles.
+Each component therefore becomes a genuine spanning path, with endpoints
+(u_0,u_1), then (u_2,u_3), and so on. Add the actual outer edges
+(u_1,u_2),(u_3,u_4),...,(u_(r-4),u_(r-3)).
+They concatenate those disjoint paths into a single Hamilton path from
+u_0 to u_(r-2). For r=3 there is one cycle, one cut, no joins; this
+boundary case is included. No selected matching edge is changed.
+Thus the final HP has h=n-s spokes. Since r>=3, s=n/r<=n/3, so
+3h>=2n>2n-1. This meets the required HIGH bound.
+
+5. Explicit ordinary Fair family (also records the LOW obligation).
+A LOW HP with exactly one spoke is outer order1,...,n-1,0 followed by
+inner order0,k,...,(n-1)k. Since gcd(n,k)=1 it covers all2n vertices.
+Let h be the HIGH spoke count (n-s above, or n in the prism case).
+Use A=3h-2n+1 copies of LOW and B=2n-4 copies of HIGH. Both are
+positive integers. Translate each by all2n automorphisms rho^j and
+rho^j sigma, where rho increments labels and sigma swaps layers while
+multiplying labels by k. Sigma is a genuine automorphism since k^2=1.
+These maps act transitively on the n matching edges and on the2n rim
+edges separately. Each seed has2n-1 edges. The identity
+3(A+B*h)=(A+B)(2n-1)
+therefore gives uniform coverage of EVERY actual edge, not merely a
+coarse unverified color mixture. The family has
+R=6n(h-1) actual HPs and K=2(h-1)(2n-1) coverage per edge.
+
+Scope: ordinary complete proof for odd n with k^2=1 mod n. Together
+with the earlier even-n odd-k construction this addresses the k^2=1
+VT parameter family. It does not cover odd k^2=-1 mod n in general,
+and is not a solution of universal Fair Traversal.
+
+LEAN INSTANTIATION
+GillibertFairTraversal.GeneralizedPetersen.fair_odd_generalized_petersen_of_square_one
+in FairOddGeneralizedPetersenFairness.lean proves the whole odd-n square-one
+family, with n>=3 and any natural k. It has no HP, profile, action or Fair
+premise. Final axioms: propext, Classical.choice, Quot.sound.
+The formal prism branch may use the unified bands with r=n,s=1 and
+HIGH=n-1 rather than the alternative all-spoke prism path displayed above.
+Exact-source isolated rebuild evidence accompanies the published archive.
+
+Concrete formula replay (stdlib, no solver/search):
+verify_gp_odd_involutory_high_construction.py
+writes gp-odd-involutory-high-construction-check.json.
+Parameters checked: (15,4),(35,6),(63,8),(65,14),(105,29).
+Initial factor components, every actual path vertex/edge, endpoint,
+spoke count and HIGH threshold are checked. Parent independent audit
+is a separate step; this replay alone does not prove the general claim.

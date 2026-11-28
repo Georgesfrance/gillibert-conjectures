@@ -1,0 +1,2 @@
+'GillibertFairTraversal.OddGPCRT.pairCycleEquiv_next_adj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.OddGPCRT.tripleCycleEquiv_next_adj' depends on axioms: [propext, Classical.choice, Quot.sound]

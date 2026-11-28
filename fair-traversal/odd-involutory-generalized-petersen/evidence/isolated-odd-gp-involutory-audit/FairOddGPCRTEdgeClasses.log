@@ -1,0 +1,5 @@
+'GillibertFairTraversal.OddGPCRT.spokes_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.OddGPCRT.cycles_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.OddGPCRT.spokes_stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.OddGPCRT.spokes_transitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.OddGPCRT.cycles_transitive' depends on axioms: [propext, Classical.choice, Quot.sound]

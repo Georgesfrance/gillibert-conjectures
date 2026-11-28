@@ -1,0 +1,8 @@
+'GillibertFairTraversal.OddGPCRT.globalSpokeStep_triple_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.OddGPCRT.globalSpokeStep_pair_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.OddGPCRT.globalSpokeStep_bridge_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.OddGPCRT.globalHigh_spoke_step_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.OddGPCRT.globalHighWalk_spoke_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.OddGPCRT.exists_actual_odd_crt_high' depends on axioms: [propext, Classical.choice, Quot.sound]

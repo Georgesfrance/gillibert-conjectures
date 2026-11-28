@@ -1,0 +1,2 @@
+'GillibertFairTraversal.CyclicVoltage.external_edge' depends on axioms: [propext, Quot.sound]
+'GillibertFairTraversal.CyclicVoltage.vertical_edge_of_one_ne_zero' depends on axioms: [propext, Quot.sound]

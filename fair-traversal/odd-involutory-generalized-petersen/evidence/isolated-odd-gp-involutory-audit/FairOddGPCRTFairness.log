@@ -1,0 +1,9 @@
+'GillibertFairTraversal.OddGPCRT.seed_spoke_count_eq_raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.OddGPCRT.crt_step_isUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.OddGPCRT.exists_actual_crt_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.OddGPCRT.fair_odd_crt_of_coprime_parameters' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.OddGPCRT.fair_generalized_petersen_of_odd_crt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

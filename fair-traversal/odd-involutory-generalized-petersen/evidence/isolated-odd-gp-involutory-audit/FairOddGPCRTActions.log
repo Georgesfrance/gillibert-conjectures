@@ -1,0 +1,3 @@
+'GillibertFairTraversal.OddGPCRT.shift' depends on axioms: [propext, Quot.sound]
+'GillibertFairTraversal.OddGPCRT.swapReflect' depends on axioms: [propext, Quot.sound]
+'GillibertFairTraversal.OddGPCRT.layerAut_vertex_transitive' depends on axioms: [propext, Quot.sound]

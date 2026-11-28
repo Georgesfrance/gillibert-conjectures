@@ -1,0 +1,2 @@
+'GillibertFairTraversal.GeneralizedPetersen.adjacency_opposite_step_iff' depends on axioms: [propext, Quot.sound]
+'GillibertFairTraversal.GeneralizedPetersen.oppositeStepIso' depends on axioms: [propext, Quot.sound]
