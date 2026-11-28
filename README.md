@@ -47,3 +47,5 @@ Mathlib est une dependance externe, soumise a sa propre licence.
 - [Geodesic Deletion : famille cubique à relation m f² m=f⁻², sans restriction de maille](geodesic-deletion/oriented-double-run-inversion/README.md), vérifiée indépendamment en Lean.
 
 - [Geodesic Deletion : branches commuting et inverting réunies, sans restriction de maille](geodesic-deletion/oriented-double-run-normalized-square/README.md), vérifié indépendamment en Lean.
+
+- [Fair Traversal : critère pondéré global vers famille équitable exacte](fair-traversal/global-weighted-criterion/README.md), vérifié indépendamment en Lean.

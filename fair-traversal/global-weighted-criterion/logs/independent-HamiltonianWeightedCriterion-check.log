@@ -1,0 +1,5 @@
+'GillibertFairTraversal.graphWalkWeight_eq_sum_indicator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.sum_edgeSet_indicator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.fair_of_forall_weighted_hamiltonian_witnesses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
