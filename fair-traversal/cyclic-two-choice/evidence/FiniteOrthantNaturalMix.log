@@ -1,0 +1,14 @@
+/mnt/c/Projets C/gillibert/fair-traversal/isolated-orthant-natural-mix/e4fb141c29fa30c6/FiniteOrthantNaturalMix.lean:51:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'GillibertFairTraversal.zero_mem_rational_convexHull_of_strict_orthants' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.exists_indexed_natural_mix_of_strict_orthants' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

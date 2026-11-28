@@ -1,0 +1,7 @@
+GillibertFairTraversal.CyclicTwoChoice.fair_cyclic_two_choice : ∀ (c mu : ℕ) (hc : 3 ≤ c) (hmu : 2 ≤ mu)
+  (alpha beta : ZMod c → ZMod mu),
+  (∀ (v : ZMod c), IsUnit (beta v - alpha v)) →
+    GillibertFairTraversal.Fair (GillibertFairTraversal.CyclicTwoChoice.graph c mu alpha beta)
+'GillibertFairTraversal.CyclicTwoChoice.fair_cyclic_two_choice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

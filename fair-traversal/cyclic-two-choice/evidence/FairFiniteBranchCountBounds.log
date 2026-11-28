@@ -1,0 +1,2 @@
+'GillibertFairTraversal.sum_constant_off_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.branch_counts_total_and_dominance' depends on axioms: [propext, Classical.choice, Quot.sound]

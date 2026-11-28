@@ -1,0 +1,9 @@
+'GillibertFairTraversal.CyclicTwoChoice.NaturalBalancing.matchingCount_eq_highRimTotal_add_one' depends on axioms: [propext]
+'GillibertFairTraversal.CyclicTwoChoice.NaturalBalancing.coefficients_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.CyclicTwoChoice.NaturalBalancing.target_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.CyclicTwoChoice.NaturalBalancing.weighted_matching_profile' depends on axioms: [propext]
+'GillibertFairTraversal.CyclicTwoChoice.NaturalBalancing.weighted_rim_profile' depends on axioms: [propext]

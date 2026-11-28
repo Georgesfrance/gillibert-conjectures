@@ -1,0 +1,9 @@
+'GillibertFairTraversal.CyclicTwoChoice.highPrefixBlock_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.CyclicTwoChoice.highPrefixBlock_ne_branch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.CyclicTwoChoice.exists_unique_high_prefix_index' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

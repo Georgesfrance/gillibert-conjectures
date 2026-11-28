@@ -1,0 +1,17 @@
+{
+  "status": "MODULAR_VERIFIED",
+  "theorem": "GillibertFairTraversal.CyclicTwoChoice.fair_cyclic_two_choice",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "new_modules": [
+    "FairCyclicTwoChoiceNaturalBalancing",
+    "FairCyclicTwoChoiceFairness"
+  ],
+  "reused_count": 58,
+  "source_hashes_after_match": true,
+  "pin": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "full_fair_result": false
+}

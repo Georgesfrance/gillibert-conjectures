@@ -1,0 +1,8 @@
+Try this:
+  [apply] abel_nf
+Try this:
+  [apply] abel_nf
+'GillibertFairTraversal.CyclicTwoChoice.deck_preserves_adjacency' depends on axioms: [propext, Quot.sound]
+'GillibertFairTraversal.CyclicTwoChoice.deckAut' depends on axioms: [propext, Quot.sound]
+'GillibertFairTraversal.CyclicTwoChoice.deckHom' depends on axioms: [propext, Quot.sound]
+'GillibertFairTraversal.CyclicTwoChoice.deck_phase_transitive' depends on axioms: [propext, Quot.sound]

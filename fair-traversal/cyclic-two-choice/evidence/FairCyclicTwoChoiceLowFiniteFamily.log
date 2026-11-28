@@ -1,0 +1,30 @@
+/mnt/c/Projets C/gillibert/fair-traversal/isolated-fair-modular/cyclic-two-choice-low-finite-family/c64044822bafab6e/FairCyclicTwoChoiceLowFiniteFamily.lean:23:13: warning: This simp argument is unused:
+  eq_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [he]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/mnt/c/Projets C/gillibert/fair-traversal/isolated-fair-modular/cyclic-two-choice-low-finite-family/c64044822bafab6e/FairCyclicTwoChoiceLowFiniteFamily.lean:41:8: warning: This simp argument is unused:
+  hpair
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hpair', ZMod.card]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/mnt/c/Projets C/gillibert/fair-traversal/isolated-fair-modular/cyclic-two-choice-low-finite-family/c64044822bafab6e/FairCyclicTwoChoiceLowFiniteFamily.lean:49:14: warning: This simp argument is unused:
+  hpair'
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hpair, ZMod.card]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'GillibertFairTraversal.CyclicTwoChoice.lowFamilyIndex_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.CyclicTwoChoice.lowFamily_matching_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.CyclicTwoChoice.lowFamily_alpha_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.CyclicTwoChoice.lowFamily_beta_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.CyclicTwoChoice.exists_low_finite_family_profiles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

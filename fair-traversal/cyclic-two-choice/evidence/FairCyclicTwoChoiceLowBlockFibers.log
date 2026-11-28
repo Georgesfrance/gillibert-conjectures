@@ -1,0 +1,7 @@
+'GillibertFairTraversal.CyclicTwoChoice.lowBlockAt_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.CyclicTwoChoice.low_bridge_not_initial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.CyclicTwoChoice.exists_unique_low_bridge_index' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,35 @@
+'GillibertFairTraversal.fair_implies_hasHamiltonianPath' depends on axioms: [propext, Classical.choice, Quot.sound]
+/mnt/c/Projets C/gillibert/fair-traversal/isolated-dihedral-six-path-audit/TruncationReduction.lean:37:0: warning: automatically included section variable(s) unused in theorem `GillibertFairTraversal.restricted_incidence_total`:
+  [Fintype E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'GillibertFairTraversal.restricted_incidence_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.uniform_restricted_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.uniform_cover_extract_sparse_member' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.uniform_cover_extract_sparse_member_finset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.projectedWalk_length' depends on axioms: [propext]
+'GillibertFairTraversal.mem_projectedWalk_support' depends on axioms: [propext, Quot.sound]
+'GillibertFairTraversal.projectedWalk_isHamiltonian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.blockTransitions_eq_filtered_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.cliqueTruncation_projection' depends on axioms: [propext]
+'GillibertFairTraversal.externalMatching_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.cliqueTruncation_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.cliqueTruncation_card_vertices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.cliqueTruncation_card_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.cliqueTruncation_fst_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+/mnt/c/Projets C/gillibert/fair-traversal/isolated-dihedral-six-path-audit/TruncationReduction.lean:436:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'GillibertFairTraversal.fair_projection_hasHamiltonianPath' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.fair_cliqueTruncation_implies_hasHamiltonianPath' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

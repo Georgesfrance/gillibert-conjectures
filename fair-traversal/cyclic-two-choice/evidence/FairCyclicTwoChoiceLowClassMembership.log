@@ -1,0 +1,3 @@
+'GillibertFairTraversal.CyclicTwoChoice.low_pair_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.CyclicTwoChoice.low_phase_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.CyclicTwoChoice.low_bridge_class' depends on axioms: [propext, Classical.choice, Quot.sound]

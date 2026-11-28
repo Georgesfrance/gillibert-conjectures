@@ -1,0 +1,153 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[margin=25mm]{geometry}
+\newtheorem{theoreme}{Théorème}
+\newcommand{\Z}{\mathbb Z}
+\title{Parcours équitables dans une famille de graphes en anneau}
+\author{Georges Gillibert, avec l'assistance de Codex}
+\date{28 novembre 2026}
+\begin{document}
+\maketitle
+\noindent Ce texte expose un résultat partiel concernant la conjecture de
+Luc Gillibert. La conjecture générale reste ouverte. Le théorème ci-dessous
+est vérifié en Lean, sans \texttt{sorry}; ses seuls axiomes sont
+\texttt{propext}, \texttt{Classical.choice} et \texttt{Quot.sound}.
+
+\begin{theoreme}
+Soient $c\geq3$, $\mu\geq2$ et $\alpha_i,\beta_i\in\Z/\mu\Z$, pour
+$i\in\Z/c\Z$. Supposons chaque $\beta_i-\alpha_i$ inversible.
+Considérons les sommets $L_i(x),R_i(x)$, $x\in\Z/\mu\Z$, et les arêtes
+\[
+ R_{i-1}(x)L_i(x),\qquad
+ L_i(x)R_i(x+\alpha_i),\qquad L_i(x)R_i(x+\beta_i).
+\]
+Il existe une famille finie non vide de chemins hamiltoniens, avec
+répétitions autorisées, dans laquelle chaque arête apparaît le même
+nombre strictement positif de fois.
+\end{theoreme}
+
+\noindent Aucune transitivité sur les sommets n'est supposée.
+Posons $k=c\mu$. Le graphe a $2k$ sommets. Notons $M_i$ la classe des
+arêtes du premier type arrivant dans le bloc $i$, et $F_{i,0},F_{i,1}$
+les deux autres classes. Chaque classe contient $\mu$ arêtes. Les
+translations simultanées $x\mapsto x+t$ sont des automorphismes et
+agissent régulièrement sur chacune de ces $3c$ classes.
+
+Les deux types $F$ d'un bloc forment un cycle de longueur $2\mu$ : deux
+pas successifs changent la phase de $\beta_i-\alpha_i$, qui engendre
+$\Z/\mu\Z$. Les classes sont distinctes et partitionnent les arêtes.
+
+\paragraph{1. Des chemins qui utilisent tout le matching.}
+Fixons un bloc de branchement $b$, et une couleur $\sigma_i\in\{0,1\}$
+dans chaque autre bloc. Partant de $R_b(q)$, suivons le matching, puis
+alternons une arête de la couleur choisie et une arête du matching,
+jusqu'à $L_b(q+s)$. Ce segment visite une fois chaque type de port,
+soit $2c$ sommets, avec une phase égale à $q$ plus une constante fixe.
+Il utilise $c$ arêtes du matching et $c-1$ arêtes $F$.
+
+Le raccord au segment suivant peut employer l'une des deux arêtes du
+bloc $b$. Les deux incréments possibles de phase sont $a=s+\alpha_b$
+et $d=s+\beta_b$; leur différence est inversible. Il existe un ordre
+de tous les éléments de $\Z/\mu\Z$ dont les pas sont $a$ ou $d$.
+En effet, si $a$ a ordre $f$, les classes de $\langle a\rangle$ sont
+engendrées par $d-a$. Si leur nombre est $g$, l'ordre
+\[
+ (d-a)j+ia\quad (0\leq j<g,\ 0\leq i<f),
+\]
+par blocs successifs, a des pas $a$ dans chaque bloc et $d$ entre blocs.
+Les classes sont distinctes et couvrent tout le groupe.
+
+Concaténons les segments selon cet ordre, sans raccord final. Chaque
+type de port est couvert exactement une fois : c'est un vrai chemin
+hamiltonien. Il emploie $\mu$ arêtes de chaque $M_i$, $\mu$ arêtes
+de la couleur choisie dans chaque bloc différent de $b$, et $\mu-1$
+arêtes $F$ au total dans le bloc $b$.
+
+\paragraph{2. Équilibrer les deux couleurs dans chaque bloc.}
+Pour chaque choix $\sigma\in\{0,1\}^c$, prenons les $c$ chemins précédents,
+un pour chaque branchement. Appelons cette famille $H_\sigma$.
+Dans chaque bloc, elle utilise $k$ arêtes de $M_i$ et $k-1$ arêtes $F$.
+Si $v_i(\sigma)$ désigne la différence des comptes $F_{i,0}-F_{i,1}$,
+alors
+\[
+ v_i(\sigma)\geq(c-2)\mu+1>0\quad\hbox{si }\sigma_i=0,
+\]
+et $v_i(\sigma)\leq-((c-2)\mu+1)<0$ si $\sigma_i=1$.
+Les $c-1$ chemins non branchés en $i$ donnent ce signe, même après
+la contribution des $\mu-1$ arêtes du chemin branché.
+
+L'origine appartient à l'enveloppe convexe des vecteurs $v(\sigma)$.
+Sinon, le point $y\ne0$ de cette enveloppe le plus proche de l'origine
+vérifierait $y\cdot z\geq\|y\|^2>0$ pour tout point $z$ de l'enveloppe.
+Choisir chaque signe de $v_i(\sigma)$ opposé à celui de $y_i$ donne
+au contraire $y\cdot v(\sigma)<0$.
+
+On peut choisir des coefficients convexes rationnels. Pour le voir,
+prenons une représentation de support minimal. Les colonnes augmentées
+$(v(\sigma),1)$ correspondantes sont indépendantes : une dépendance
+permettrait de faire varier les coefficients jusqu'à en annuler un.
+Un mineur rationnel inversible montre alors que les coefficients sont
+rationnels. En chassant les dénominateurs, on obtient des poids naturels
+$w_\sigma$, de somme $D>0$, tels que $\sum_\sigma w_\sigma v_i(\sigma)=0$.
+La famille pondérée $H$ vérifie donc, pour chaque $i$,
+\[
+ M_i(H)=Dk,\qquad F_{i,0}(H)=F_{i,1}(H)=\frac{D(k-1)}2.
+\]
+Ces derniers nombres sont entiers puisqu'ils comptent de vraies arêtes.
+
+\paragraph{3. Une seconde famille de chemins.}
+Choisissons une interface du matching à omettre et une couleur
+$j\in\{0,1\}$. Parcourons les blocs dans l'ordre cyclique, sans fermer
+l'interface omise. Dans chaque bloc, le port d'entrée $L_i(x)$ est
+imposé par le matching précédent. Retirons son arête $F_{i,j}$, puis
+suivons le long arc restant du cycle jusqu'au port droit voisin.
+Ce trajet couvre tout le bloc et permet le raccord réel au bloc suivant.
+Nous obtenons ainsi $2c$ chemins hamiltoniens, formant une famille $L$.
+Leurs comptes agrégés sont
+\[
+ M_i(L)=2(c-1),\qquad F_{i,0}(L)=F_{i,1}(L)=c(2\mu-1)=2k-c.
+\]
+Chaque interface est omise par exactement deux chemins; chaque couleur
+est retirée dans chaque bloc par exactement $c$ chemins.
+
+\paragraph{4. Équilibrer toutes les classes puis toutes les arêtes.}
+Posons
+\[
+ A=k+1,\quad B=2k-3c+2>0,\quad t=k-c+1>0.
+\]
+Prenons $AD$ copies de $L$ et $2B$ copies de $H$. Le compte de chaque
+classe $M_i$ est
+\[
+ 2D\{A(c-1)+Bk\}=2D(2k-1)t.
+\]
+Celui de chaque classe $F_{i,j}$ est
+\[
+ AD(2k-c)+BD(k-1)=2D(2k-1)t.
+\]
+Les identités s'obtiennent par substitution de $A,B,t$.
+Toutes les $3c$ classes ont donc un même compte entier $T>0$.
+
+Enfin, traduisons chaque chemin par les $\mu$ translations de phase.
+Sur une classe donnée, l'action est régulière : chaque arête reçoit
+exactement autant de passages que le compte total de cette classe
+dans la famille initiale, soit $T$. On obtient la famille équitable
+annoncée. \qed
+
+\paragraph{Référence formelle et limites.}
+\mbox{}\\
+Le théorème Lean est :
+\begin{quote}\small\ttfamily
+GillibertFairTraversal.\\
+CyclicTwoChoice.fair\_cyclic\_two\_choice
+\end{quote}
+Il figure dans le fichier \texttt{FairCyclicTwoChoiceFairness.lean}.
+La vérification isolée comporte 60 modules, avec contrôle indépendant
+des sources et des dépendances. Le lemme formel d'assemblage multiplie
+aussi les poids par $\mu$ pour éviter toute obligation de divisibilité;
+cette répétition supplémentaire ne change pas la conclusion.
+Le résultat ne s'applique pas automatiquement à un revêtement cyclique
+arbitraire et ne prouve pas que tout graphe sommet-transitif possède
+ces coordonnées. La conjecture générale de Luc Gillibert reste ouverte.
+\end{document}

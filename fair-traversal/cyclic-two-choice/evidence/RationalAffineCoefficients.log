@@ -1,0 +1,6 @@
+'GillibertFairTraversal.augmented_columns_independent_of_affineIndependent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.rational_convex_coefficients_of_affineIndependent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

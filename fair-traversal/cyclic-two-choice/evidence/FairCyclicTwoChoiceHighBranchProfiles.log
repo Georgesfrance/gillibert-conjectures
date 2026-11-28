@@ -1,0 +1,12 @@
+'GillibertFairTraversal.CyclicTwoChoice.walkSeed_two_class_card_raw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.CyclicTwoChoice.branch_rim_classes_disjoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.CyclicTwoChoice.high_branch_rim_filter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.CyclicTwoChoice.openMacroWalk_branch_rim_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

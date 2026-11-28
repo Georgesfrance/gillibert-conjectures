@@ -1,0 +1,12 @@
+'GillibertFairTraversal.CyclicTwoChoice.raw_matching_mem_edgeClass_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.CyclicTwoChoice.raw_alpha_mem_edgeClass_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.CyclicTwoChoice.raw_beta_mem_edgeClass_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.CyclicTwoChoice.raw_fixed_mem_edgeClass_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,6 @@
+'GillibertFairTraversal.CyclicTwoChoice.high_pair_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.CyclicTwoChoice.high_fixed_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.CyclicTwoChoice.high_bridge_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.CyclicTwoChoice.high_bridge_color_eval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

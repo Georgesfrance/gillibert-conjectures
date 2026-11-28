@@ -1,0 +1,3 @@
+'GillibertFairTraversal.pairFiber_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.phaseFiber_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.bridgeFiber_card' depends on axioms: [propext, Classical.choice, Quot.sound]

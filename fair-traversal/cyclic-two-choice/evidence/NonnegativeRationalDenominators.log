@@ -1,0 +1,1 @@
+'GillibertFairTraversal.exists_common_natural_denominator' depends on axioms: [propext, Classical.choice, Quot.sound]

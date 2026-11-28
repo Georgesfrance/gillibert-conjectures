@@ -1,0 +1,20 @@
+/mnt/c/Projets C/gillibert/fair-traversal/isolated-cyclic-two-choice-high/3612cf5862cacfb7/FairCyclicTwoChoiceOpenMacro.lean:142:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'GillibertFairTraversal.CyclicTwoChoice.macroVertexOrder_consecutive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.CyclicTwoChoice.openMacroWalk_isHamiltonian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.CyclicTwoChoice.openMacroWalk_contains_matching' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.CyclicTwoChoice.exists_actual_all_matching_high' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

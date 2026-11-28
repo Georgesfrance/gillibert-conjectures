@@ -1,0 +1,3 @@
+import FairCyclicTwoChoiceFairness
+#check @GillibertFairTraversal.CyclicTwoChoice.fair_cyclic_two_choice
+#print axioms GillibertFairTraversal.CyclicTwoChoice.fair_cyclic_two_choice

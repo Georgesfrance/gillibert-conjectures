@@ -1,0 +1,12 @@
+/mnt/c/Projets C/gillibert/fair-traversal/isolated-cyclic-two-choice-low/805b903b19f390b5/FairCyclicTwoChoiceLowCoordinates.lean:99:38: warning: This simp argument is unused:
+  Prod.mk.eta
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Equiv.apply_symm_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'GillibertFairTraversal.CyclicTwoChoice.lowDelta_isUnit' depends on axioms: [propext, Quot.sound]
+'GillibertFairTraversal.CyclicTwoChoice.lowPortEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.CyclicTwoChoice.lowVertexChart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.CyclicTwoChoice.lowVertexOrder_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.CyclicTwoChoice.lowVertexOrder_right' depends on axioms: [propext, Classical.choice, Quot.sound]

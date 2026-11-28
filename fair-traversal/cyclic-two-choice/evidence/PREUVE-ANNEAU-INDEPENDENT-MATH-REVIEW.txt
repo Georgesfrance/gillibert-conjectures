@@ -1,0 +1,49 @@
+Relecture mathematique independante du texte francais
+2026-11-28, agent Fair constructive.
+Source: Preuve-Parcours-Equitable-Anneau.tex
+SHA256 4ed9f3322d11663a1c298852941cfe1f984869fa3e42c3d2cd771695fce74a3e
+
+VERDICT: preuve ordinaire correcte sur le perimetre exact annonce.
+Aucune correction mathematique requise. Aucun fichier du texte modifie.
+Cette revue n'est pas un nouveau controle Lean ni une revue de mise en page.
+
+1. Indexation: M_i est bien indexe par le bloc d'arrivee L_i.
+Le HIGH part de R_b, suit M_(b+1), et termine en L_b, avant le
+raccord de branche dans b. Les 2c types de ports sont distincts.
+
+2. Ordre des classes: si f*a=0, le raccord entre le dernier terme
+(d-a)j+(f-1)a et le premier suivant (d-a)(j+1) vaut exactement d.
+Le passage au quotient par <a> est engendre par d-a, car celui-ci
+est une unite du groupe additif cyclique entier. Les cosets sont
+bien exhaustifs et distincts. Aucun raccord final n'est utilise.
+
+3. Orthants: la contribution dominante des c-1 non-branches vaut
+(c-1)*mu, contre au plus mu-1 du chemin branche, donc borne stricte
+(c-2)*mu+1. Pour tout y non nul, le choix oppose de tous les signes
+produit un produit scalaire strictement negatif. L'argument du point
+le plus proche sur l'enveloppe convexe finie est valide.
+Le support minimal donne des colonnes augmentees independantes:
+une dependance de somme nulle autorise une perturbation preservant
+la positivite jusqu'a annuler un coefficient. Un mineur rationnel
+inversible donne alors effectivement des coefficients rationnels.
+
+4. LOW: enlever le bord de couleur j incident au port gauche
+d'entree produit un chemin couvrant du cycle local, dont l'extremite
+droite est exactement le voisin par la couleur omise. Le matching
+vers le bloc suivant est donc reel. Chaque M_i est omis deux fois;
+chaque couleur locale est omise c fois. Les comptes annonces suivent.
+
+5. Coefficients: B=c*(2mu-3)+2>0, t=c*(mu-1)+1>0.
+Les deux identites de la section4 donnent exactement
+T=2D*(2k-1)*(k-c+1), qui correspond a NaturalBalancing.target
+sous r=c-1,q=mu-2. Poids AD et2B coherents avec le wrapper Lean.
+
+6. Moyennage: l'action des translations est reguliere sur CHAQUE
+classe, y compris mu=2 (les couches gauche/droite sont etiquetees).
+Chaque occurrence initiale contribue donc une fois a chaque arête
+de sa classe. La couverture est T sans la repetition supplementaire;
+la multiplication formelle des poids par mu change seulement ce nombre.
+
+7. Limites: le resultat modele ne derive pas les coordonnees d'un
+graphe sommet-transitif abstrait. Le texte l'indique explicitement.
+La conjecture complete n'est donc pas declaree resolue.

@@ -1,0 +1,383 @@
+{
+  "status": "PARENT_INDEPENDENT_MODULAR_ARTIFACT_REVIEW_PASS",
+  "reviewed_at_utc": "2026-11-28T14:15:03.709252+00:00",
+  "stage": "C:\\Projets C\\gillibert\\fair-traversal\\isolated-fair-modular\\cyclic-two-choice-fairness\\dbac951fb921ddcf",
+  "modules": 60,
+  "proofs": [
+    {
+      "theorem": "GillibertFairTraversal.CyclicTwoChoice.fair_cyclic_two_choice",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  ],
+  "source_sha256": {
+    "FairCyclicTwoChoiceGraph.lean": "755eff299a92e46cfca3708a135b9a87010adeb5800a3b22a93257eb7a1e70ed",
+    "FairCyclicTwoGeneratorCoordinates.lean": "d41d0b8a2712d95390ea0f5c04eb0edf0b018302a0deaf4e06de64f8fc9153a4",
+    "FairCyclicVoltageIndexStep.lean": "0440f0030680425320f69a7bdab156cfadfa94c34222119e3bba7489bc7211ad",
+    "FairCyclicTwoGeneratorOrder.lean": "9978cf2a0a00639d18df669436c4627bde971026b13e8dd855f28bf424c0d425",
+    "FairCyclicTwoGeneratorUnitDifference.lean": "036799c08b3b5fd09e6e2bd77746e15041c79c0b1929c4f05f4d7a61aba08412",
+    "FairCyclicVoltageGraph.lean": "17b5699d39479dbfa4a1c684c8d8e1fcfef3fa8494f6f20dccf710e5afd58622",
+    "FairCyclicVoltageResidueStep.lean": "8e5acfca3e54a264d99f2f180b531fcf74262fdec7b7733b81b5ec280e04cc1c",
+    "FairCyclicTwoChoiceMacroCoordinates.lean": "792897b47bae76418df80b2e7962dd7cc865ef60f9daea04de93a26c7c38c365",
+    "FairCyclicTwoChoiceLowCoordinates.lean": "22f6a13bee22cb1aa10c8606da6b658b8ddbe8345c53143a367f37f92103e4e7",
+    "FairCyclicTwoChoiceLowEdges.lean": "40cfc70baf1c818ce48018d5376b69ab82b38f75f712a735ad97b7a881c7bbcf",
+    "FairTwoStagePairEnumeration.lean": "396524a83a0d340037de84ec90250c896fd62e7f3770a0d63520304fe12aa5bb",
+    "FairCyclicVoltagePathChart.lean": "5040594f57f834dd6e8e46bedd8d0bdba97e3791a32c94d7c956659570ec57a6",
+    "FairCyclicVoltageEnumerationWalk.lean": "df181a11ed6de5c8602ca609531a67bbb5c19c0abcd8bb72fc61cbe24b84ab04",
+    "FairCyclicVoltageEnumerationEdges.lean": "d91ea6ff1a5e57986cdd55251db4aa8b9154ce07f823fb4d8ae72871bd1c9ca4",
+    "FairCyclicTwoChoiceLowWalk.lean": "eed6ee93b900a5f3fedd336e2c51aecb363a96e967b1588bdb1e4919d0cfa4c5",
+    "FairPairedBlockEdgePartition.lean": "6117e10ce67c96182d4f2ee0bf781b1a922dfd2c46cf6e5670c4261a2d205d28",
+    "FairCyclicVoltageEnumerationCounts.lean": "f34542eab51278a704a0626ea29275a69e1d1b2e6e0ff768cc46bb1e22a2e214",
+    "FairPairedBlockEdgeCounts.lean": "6e68bb1d0ceca6ff8461417b3d93f9433d354cc2d77d4ea2fd99c824373cc3af",
+    "FairPairedBlockEdgeEvaluation.lean": "6687aaf5527e80c1ce53e0838d1b1d80ebdb724db704a5508cd3020d1cb65f8d",
+    "FairCyclicTwoChoiceLowEdgeEvaluation.lean": "da9120ebac99649b567fb8481671a6b3a350df892df0f7177673f715175528d0",
+    "FairCyclicTwoChoiceDeckAction.lean": "0cbae93b1e6ab4ac4d1466bbe5a403bd6ae2cba470b2d2329207d8566ffae186",
+    "AutEdgeAction.lean": "2b1d124e8d4c7ad44c499378c372138bfaa234d8b0d2a12fa861e09ade5e1ca0",
+    "FairCyclicTwoChoiceEdgeClasses.lean": "722dfaa7acb579093b7a23f0f5549ebba2e12d7ab5ee5c2367a1aad8c8f87b8a",
+    "FairWalkSeedRawClassCount.lean": "1a09dd7b7fa0ae30dba720c5d83f8d43e74d98142cf30eb5541112a3f6e0affe",
+    "FairCyclicTwoChoiceRawClassMembership.lean": "ffa6f5a216b33faff3822f1f72dba453bedb13d2f5741f1d821c7c691a2f91f3",
+    "FairCyclicTwoChoiceLowClassMembership.lean": "25db4840e6a679d0d66d0e1c035571bbfc84e00a71a58a4c4f8af5c52f97b380",
+    "FairPairedBlockEdgeFiberCounts.lean": "64470462531c40cca10f327bd166fa54b81f6800bcc383939dd45051bcc334ed",
+    "FairCyclicTwoChoiceLowBlockFibers.lean": "bad2bbf103342a10cab33381f733af2a563e25833c148d8e7c909e1daec6e91b",
+    "FairCyclicTwoChoiceLowRimProfiles.lean": "00f14f89f1ec18fba8bcbd49d96131c351e8b88daab49fdf5c5239ea8defa9b8",
+    "FairCyclicTwoChoiceLowMatchingProfiles.lean": "8d772a63eaf59e805ac31db963963a535445a7a336dd73e59c1345253d7cc012",
+    "FairCyclicTwoChoiceLowProfiles.lean": "993ebefc5e5ce08869626c6156df32e9628b69b9daccda8c6cca2a4d7ba47e11",
+    "FairCyclicTwoChoiceLowFiniteFamily.lean": "e7c47e80fae186d0214e81095db2422ceb572e6c69dbe709cfc8d34f8bcccf18",
+    "FairCyclicTwoChoiceMacroEdges.lean": "14e584ad4ed644f21fa6ec360f13cdae40885395c2a005c4354c9369cfa933c2",
+    "FairCyclicTwoChoiceOpenMacro.lean": "cec6bc3da15467d9334bd8f7a8105f62e893aaafb3c5beb7f0d5e164cb407b23",
+    "FairCyclicTwoChoiceHighMatchingProfiles.lean": "b35b79f499b7de40aea402897abb515c498ab80dee13e60067e0fd29d99be7c0",
+    "FairCyclicTwoChoiceHighEdgeEvaluation.lean": "f3c5ec8aac1ffe0adb6ff2a6ed49e1b076b1195d26b629e91af6d981308b8bd5",
+    "FairCyclicTwoChoiceHighClassMembership.lean": "3b88571145a3d4531ff7b25c38649d5e23b31392abc23613fa72e19e470b8e2b",
+    "FairCyclicTwoChoiceHighBlockFibers.lean": "688889c60da8bfdd9db08707f8f77413787d8c6d75a8ed2fa6a3f194a0f54fd4",
+    "FairPairedBlockEdgeColumnCounts.lean": "caeb4d270d99d7de1ef9e9ea82a96dd42d0bc0bb8cbb8e6ead56c8887062abf6",
+    "FairCyclicTwoChoiceHighRimProfiles.lean": "128d3ee1b3563c7d71a7e76d18bfce5fe222f9194d8662708297311d9c8278a5",
+    "FairCyclicTwoChoiceHighBranchProfiles.lean": "87a535b68a6bcf8267a433ac0dc47ef4c9ab1556542516f1605d3b61a381fd43",
+    "FairCyclicTwoChoiceHighProfiles.lean": "50e1a02443199957510e8b8c96df660422b04d22388b7fad86e61128451ee79e",
+    "FairFiniteBranchCountBounds.lean": "7c7da4a74c766487fb250130a785f36c237b6de0b866dbe09ffa83712148629d",
+    "NonnegativeRationalDenominators.lean": "599a3c23defb1f910ad42775bba724959c3d10b8fe4c47a62b0e28be92769473",
+    "RationalLinearCoefficients.lean": "567d6aa22dfa018272ff062e26126d6e06aa19a765796a8e3ed2d486779f101a",
+    "RationalAffineCoefficients.lean": "920fce6ebf1ae64d70797121cfbab26d583ac68f84661573398baa306015b7eb",
+    "RationalConvexHull.lean": "303ea425c4eba3fe9e042bda74364bd40199d6985b6b7aea16b5d299741a8cae",
+    "FiniteWeightedConvexCriterion.lean": "66591ca9d67238b91f3e807570284e87bfaede6130c2aea1d6eb8a71be23851f",
+    "FiniteOrthantNaturalMix.lean": "b7f355c48a5b931a30ec4e115c07df67bc36575972766428c4ac3cb10c441911",
+    "FairFiniteOrthantBalancedCounts.lean": "71a9cb9c40c0fe51dd5ebbce26b3aaf21f5d61922cba8edd4f72763cd1e6d3be",
+    "FairCyclicTwoChoiceHighBalancedFamily.lean": "5f7fb3f330d2fb6a678e85ff21f987864f90578b06956cb0246b514a53cc5fbe",
+    "FairCyclicTwoChoiceNaturalBalancing.lean": "a33acb4af8481c1dc08b6c079dfaddb3b90bd75a0a5ef11781a56d1b4ea94f42",
+    "Symmetrization.lean": "eae1a56b89fe3b94658e6b0f40baa46e83a17a597fe2eb5e49f301fa4a4950ce",
+    "TwoOrbitFairness.lean": "8b40002390fec6fe6545981ba0d1796ceb664186021726483a55c0bc72d0d2d7",
+    "TruncationReduction.lean": "54428e5864578c92263714f3fb1a44e10e96392b13a4722bfbfaeac3f440ab8f",
+    "FiniteFairFamily.lean": "01920d4810e193db2fe22f9b056b5f2974aa2432c431930a852f960ca1aa716e",
+    "NaturalWeightedHamiltonianFamily.lean": "3444ef28fdcb75fbb788c4aee9669d21c9d3757869eeb9def89708a83b6e7929",
+    "FiniteWeightedOrbitClassFairness.lean": "5c61a6c375199d9364e93eb51f9b19b2585a020f7f79443b983941e0a324310c",
+    "FairCyclicTwoChoiceEqualProfileFairness.lean": "500ce859eeafc7aeda8cb4ddbeebc35c35f0045d224e199896c6f702fc21802b",
+    "FairCyclicTwoChoiceFairness.lean": "bde77aee3a29f8effb204530d90fc79762393651188f5547878e54c2dbffc81a"
+  },
+  "logs": [
+    {
+      "module": "FairCyclicTwoChoiceGraph",
+      "log_sha256": "accd4b34fdd3fbf06c0a7232bbf040a39c2fb16adc8cd89cff1092416849d959",
+      "olean_sha256": "9ee05ab6746b1b0b0b8f9a4586f303209fc5202369db66a91e19a2b6cdaaabea"
+    },
+    {
+      "module": "FairCyclicTwoGeneratorCoordinates",
+      "log_sha256": "08cbeb072cbd73116ac58ee9f164e178df4e931cefff74a5542159c9b1b4bc4d",
+      "olean_sha256": "47f8c25766910a07274f203d4d410b3c3da15cf2c68a671dc0e752ae4f5dffaf"
+    },
+    {
+      "module": "FairCyclicVoltageIndexStep",
+      "log_sha256": "ee82543e2c3e7ef284d1a9551e8cafc9ed3d4f60eb8ee49d17e00a0270cd9ac2",
+      "olean_sha256": "f5504789fc857cb5e6efc21a908b7978d9ace602d01f3d06f0f1708d1cb77c16"
+    },
+    {
+      "module": "FairCyclicTwoGeneratorOrder",
+      "log_sha256": "8730aaf234433dd08719493e9acca6f991299d6c25ac6c773938fbb2daaefcc6",
+      "olean_sha256": "bbdce7f34e455a65c4c0b15929b78ca79974b0a9f4eb96eba1a9fd5d79b87b8b"
+    },
+    {
+      "module": "FairCyclicTwoGeneratorUnitDifference",
+      "log_sha256": "5f3a6e244691da4663b833d043c2b4187eabe8f6f9e961077c3fde0ed2cd6e28",
+      "olean_sha256": "ca2497f21183fc9fed75bf54d1a3f03bbe320b3dc269afbd7b1d6bb8e2271008"
+    },
+    {
+      "module": "FairCyclicVoltageGraph",
+      "log_sha256": "135bba4ee82921078062a8e443064f7b93980af0a0a6c367143f84cf7c8f1766",
+      "olean_sha256": "560501f4d0d79fe39a96d1edd3d56d3e282bd1c7b8dfacfbf03f073086070c94"
+    },
+    {
+      "module": "FairCyclicVoltageResidueStep",
+      "log_sha256": "ea35f8a4371ee6f0c3f8f939ccc74f344f06d2dbc9dc6f8226aebead27b805a2",
+      "olean_sha256": "866ea20643b62710cd612476cb713790c0b8df7b65a30d053fd6cc32c679685f"
+    },
+    {
+      "module": "FairCyclicTwoChoiceMacroCoordinates",
+      "log_sha256": "341ffe087b99efe097c37ab34321edf97bc36a9957e7f47942c142cb8c916c3b",
+      "olean_sha256": "bba4cb99d24deb879bfb936d877745829e93b3830af0132618b328a76c26c2d9"
+    },
+    {
+      "module": "FairCyclicTwoChoiceLowCoordinates",
+      "log_sha256": "63fed79f32184c1ec8f24c589723421fbed4fa3600e77ac2f86a72818adda2d4",
+      "olean_sha256": "c1b50fe86347b0deaccf35dd5972e10cf0a91851cc53697fbd83d705fdab8425"
+    },
+    {
+      "module": "FairCyclicTwoChoiceLowEdges",
+      "log_sha256": "a8c9f43ae12814f5bddfe6840afef638d7a95572664b34bd75c03dbfefe5e50a",
+      "olean_sha256": "87257280d00a900814dc32b8f09f1d92f6e5017d0c8f2043a756554bfd9ff2a8"
+    },
+    {
+      "module": "FairTwoStagePairEnumeration",
+      "log_sha256": "6bb89e4a2247063a1ac148e887daccbaf844f4cbc476133b8c566a88faf4c38f",
+      "olean_sha256": "2f403a8f75a62097c711f5a6df2715ec364ff4b99a48e8af11c130efa3bd092c"
+    },
+    {
+      "module": "FairCyclicVoltagePathChart",
+      "log_sha256": "486e5cc845f81bcf61609b83b1150e2634cff0ab0a2d42435aafb9a44a9a1470",
+      "olean_sha256": "3c8f33960d16bbf7a2d53b846bba51b978946a6f47ab9b8058f6e97c5ac95d72"
+    },
+    {
+      "module": "FairCyclicVoltageEnumerationWalk",
+      "log_sha256": "4e7aeedb34aa24e007e39778f431db58d34cba2aa8a98fe0d99d0adec5df367b",
+      "olean_sha256": "d24870735e41e4ee02126a67fb05fa515deccd42972c13b74c85daca8f780842"
+    },
+    {
+      "module": "FairCyclicVoltageEnumerationEdges",
+      "log_sha256": "f59f64dc4d1d98116b3580c5b31bf240c6fcecb3a1496d6e440573ad356ab796",
+      "olean_sha256": "7c9376be4a24711b0e0eae9ba11a712e7acb706ef9986e36118a004e865fe5de"
+    },
+    {
+      "module": "FairCyclicTwoChoiceLowWalk",
+      "log_sha256": "4e536e93ddecad2ca62d6dd0a0cf3f562fde82ef1db746738a5b80cf067ab865",
+      "olean_sha256": "53bff4f297451ad32be4da755fce873019c66cd1a4d16cd93926d2072aa564c9"
+    },
+    {
+      "module": "FairPairedBlockEdgePartition",
+      "log_sha256": "a19b47c20cdb0f4ab1d45ecabad23fcea07572d6590825040e4925e8822a7c55",
+      "olean_sha256": "910cb68b07ff063106672a5cba815b49ae6823d2b70adebe1128afc8533074e6"
+    },
+    {
+      "module": "FairCyclicVoltageEnumerationCounts",
+      "log_sha256": "d781a194667670262f50f167511dc9decb04e79b5d07b5fea5133d98b1dacf81",
+      "olean_sha256": "a6492a9c31639d2431858961d406b4d9e8031ba51011e66466c0da0cdbf9c646"
+    },
+    {
+      "module": "FairPairedBlockEdgeCounts",
+      "log_sha256": "4159cef2bc9542460e021e587223c07882cc9470486cbec74f17ba36ea85d486",
+      "olean_sha256": "e7273cb6e11f8231efa28e47e5ce450b9b90870d13e655a770743c3bffa70cdd"
+    },
+    {
+      "module": "FairPairedBlockEdgeEvaluation",
+      "log_sha256": "8339356cbe1a9039f9422c05dce2dde761b268306ab72ac3ae53a1b5575bc1bd",
+      "olean_sha256": "a601f0d1be56f6d9154d979aba7176d7b54d8997ed76a8964481dc0eda76847a"
+    },
+    {
+      "module": "FairCyclicTwoChoiceLowEdgeEvaluation",
+      "log_sha256": "77fe8cb7cfaaf76037033579f8400b2611dcf303b67b2ab88c597565d2b34ed3",
+      "olean_sha256": "a389c3eeb3d80e86336a2cee7287bc993ea7f4f5a1e7254f953731f9941f2042"
+    },
+    {
+      "module": "FairCyclicTwoChoiceDeckAction",
+      "log_sha256": "732e9547579fbbf0e8a04beb86f49af07b8f99da22b3fa01024b5cdbe085594f",
+      "olean_sha256": "f9b604bf4705dab8f1ed986ffb144e1ec77a38aab61f26f353801c4401b1e706"
+    },
+    {
+      "module": "AutEdgeAction",
+      "log_sha256": "e0ae0599a1d1cbccae41daf8867a82a10809e83c820d0bdb1f63942d701f757a",
+      "olean_sha256": "ad018ce77b6326a03c60c98034a3845abf0a18cb4a42bf6855c663266e1a0a62"
+    },
+    {
+      "module": "FairCyclicTwoChoiceEdgeClasses",
+      "log_sha256": "22fe28572b6811e64e6c1dc44dfebbff75d8f7d1ec1c36f74904434402560a61",
+      "olean_sha256": "0989a914d1b173dc6b7cc6dd6bf6ff8133ce14007dbc681157428cbba7f304a2"
+    },
+    {
+      "module": "FairWalkSeedRawClassCount",
+      "log_sha256": "159beb60ae2c88c7b56d96e76b66189e24c3ea5acdd29df41af02d2f27c2a2f8",
+      "olean_sha256": "97d784c02e366849af7d6bfce7214e9eb6caac64a61125faa827c3c0877d008c"
+    },
+    {
+      "module": "FairCyclicTwoChoiceRawClassMembership",
+      "log_sha256": "ca69e5fc2bf9efd11ac22bd9355b9c49a6cd57eefb9a7a3c9896d08f5df3de69",
+      "olean_sha256": "a9e14cf364d2b30a3bb7cb1fc876ed8d751397a133f05ec4a3402093b1c440ef"
+    },
+    {
+      "module": "FairCyclicTwoChoiceLowClassMembership",
+      "log_sha256": "b804864d35855dc01c05555fbafe01d24c864dca8f8a26078c78a9f10ce66bd9",
+      "olean_sha256": "529eb5c0c39a5fef10a7c594e050a33fb506b8dd2f01ffc467ea78179b5191fc"
+    },
+    {
+      "module": "FairPairedBlockEdgeFiberCounts",
+      "log_sha256": "05cabb75d74bd8fc06485d4b921e607cf399ec44538e09db504cdb3ba08a35c8",
+      "olean_sha256": "c8637983607f329cb4a222c4d06d53df51d2e97e13776249006fa5ede3639a55"
+    },
+    {
+      "module": "FairCyclicTwoChoiceLowBlockFibers",
+      "log_sha256": "03d392843279f2813f0b3afb2652c4c4089376a34f278b7021a845021d041346",
+      "olean_sha256": "e86c91594c1ec9b537625c4c4bcb7bb276b7ac1367eccdb9c127a3ea0b582b20"
+    },
+    {
+      "module": "FairCyclicTwoChoiceLowRimProfiles",
+      "log_sha256": "ca36c85eb042010d2e2d1d978aa0f9ae9364943759f2dbb265f5fa377f9506f0",
+      "olean_sha256": "7fa05e7382e7e1f15763958831aad9ab9dd94c4f405d807faf0be182b88783f6"
+    },
+    {
+      "module": "FairCyclicTwoChoiceLowMatchingProfiles",
+      "log_sha256": "558734cd2469313262af8c2cdab4b564e0437fd6948f39629c08e05175d5d842",
+      "olean_sha256": "f39bb666bcc32ed8a81f22a170a6a5cf33b2cc8aeb4474b8acb4114d373fec89"
+    },
+    {
+      "module": "FairCyclicTwoChoiceLowProfiles",
+      "log_sha256": "2fae405341c8c7c433bd4e5e982bec9972d2e1a2313c428eb91524c0947022a7",
+      "olean_sha256": "b5faadcf6b06ea248fb61fe09796c1f2a602b15dbd47e9a626a25e76893975b0"
+    },
+    {
+      "module": "FairCyclicTwoChoiceLowFiniteFamily",
+      "log_sha256": "bc67cef35adcba458d9cf01140f5c5d10e7b4c4a998dba1550683d730ed2abbd",
+      "olean_sha256": "7cd531621684578387389c08f3542c220f1d6c76e0b43f2f561953228dd9d5c1"
+    },
+    {
+      "module": "FairCyclicTwoChoiceMacroEdges",
+      "log_sha256": "b9a4e3d7ca1ad350bbd1ab2e13b576eec1239625106c3757ffbe03d879471f86",
+      "olean_sha256": "6cf4c62f2a297ad137e91386a432d58eb0931152fdeb19ef8eb258abfd319d81"
+    },
+    {
+      "module": "FairCyclicTwoChoiceOpenMacro",
+      "log_sha256": "eb707ae01df0f7f07c5d993eeac7f8f7b05b9124a928cad0b2251ed0219f8683",
+      "olean_sha256": "002fa470eb72fb2fea6065c3da9743266bc610b67a8463b6d0c49492b30f95eb"
+    },
+    {
+      "module": "FairCyclicTwoChoiceHighMatchingProfiles",
+      "log_sha256": "7e3aabe12a182534af27b933a766d32fa774cea877d9716c9400feec70494dd6",
+      "olean_sha256": "4c9d47002ec641aa5daac917209d656589965b11ed630c0a640f2f8f441a1a8c"
+    },
+    {
+      "module": "FairCyclicTwoChoiceHighEdgeEvaluation",
+      "log_sha256": "528a944473deb29e55548c88cd2f55387a004285b0aa5d9a7f48e1717f6843b4",
+      "olean_sha256": "cc898150ec7c33beb6503c201c7d9e7fac9c186870e379dc558bb00ec0231455"
+    },
+    {
+      "module": "FairCyclicTwoChoiceHighClassMembership",
+      "log_sha256": "e51f142ffd68ac7b31bb2120ba27e46a5eb9ed96d65f6cce7cc3a16ec23b9a7f",
+      "olean_sha256": "797706d7411990988e491b98a41d472544f2d7b5a73be07cd2d9be75a74bb73f"
+    },
+    {
+      "module": "FairCyclicTwoChoiceHighBlockFibers",
+      "log_sha256": "d42ecccd1152725254b41609cddda2030e7bdb682fb31c4a326d04748e213b7e",
+      "olean_sha256": "528cb3b3bfa96a11248e7ac21108d9c782f756396641d9cdc5d8ed4df998bd20"
+    },
+    {
+      "module": "FairPairedBlockEdgeColumnCounts",
+      "log_sha256": "328b51157fde5d3ac47c3f58845ef313911dc00171a193999844ce827b08f75f",
+      "olean_sha256": "6000ab55bb83c565b0cdf49dde695401d9b1272eec6a0711f03aee8019d41124"
+    },
+    {
+      "module": "FairCyclicTwoChoiceHighRimProfiles",
+      "log_sha256": "7cfa498b22ff0623681033a77007bc8cc95deab8885eed9ba45428e53289d56e",
+      "olean_sha256": "ee65ab7f486a63d9cf6ca04f892b9d1978a41c6c57943b4bef2f308f9dbce283"
+    },
+    {
+      "module": "FairCyclicTwoChoiceHighBranchProfiles",
+      "log_sha256": "3a744d39aac369b4017a900497de4eb9919d9ef89e86d0e120050ceabeb104e7",
+      "olean_sha256": "2caee27d09421ed4141e089778d2f2aeed8204909b686119059754cc8b46202a"
+    },
+    {
+      "module": "FairCyclicTwoChoiceHighProfiles",
+      "log_sha256": "3cf20d7b9e828f2ea3ff6d455008e6e7700b15b2aa459b7f8d1a00bd16907527",
+      "olean_sha256": "e3951b38f33bb991f4a23a0ef678137c08cf444c1b346b71fe0ebadd7cc89eb4"
+    },
+    {
+      "module": "FairFiniteBranchCountBounds",
+      "log_sha256": "63a8b2dd759d6c1491569224cfd2f4c9a0dcc367e0ddfc38cf91fe7debc39c75",
+      "olean_sha256": "32ec5274fe6a3e8f80295674a5ab04cae511ae497fe5c6631840f1c7de6c2deb"
+    },
+    {
+      "module": "NonnegativeRationalDenominators",
+      "log_sha256": "c8b70a21e2165d48d01288091a60090eed8b226c9d6c1094f5876560abb52503",
+      "olean_sha256": "35f88f53fe8f82a446162d845fcb931e176115ed5dbebcca3a52ee2ef9497c2d"
+    },
+    {
+      "module": "RationalLinearCoefficients",
+      "log_sha256": "f30de5087e1e7d436b201b032e9b5d875b9f8f794bf6a0f46ab3d20dfca5885d",
+      "olean_sha256": "52f06cdffe0a9bfbedac9fc83e88f5cb3e220915b10e3bb4b60d17208c86faf9"
+    },
+    {
+      "module": "RationalAffineCoefficients",
+      "log_sha256": "3d756b0ae73833edbd95b5ce5829473c790918cb56479f09cb63897c620024a7",
+      "olean_sha256": "5dc2854370d4e4d763ad98fec5b5db19467553128456d118fc77d8921772130e"
+    },
+    {
+      "module": "RationalConvexHull",
+      "log_sha256": "f52875a5d38e67e081ddd3e6ed3c35ed38b0104ca319f6d359d52b43fd672f7e",
+      "olean_sha256": "c71251b37cca6215396d4c40580791361c7cf4543672ad06d19e5d9be7753802"
+    },
+    {
+      "module": "FiniteWeightedConvexCriterion",
+      "log_sha256": "0c61b9ea7ece4f8790f5bc77f10b419505249ba22d45317aedbb6cdce82b1a09",
+      "olean_sha256": "494b49a2f79d16da1af6d0d65026653382e4e8ee4318c1731401abdc475c5f71"
+    },
+    {
+      "module": "FiniteOrthantNaturalMix",
+      "log_sha256": "8b72412f4c55d2526cb4e27b6241744995c29c1b477a9f1460b5b36c905e7f0f",
+      "olean_sha256": "d3fbe386da05900335924420f820fc4fbe9f47488b843cc0a50a8f1f6b7ca0a1"
+    },
+    {
+      "module": "FairFiniteOrthantBalancedCounts",
+      "log_sha256": "f7d9488659f2a85626a6c552693dfc79a7bde56b3118ccdfe07ec41e89dc0602",
+      "olean_sha256": "b2836e443960f6500bf4c0aa6f862d41096215b608dbc00254c19f43d13272b0"
+    },
+    {
+      "module": "FairCyclicTwoChoiceHighBalancedFamily",
+      "log_sha256": "00a76c915fab312a574162a82ab56bebe11105b5474a85da34a3739e86f3b058",
+      "olean_sha256": "2c958836443601c6bed71b34469d9013b4e2d62c6d9377957bbfe78846cde464"
+    },
+    {
+      "module": "FairCyclicTwoChoiceNaturalBalancing",
+      "log_sha256": "816895c8bea5f300bb7eb5ad48913a9c05dae5a6be4e8a03c0ca223bb21c3838",
+      "olean_sha256": "25be44144315a265bc74ebd36e43da519b8beddde8cc1e2e5d1aa6e26a949b77"
+    },
+    {
+      "module": "Symmetrization",
+      "log_sha256": "1e3f87c8712cab489a2ef1a7714b815ad9455c3779399ab2c29530a785a8df5f",
+      "olean_sha256": "a833cd755d570ded0a643ac8ce15268582609d971eccc13dd8acd4771391b6ee"
+    },
+    {
+      "module": "TwoOrbitFairness",
+      "log_sha256": "1c0add9417431210efb1fe5a8cc7d56550bc5152b3b3de4aeed078929074b142",
+      "olean_sha256": "41abc05fed7666604bad647219c8892b501689a543ea5e8bfb3d0e04eea5746e"
+    },
+    {
+      "module": "TruncationReduction",
+      "log_sha256": "f5accdbfcb0a5a103c8ddfb2e35668b87bacc52dff97536ad1c55f128d580745",
+      "olean_sha256": "cdb3821db6b7cd92674b109952c9032b8ae03bb0241f990a470f3642a010ae86"
+    },
+    {
+      "module": "FiniteFairFamily",
+      "log_sha256": "82f3be8d3255b81517e0dedf349d6ac371068846317277318607bced2ea5080d",
+      "olean_sha256": "204a4f63c7eddb3a92951eae9921cef75814cdd100df316aa0185c2c28b62098"
+    },
+    {
+      "module": "NaturalWeightedHamiltonianFamily",
+      "log_sha256": "6d83e245aea77077f182218a7be797565b6af353c2aea1f89dc641dfaa9da7f7",
+      "olean_sha256": "e9104d61a0d0ac73455745e34f504d97c1d39524f6780d69c0a6342db1148bd3"
+    },
+    {
+      "module": "FiniteWeightedOrbitClassFairness",
+      "log_sha256": "0b895daab07e31727507db09e47277548e0ee14a5115703c219b87e86b8d8804",
+      "olean_sha256": "569f03048303e7d6bb3a4dd7655e07d7952abab17b289518ef53a3345629ed3d"
+    },
+    {
+      "module": "FairCyclicTwoChoiceEqualProfileFairness",
+      "log_sha256": "0aeb299ade413a6690f476022929ab1e551743f7125339abfa430918120b10de",
+      "olean_sha256": "f476b9586618ce1f03b6038c1d0999998d153518a72132d0ce2eeb22128162f7"
+    },
+    {
+      "module": "FairCyclicTwoChoiceFairness",
+      "log_sha256": "98f54e64044e9ad5e1d4ff0ea08711238fa5cce66bcfd8e6503bab801a235db7",
+      "olean_sha256": "418d7a268ff038ff72b59fee4df283f777648044f161fa39c89f60899856da5c"
+    }
+  ],
+  "manifest_sha256": "48e3b3b9d035696914b5d76ee4a30c71624244d5b12a28e1215a6cd22e83dcbd",
+  "audit_type_log_sha256": "efe5028b073fe4dd93d1f66b2b4accd201ed07d864635812d650e0a940730382",
+  "full_fair_result": false
+}

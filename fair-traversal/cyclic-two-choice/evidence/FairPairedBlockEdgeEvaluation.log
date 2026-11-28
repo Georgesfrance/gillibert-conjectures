@@ -1,0 +1,3 @@
+'GillibertFairTraversal.pairedEdge_pair_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.pairedEdge_phase_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.pairedEdge_bridge_eval' depends on axioms: [propext, Classical.choice, Quot.sound]

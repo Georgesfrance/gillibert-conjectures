@@ -1,0 +1,9 @@
+'GillibertFairTraversal.linearFunctional_eq_coordinate_weight_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.mem_finite_convexHull_of_forall_weights' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.rational_mem_finite_convexHull_of_forall_real_weights' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

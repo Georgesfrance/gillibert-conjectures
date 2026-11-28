@@ -1,0 +1,13 @@
+'GillibertFairTraversal.CyclicTwoGenerator.blockValue_injective_of_unitDifference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.CyclicTwoGenerator.unitDifferenceBlockEquiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.CyclicTwoGenerator.blockFormula_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.CyclicTwoGenerator.unitDifferenceOrder_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.CyclicTwoGenerator.exists_two_generator_order_of_unitDifference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

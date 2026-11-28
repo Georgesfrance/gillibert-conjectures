@@ -1,0 +1,19 @@
+/mnt/c/Projets C/gillibert/fair-traversal/isolated-fair-modular/cyclic-two-choice-high-profiles/a281ecd59e6d2a89/FairCyclicTwoChoiceHighProfiles.lean:27:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/mnt/c/Projets C/gillibert/fair-traversal/isolated-fair-modular/cyclic-two-choice-high-profiles/a281ecd59e6d2a89/FairCyclicTwoChoiceHighProfiles.lean:28:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'GillibertFairTraversal.CyclicTwoChoice.exists_actual_high_with_profiles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

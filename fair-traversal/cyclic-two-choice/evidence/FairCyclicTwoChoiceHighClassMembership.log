@@ -1,0 +1,8 @@
+'GillibertFairTraversal.CyclicTwoChoice.high_pair_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.CyclicTwoChoice.high_fixed_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.CyclicTwoChoice.high_bridge_class_location' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.CyclicTwoChoice.high_bridge_in_branch_rims' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

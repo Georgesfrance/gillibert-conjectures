@@ -1,0 +1,13 @@
+/mnt/c/Projets C/gillibert/fair-traversal/isolated-fair-modular/cyclic-two-choice-low-profiles/628e724e964a2927/FairCyclicTwoChoiceLowEdgeEvaluation.lean:39:2: warning: Unused tactic linter: `change
+  s(lowVertexOrder c mu alpha beta choice branch hunits _, lowVertexOrder c mu alpha beta choice branch hunits _) =
+    _` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/mnt/c/Projets C/gillibert/fair-traversal/isolated-fair-modular/cyclic-two-choice-low-profiles/628e724e964a2927/FairCyclicTwoChoiceLowEdgeEvaluation.lean:65:2: warning: Unused tactic linter: `change
+  s(lowVertexOrder c mu alpha beta choice branch hunits _, lowVertexOrder c mu alpha beta choice branch hunits _) =
+    _` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'GillibertFairTraversal.CyclicTwoChoice.low_pair_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.CyclicTwoChoice.low_phase_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.CyclicTwoChoice.low_bridge_eval' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,23 @@
+/mnt/c/Projets C/gillibert/fair-traversal/isolated-cyclic-two-choice-low/805b903b19f390b5/FairCyclicTwoChoiceLowWalk.lean:48:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/mnt/c/Projets C/gillibert/fair-traversal/isolated-cyclic-two-choice-low/805b903b19f390b5/FairCyclicTwoChoiceLowWalk.lean:49:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'GillibertFairTraversal.CyclicTwoChoice.lowVertexOrder_consecutive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.CyclicTwoChoice.lowWalk_isHamiltonian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.CyclicTwoChoice.exists_actual_low' depends on axioms: [propext, Classical.choice, Quot.sound]

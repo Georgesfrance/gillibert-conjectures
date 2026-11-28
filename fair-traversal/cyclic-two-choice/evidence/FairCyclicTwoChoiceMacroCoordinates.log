@@ -1,0 +1,23 @@
+/mnt/c/Projets C/gillibert/fair-traversal/isolated-cyclic-two-choice-high/3612cf5862cacfb7/FairCyclicTwoChoiceMacroCoordinates.lean:78:59: warning: This simp argument is unused:
+  Prod.mk.eta
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Equiv.symm_apply_apply, add_sub_cancel_right]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/mnt/c/Projets C/gillibert/fair-traversal/isolated-cyclic-two-choice-high/3612cf5862cacfb7/FairCyclicTwoChoiceMacroCoordinates.lean:81:53: warning: This simp argument is unused:
+  Prod.mk.eta
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Equiv.apply_symm_apply, sub_add_cancel]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'GillibertFairTraversal.CyclicTwoChoice.exists_macro_base_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.CyclicTwoChoice.macroChart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.CyclicTwoChoice.macroVertexOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.CyclicTwoChoice.macroVertexOrder_even' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.CyclicTwoChoice.macroVertexOrder_odd' depends on axioms: [propext, Classical.choice, Quot.sound]

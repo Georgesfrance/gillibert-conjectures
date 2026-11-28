@@ -1,0 +1,3 @@
+'GillibertFairTraversal.CyclicTwoChoice.macro_matching_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.CyclicTwoChoice.macro_fixed_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.CyclicTwoChoice.macro_branch_edge' depends on axioms: [propext, Classical.choice, Quot.sound]

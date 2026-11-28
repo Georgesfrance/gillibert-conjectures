@@ -1,0 +1,3 @@
+'GillibertFairTraversal.CyclicTwoChoice.fair_of_equal_class_profiles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

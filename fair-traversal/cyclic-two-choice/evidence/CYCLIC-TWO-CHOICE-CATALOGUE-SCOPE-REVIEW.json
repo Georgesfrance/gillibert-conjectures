@@ -1,0 +1,22 @@
+{
+  "status": "SCOPE_AND_CATALOGUE_DEFINITION_REVIEW",
+  "reviewed_at_utc": "2026-11-28T14:16:39.279761+00:00",
+  "catalogue_source": "catalogue-statement.lean",
+  "catalogue_sha256": "2faaa99ae7de3e08f54ed1465d6151a852bc2d067d058a9e5c655a1210416c14",
+  "definition_source": "TruncationReduction.lean",
+  "definition_sha256": "54428e5864578c92263714f3fb1a44e10e96392b13a4722bfbfaeac3f440ab8f",
+  "family_source": "FairCyclicTwoChoiceFairness.lean",
+  "family_sha256": "bde77aee3a29f8effb204530d90fc79762393651188f5547878e54c2dbffc81a",
+  "definition_alignment": "Fair is exactly the catalogue conclusion: positive r,k, Fin r family of Hamiltonian walks with each actual edge in exactly k members. Repetitions allowed.",
+  "catalogue_quantifiers": "Every finite simple connected vertex-transitive graph with at least two vertices, with no degree or invariant-factor hypothesis.",
+  "verified_family_quantifiers": "Explicit graph on (ZMod c x Bool) x ZMod mu, c>=3,mu>=2, all beta_i-alpha_i units; no vertex-transitivity premise needed.",
+  "full_catalogue_proven": false,
+  "missing_global_reduction": [
+    "No theorem reduces every finite connected vertex-transitive graph to this explicit family.",
+    "Even all cubic vertex-transitive graphs are not covered by the current family theorem.",
+    "Ordinary cyclic-quotient classifications and phase-coordinate constructions remain separate from formal Lean transport.",
+    "The unresolved 0011 shared-prime work is a structural subclass, not the sole missing case of the full catalogue."
+  ],
+  "placeholder_is_not_proof": "catalogue-statement.lean contains the official unresolved sorry placeholder; it is NOT imported by the verified family closure.",
+  "verified_family_readout": "../CYCLIC-TWO-CHOICE-FAIRNESS-MODULAR-VERIFIED.json"
+}

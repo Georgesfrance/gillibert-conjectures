@@ -1,0 +1,41 @@
+/mnt/c/Projets C/gillibert/fair-traversal/isolated-cyclic-two-choice-edge-classes/483649dafb3b4d9a/FairCyclicTwoChoiceEdgeClasses.lean:73:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/mnt/c/Projets C/gillibert/fair-traversal/isolated-cyclic-two-choice-edge-classes/483649dafb3b4d9a/FairCyclicTwoChoiceEdgeClasses.lean:74:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/mnt/c/Projets C/gillibert/fair-traversal/isolated-cyclic-two-choice-edge-classes/483649dafb3b4d9a/FairCyclicTwoChoiceEdgeClasses.lean:95:22: warning: Try `simp at hb` instead of `simpa using hb`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/mnt/c/Projets C/gillibert/fair-traversal/isolated-cyclic-two-choice-edge-classes/483649dafb3b4d9a/FairCyclicTwoChoiceEdgeClasses.lean:96:22: warning: Try `simp at hb` instead of `simpa using hb`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/mnt/c/Projets C/gillibert/fair-traversal/isolated-cyclic-two-choice-edge-classes/483649dafb3b4d9a/FairCyclicTwoChoiceEdgeClasses.lean:234:59: warning: This simp argument is unused:
+  add_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [deckEquiv, indexedRight, rightPort, add_comm, add_left_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'GillibertFairTraversal.CyclicTwoChoice.indexedEdge_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.CyclicTwoChoice.indexedEdge_surjective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.CyclicTwoChoice.edgeClass_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.CyclicTwoChoice.edgeClass_exists_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.CyclicTwoChoice.edgeClass_stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.CyclicTwoChoice.edgeClass_transitive' depends on axioms: [propext, Classical.choice, Quot.sound]
