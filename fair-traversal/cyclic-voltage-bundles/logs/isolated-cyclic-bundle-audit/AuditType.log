@@ -1,0 +1,11 @@
+@GillibertFairTraversal.CyclicVoltage.fair_cyclic_voltage_bundle : ∀ {V : Type} [inst : Fintype V]
+  [inst_1 : DecidableEq V] (H : SimpleGraph V) [inst_2 : DecidableRel H.Adj] (p : ℕ) [inst_3 : NeZero p],
+  3 ≤ p →
+    ∀ (α : V → V → ZMod p) (hα : ∀ (u v : V), H.Adj u v → α v u = -α u v) (delta : ℕ),
+      2 ≤ Fintype.card V →
+        (∀ (v : V), H.degree v = delta) →
+          GillibertFairTraversal.Fair H →
+            GillibertFairTraversal.Fair (GillibertFairTraversal.CyclicVoltage.bundle H p α hα)
+'GillibertFairTraversal.CyclicVoltage.fair_cyclic_voltage_bundle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

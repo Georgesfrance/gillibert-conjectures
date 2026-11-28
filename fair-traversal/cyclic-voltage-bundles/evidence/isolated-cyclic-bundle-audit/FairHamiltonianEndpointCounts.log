@@ -1,0 +1,8 @@
+'GillibertFairTraversal.walk_incident_count_add_endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.fair_family_restricted_incidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.fair_regular_family_counting_identities' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.exists_uniform_endpoint_count_of_fair_regular_family' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

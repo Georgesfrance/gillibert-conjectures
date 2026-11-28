@@ -1,0 +1,97 @@
+CYCLIC VOLTAGE BUNDLES PRESERVE FAIR — ORDINARY PROOF
+2026-11-28. Independently audited mathematically, NOT yet Lean formalized.
+No novelty/priority claim. This does not prove full Fair Traversal.
+
+THEOREM
+Let H be a finite simple regular Fair graph, on n>=2 vertices, degree
+delta>=1. Let p>=3. Construct X on V(H) x Z/pZ as follows:
+  vertical: (v,i)~(v,i+1), the full cycle in each fibre;
+  external: for each oriented base edge u~v choose voltage alpha_uv,
+            alpha_vu=-alpha_uv, and join (u,i)~(v,i+alpha_uv).
+Then X is Fair. No vertex transitivity or globally trivial voltage is needed.
+Equivalently, the external matchings must commute with the common cyclic
+deck rotation. Arbitrary noncommuting fibre permutations are NOT covered.
+
+BASE FAMILY IDENTITIES
+Fix an actual Fair family of r>0 HPs, each base edge covered k>0 times.
+Counting path edges gives 2r(n-1)=n*delta*k. Counting path degrees at a
+fixed vertex gives endpoint occurrence count t=2r-delta*k, independent
+of the vertex. Consequently t(n-1)=delta*k. Simplicity gives delta<=n-1.
+
+ACTUAL LOW LIFT
+Orient a base HP (v0,...,v_(n-1)). Enter the first fibre at an arbitrary
+phase. Traverse its cycle in the positive direction for p-1 edges,
+covering every vertex of that fibre. Take the unique external lift of
+the next base edge from the current endpoint, then traverse the next
+entire fibre in the same way. Repeat. Distinct fibres and the genuine
+base HP ensure that this is an actual HP of X, not just a walk.
+It uses n-1 external edges and n(p-1) vertical edges.
+
+ACTUAL HIGH LIFT
+Trivialize the cover ONLY ALONG this base path. Set phase a0=0 and
+a_(j+1)=a_j+alpha_(v_j,v_(j+1)). For each i in Z/pZ, the sequence
+  (v0,a0+i),...,(v_(n-1),a_(n-1)+i)
+is an actual lifted base HP, and the p such sequences are disjoint and
+cover X. Traverse sheet0 forward, sheet1 backward, sheet2 forward, etc.
+Join consecutive sheets at the common terminal base vertex by the
+vertical edge increasing the sheet coordinate by1. This is an actual
+HP on all np vertices. It uses p(n-1) external edges and p-1 vertical
+joins. Every actual external lift over a selected base edge occurs ONCE.
+There is no claim that the entire voltage graph is globally a product.
+
+EXACT COVER COUNTS, INCLUDING EVEN p
+For EACH base-family path use BOTH orientations, and for each orientation
+use ALL p common deck rotations of its LOW lift and of its HIGH lift.
+Each resulting family therefore contains 2pr actual HPs, with repetitions.
+
+LOW: every external edge is covered 2k times. For each orientation and
+base path its fibre walk contains p-1 of the p cycle edges; rotation makes
+each actual fibre edge occur p-1 times. Thus vertical coverage is 2r(p-1).
+
+HIGH: every external edge is covered 2pk times. There are p-1 vertical
+joins split between the two base endpoints. Reversing the base path
+exchanges the endpoint roles, so over the TWO orientations each endpoint
+receives exactly p-1 joins, even when p is even. Deck rotation makes each
+individual join sweep all p actual edges of that fibre exactly once.
+As every vertex is an endpoint t times in the original family, vertical
+coverage is exactly (p-1)t.
+
+INTEGRAL MIXTURE (NO RATIONAL EXISTENCE ASSUMPTION)
+Set
+  A=2r(p-1)-2k,          B=2pk-(p-1)t.
+Both are strictly positive natural integers. Indeed
+  A(n-1)=k[(p-1)n*delta-2(n-1)]>0,
+since p-1>=2 and delta>=1; the bracket is at least2. Also
+  B(n-1)=k[2p(n-1)-(p-1)delta]
+          >=k(p+1)(n-1)>0.
+Take B copies of the LOW family and A copies of the HIGH family. Its
+vertical and external cover counts are identical, because
+  B[2r(p-1)-2k] = A[2pk-(p-1)t].
+The common coverage K=2kB+2pkA is positive; the family size R=2pr(A+B)
+is positive. Every member is an actual HP. This proves exact Fair(X).
+
+NONABELIAN CAYLEY APPLICATION
+Let G be finite with a central element z of order p>=3, N=<z>. Suppose
+an inverse-closed connection set is {z,z^-1} disjoint union S_ext, where
+S_ext avoids N and maps injectively to G/N. The right Cayley graph is
+exactly such a cyclic voltage bundle over Cay(G/N,image(S_ext)). Choosing
+coset representatives gives voltages; centrality makes the external
+matchings commute with deck rotations. If the quotient Cayley graph is
+Fair and connected with at least2 vertices, the original graph is Fair.
+
+For example, the odd-prime Heisenberg group of order p^3 with generators
+a,b,c and c=[a,b] central of order p, using {a,a^-1,b,b^-1,c,c^-1}, has
+quotient C_p x C_p with the standard grid generators. That quotient is
+Fair by the previously reviewed abelian/Cartesian arguments. Hence this
+particular infinite family is Fair at the ordinary mathematical level.
+This does NOT cover arbitrary generating sets of p-groups: a selected
+central generator and the collision-free projection are real hypotheses.
+
+RELATION TO PRIOR WORK / CURRENT LIMITS
+The two serpentine constructions extend the ordinary Cartesian-product
+argument in @lucasfreund2-cmd structural-results.md section6 (immutable
+commit895effb095a9e76d19ba4c4d76c7ebfe64263462). Global voltage can be
+nonzero; only trivialization on one actual HP is used. No bibliographic
+priority is claimed. The proof and exact integer counts were independently
+reviewed by the parent and equal_halves agent. None of this note is yet a
+Lean theorem. In particular the full Fair catalogue target remains OPEN.

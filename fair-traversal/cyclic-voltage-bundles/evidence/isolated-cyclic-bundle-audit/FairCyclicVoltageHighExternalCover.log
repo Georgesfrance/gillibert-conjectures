@@ -1,0 +1,6 @@
+'GillibertFairTraversal.CyclicVoltage.highLift_contains_actual_external_edge_at_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.CyclicVoltage.highLift_contains_external_class_of_selected_base_edge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

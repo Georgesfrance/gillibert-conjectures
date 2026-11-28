@@ -1,0 +1,2 @@
+'GillibertFairTraversal.CyclicVoltage.deck_shift_preserves_adjacency' depends on axioms: [propext, Quot.sound]
+'GillibertFairTraversal.CyclicVoltage.deckRotation' depends on axioms: [propext, Quot.sound]

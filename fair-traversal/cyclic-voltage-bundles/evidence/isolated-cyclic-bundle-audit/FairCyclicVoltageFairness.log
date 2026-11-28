@@ -1,0 +1,12 @@
+'GillibertFairTraversal.CyclicVoltage.highFamilySeed_external_coverage' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.CyclicVoltage.highFamilySeed_vertical_coverage' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.CyclicVoltage.bundle_edge_class_cases' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.CyclicVoltage.fair_cyclic_voltage_bundle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

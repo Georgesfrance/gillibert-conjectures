@@ -1,0 +1,2 @@
+'GillibertFairTraversal.CyclicVoltage.base_reverse_isHamiltonian' depends on axioms: [propext]
+'GillibertFairTraversal.CyclicVoltage.base_reverse_support_length' depends on axioms: [propext]

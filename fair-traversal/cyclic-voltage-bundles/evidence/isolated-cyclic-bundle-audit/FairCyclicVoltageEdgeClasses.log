@@ -1,0 +1,11 @@
+'GillibertFairTraversal.CyclicVoltage.mem_verticalEdgeClass_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.CyclicVoltage.mem_externalEdgeClass_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.CyclicVoltage.verticalEdgeClass_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.CyclicVoltage.externalEdgeClass_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.CyclicVoltage.bundle_edge_classification' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

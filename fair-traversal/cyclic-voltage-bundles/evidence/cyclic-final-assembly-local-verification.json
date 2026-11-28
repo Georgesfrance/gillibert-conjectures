@@ -1,0 +1,50 @@
+﻿{
+    "status":  "LOCAL_TERMINAL_PASS_ROOT_ISOLATED_REBUILD_PENDING",
+    "theorem":  "GillibertFairTraversal.CyclicVoltage.fair_cyclic_voltage_bundle",
+    "axioms":  [
+                   "propext",
+                   "Classical.choice",
+                   "Quot.sound"
+               ],
+    "hypotheses":  [
+                       "Finite simple base H",
+                       "delta-regular: forall v, H.degree v = delta",
+                       "2 \u003c= Fintype.card V",
+                       "Fair H (actual catalogue finite Hamiltonian-walk family)",
+                       "3 \u003c= p (no primality required)",
+                       "Antisymmetric voltage alpha : V -\u003e V -\u003e ZMod p along H edges"
+                   ],
+    "conclusion":  "Fair (bundle H p alpha halpha)",
+    "scope":  "Cyclic voltage bundle closure partial theorem; full Fair Traversal conjecture remains open; no novelty claim",
+    "construction":  "Extract actual fair base family, orient using Bool, construct actual LOW and HIGH Hamiltonian walks, rotate each by every Multiplicative(ZMod p) deck automorphism, derive actual edge cover counts from verified seed count lemmas, assemble with positive natural weights from endpoint/family counting identities.",
+    "modules":  [
+                    {
+                        "module":  "FiniteFairDoubleWeightedAssembly",
+                        "source":  "C:\\Projets C\\gillibert\\fair-traversal\\FiniteFairDoubleWeightedAssembly.lean",
+                        "sha256":  "a878b271b211d5d3cad4787939ff9b16c36fb4f3a7af07ab7f33213f37a47848",
+                        "log":  "C:\\Projets C\\gillibert\\fair-traversal\\child-final-FiniteFairDoubleWeightedAssembly-check.log",
+                        "terminalExit":  0,
+                        "warnings":  0
+                    },
+                    {
+                        "module":  "FairCyclicVoltageFairFamilies",
+                        "source":  "C:\\Projets C\\gillibert\\fair-traversal\\FairCyclicVoltageFairFamilies.lean",
+                        "sha256":  "58e57681e7aa5e617d839022c8e16502df6c63784265f44fb83656e3ca63b3b4",
+                        "log":  "C:\\Projets C\\gillibert\\fair-traversal\\child-final-FairCyclicVoltageFairFamilies-check.log",
+                        "terminalExit":  0,
+                        "warnings":  0
+                    },
+                    {
+                        "module":  "FairCyclicVoltageFairness",
+                        "source":  "C:\\Projets C\\gillibert\\fair-traversal\\FairCyclicVoltageFairness.lean",
+                        "sha256":  "5c3b25f3853d737d3a3d10f2f696bdd7db5ffe7992e37ca669a01e3ba1dcf41c",
+                        "log":  "C:\\Projets C\\gillibert\\fair-traversal\\child-final-FairCyclicVoltageFairness-check.log",
+                        "terminalExit":  0,
+                        "warnings":  0
+                    }
+                ],
+    "compiledThreads":  1,
+    "tanukiUsed":  false,
+    "externalSubmission":  false,
+    "sourcesFrozen":  true
+}

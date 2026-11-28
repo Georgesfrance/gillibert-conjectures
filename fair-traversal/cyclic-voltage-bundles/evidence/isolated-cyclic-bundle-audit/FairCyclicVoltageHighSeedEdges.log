@@ -1,0 +1,9 @@
+'GillibertFairTraversal.CyclicVoltage.highLift_contains_row_edge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.CyclicVoltage.highLift_contains_every_matching_edge_over_path_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.CyclicVoltage.highLift_contains_sheet_join' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

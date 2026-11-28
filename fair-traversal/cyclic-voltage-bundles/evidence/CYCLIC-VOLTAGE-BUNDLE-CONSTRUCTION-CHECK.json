@@ -1,0 +1,126 @@
+{
+  "status": "PASS",
+  "boundary_cases": [
+    {
+      "base": "K2",
+      "p": 3,
+      "vertices": 6,
+      "A": 2,
+      "B": 4,
+      "r": 36,
+      "k": 20,
+      "all_actual_paths_and_edges_checked": true
+    },
+    {
+      "base": "K2",
+      "p": 4,
+      "vertices": 8,
+      "A": 4,
+      "B": 5,
+      "r": 72,
+      "k": 42,
+      "all_actual_paths_and_edges_checked": true
+    },
+    {
+      "base": "K2",
+      "p": 5,
+      "vertices": 10,
+      "A": 6,
+      "B": 6,
+      "r": 120,
+      "k": 72,
+      "all_actual_paths_and_edges_checked": true
+    },
+    {
+      "base": "C3",
+      "p": 3,
+      "vertices": 9,
+      "A": 8,
+      "B": 8,
+      "r": 288,
+      "k": 128,
+      "all_actual_paths_and_edges_checked": true
+    },
+    {
+      "base": "C3",
+      "p": 4,
+      "vertices": 12,
+      "A": 14,
+      "B": 10,
+      "r": 576,
+      "k": 264,
+      "all_actual_paths_and_edges_checked": true
+    },
+    {
+      "base": "C3",
+      "p": 5,
+      "vertices": 15,
+      "A": 20,
+      "B": 12,
+      "r": 960,
+      "k": 448,
+      "all_actual_paths_and_edges_checked": true
+    },
+    {
+      "base": "C4",
+      "p": 3,
+      "vertices": 12,
+      "A": 10,
+      "B": 14,
+      "r": 576,
+      "k": 264,
+      "all_actual_paths_and_edges_checked": true
+    },
+    {
+      "base": "C4",
+      "p": 4,
+      "vertices": 16,
+      "A": 18,
+      "B": 18,
+      "r": 1152,
+      "k": 540,
+      "all_actual_paths_and_edges_checked": true
+    },
+    {
+      "base": "C4",
+      "p": 5,
+      "vertices": 20,
+      "A": 26,
+      "B": 22,
+      "r": 1920,
+      "k": 912,
+      "all_actual_paths_and_edges_checked": true
+    },
+    {
+      "base": "K4",
+      "p": 3,
+      "vertices": 12,
+      "A": 72,
+      "B": 48,
+      "r": 17280,
+      "k": 6336,
+      "all_actual_paths_and_edges_checked": true
+    },
+    {
+      "base": "K4",
+      "p": 4,
+      "vertices": 16,
+      "A": 120,
+      "B": 60,
+      "r": 34560,
+      "k": 12960,
+      "all_actual_paths_and_edges_checked": true
+    },
+    {
+      "base": "K4",
+      "p": 5,
+      "vertices": 20,
+      "A": 168,
+      "B": 72,
+      "r": 57600,
+      "k": 21888,
+      "all_actual_paths_and_edges_checked": true
+    }
+  ],
+  "scope": "Generic-construction checks, not a formal Lean theorem or full Fair resolution."
+}

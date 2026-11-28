@@ -1,0 +1,10 @@
+'GillibertFairTraversal.CyclicVoltage.seed_inter_class_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.CyclicVoltage.rotatedWalkCoverage_eq_average' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.CyclicVoltage.rotatedWalkCoverage_vertical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.CyclicVoltage.rotatedWalkCoverage_external' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

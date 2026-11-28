@@ -67,3 +67,5 @@ Mathlib est une dependance externe, soumise a sa propre licence.
 - [Auxiliary weighted GD extension: checked C22 counterexample; catalogue GD unchanged](geodesic-deletion/weighted-extension-obstruction-c22/README.md), vérifié indépendamment en Lean.
 
 - [Fair Traversal: spanning edge-partition closure and traceable edge-transitive pieces](fair-traversal/edge-partition-closure/README.md), vérifié indépendamment en Lean.
+
+- [Fair: fermeture par fibres cycliques au-dessus de bases regulieres Fair (p>=3)](fair-traversal/cyclic-voltage-bundles/README.md), vérifié indépendamment en Lean.
