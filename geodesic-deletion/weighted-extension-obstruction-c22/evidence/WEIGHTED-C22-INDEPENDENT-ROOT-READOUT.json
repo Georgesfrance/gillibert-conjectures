@@ -1,0 +1,19 @@
+{
+  "module": "WeightedC22Counterexample.lean",
+  "sha256": "29e08b722a1c9875818cf26ce793a97817279ac3f15327ae7ef6cc812db518df",
+  "theorem": "GillibertWeightedCounterexample.connected_vertex_transitive_positive_weighted_geodesic_deletion_counterexample",
+  "terminal_session": 34320,
+  "terminal_exit": 0,
+  "warnings": 0,
+  "axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "printed_declarations": 7,
+  "log": "weighted-c22-independent-root-check.log",
+  "runner": "check-independent-weighted-c22-root.sh",
+  "scope": "Counterexample to weighted geodesic deletion only; no contradiction to catalogue GD or Fair Traversal",
+  "actual_graph_walk_and_complement_inspected": true,
+  "minimality_quantifies_over_all_actual_walks": true,
+  "weights_preserved_by_rotations": true,
+  "full_automorphism_invariance_in_this_lean_theorem": false,
+  "no_active_root_lean_job": true,
+  "external_publication": false
+}

@@ -1,0 +1,11 @@
+'GillibertWeightedCounterexample.potential_walk_bound' depends on axioms: [propext, Quot.sound]
+'GillibertWeightedCounterexample.path_is_weighted_shortest' depends on axioms: [propext, Quot.sound]
+'GillibertWeightedCounterexample.path_complement_not_connected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertWeightedCounterexample.actual_vertex_transitive' depends on axioms: [propext, Quot.sound]
+'GillibertWeightedCounterexample.rotation_preserves_cost' depends on axioms: [propext]
+'GillibertWeightedCounterexample.graph_connected' depends on axioms: [propext, Quot.sound]
+'GillibertWeightedCounterexample.connected_vertex_transitive_positive_weighted_geodesic_deletion_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

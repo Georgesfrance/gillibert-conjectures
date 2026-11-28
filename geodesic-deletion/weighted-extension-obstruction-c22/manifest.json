@@ -1,0 +1,26 @@
+{
+  "theorem": "GillibertWeightedCounterexample.connected_vertex_transitive_positive_weighted_geodesic_deletion_counterexample",
+  "full_conjecture_solution": false,
+  "lean": "4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "root_source_sha256": "29e08b722a1c9875818cf26ce793a97817279ac3f15327ae7ef6cc812db518df",
+  "local_compile_order": [
+    "WeightedC22Counterexample"
+  ],
+  "external_imports": [
+    "Lean.Elab.Tactic.Omega",
+    "Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected",
+    "Mathlib.Combinatorics.SimpleGraph.Paths",
+    "Mathlib.Data.Fin.Basic"
+  ],
+  "files": {
+    "geodesic-deletion/weighted-extension-obstruction-c22/README.md": "9b1b15b7a7a3abf297e218d5eeebdb8a7bb3e24ec70baf013fc39bdc29206ff7",
+    "geodesic-deletion/weighted-extension-obstruction-c22/evidence/WEIGHTED-C22-INDEPENDENT-ROOT-READOUT.json": "967935d3b31d61ae566cba7b735333f24665c9a20e6773eb7e10d76a7dfee839",
+    "geodesic-deletion/weighted-extension-obstruction-c22/evidence/WEIGHTED-C22-LEAN-VERIFIED.json": "1b3aebd53c1d75128d941b2687fb9d34dce2388b8d721fc95bbd40bf9d292f2d",
+    "geodesic-deletion/weighted-extension-obstruction-c22/evidence/check-independent-weighted-c22-root.sh": "d4b92d8a74fa96b5c85fedf0ec658c94a1523396192bac0ab2406d20e183236d",
+    "geodesic-deletion/weighted-extension-obstruction-c22/evidence/check-weighted-c22-counterexample.sh": "70b26e5ebbf7be4056e1a7db168ad8259270028f885507992007fa83e104ad69",
+    "geodesic-deletion/weighted-extension-obstruction-c22/lean/WeightedC22Counterexample.lean": "29e08b722a1c9875818cf26ce793a97817279ac3f15327ae7ef6cc812db518df",
+    "geodesic-deletion/weighted-extension-obstruction-c22/logs/weighted-c22-counterexample-check.log": "83d1c523803853dbb7b89a36458245c54a3a1c2df5162a1b2f6fe967b1907072",
+    "geodesic-deletion/weighted-extension-obstruction-c22/logs/weighted-c22-independent-root-check.log": "83d1c523803853dbb7b89a36458245c54a3a1c2df5162a1b2f6fe967b1907072"
+  }
+}
