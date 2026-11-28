@@ -1,0 +1,5 @@
+'GillibertFairTraversal.EvenGP.spokes_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.EvenGP.spokes_stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.EvenGP.spokes_transitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.EvenGP.cycles_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.EvenGP.cycles_transitive' depends on axioms: [propext, Classical.choice, Quot.sound]

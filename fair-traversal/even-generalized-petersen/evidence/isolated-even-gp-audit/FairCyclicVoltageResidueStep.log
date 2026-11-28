@@ -1,0 +1,5 @@
+'GillibertFairTraversal.CyclicVoltage.residue_fin_eq_natCast' depends on axioms: [propext, Quot.sound]
+'GillibertFairTraversal.CyclicVoltage.cyclic_one_ne_zero' depends on axioms: [propext, Quot.sound]
+'GillibertFairTraversal.CyclicVoltage.residue_successor_no_wrap' depends on axioms: [propext, Quot.sound]
+'GillibertFairTraversal.CyclicVoltage.residue_last_eq_neg_one' depends on axioms: [propext, Quot.sound]
+'GillibertFairTraversal.CyclicVoltage.vertical_edge_of_three_le' depends on axioms: [propext, Quot.sound]

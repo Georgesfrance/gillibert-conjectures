@@ -1,0 +1,10 @@
+{
+  "status": "EXTENSION_PREPARED_NOT_ACCEPTED",
+  "module": "FairEvenGPSquareFairness",
+  "theorem": "GillibertFairTraversal.EvenGP.fair_even_generalized_petersen_of_square",
+  "source_sha256": "fa58cd4b54f21c3df7d6767cc701634e301e4b2a9d532825a591243322fb9a67",
+  "base_modules_recompiled": 26,
+  "new_modules_to_compile": 1,
+  "base_verified_sha256": "cd70b3793575be15d4854139797a736ffd34820c4c8f60d64618972f90f38ac5",
+  "audit_type_sha256": "54729336a60330ed6775e463bf458a1fae32f504375f036ade4ad0a90fe3937a"
+}

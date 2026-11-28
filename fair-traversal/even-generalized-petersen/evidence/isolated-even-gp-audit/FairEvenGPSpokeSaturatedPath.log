@@ -1,0 +1,13 @@
+'GillibertFairTraversal.EvenGP.quartet_inside_adj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.EvenGP.quartetVertexOrder_consecutive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.EvenGP.spokeSaturatedPath_isHamiltonian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.EvenGP.spokeSaturatedPath_contains_spokes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.EvenGP.exists_spoke_saturated_hamiltonian_path' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

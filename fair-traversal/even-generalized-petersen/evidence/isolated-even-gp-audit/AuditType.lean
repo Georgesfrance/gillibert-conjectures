@@ -1,0 +1,3 @@
+import FairEvenGPFairness
+#check @GillibertFairTraversal.EvenGP.fair_even_generalized_petersen
+#print axioms GillibertFairTraversal.EvenGP.fair_even_generalized_petersen

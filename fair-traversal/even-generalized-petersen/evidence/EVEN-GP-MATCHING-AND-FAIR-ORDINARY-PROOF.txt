@@ -1,0 +1,86 @@
+GENERALIZED PETERSEN GRAPHS WITH EVEN RING LENGTH — ORDINARY PROOF
+Not yet Lean formalized. No novelty or bibliographic priority claim.
+The full Fair Traversal catalogue statement remains OPEN.
+
+EXACT GRAPH AND SCOPE
+GP(n,k) has vertices u_i,v_i for i modulo n, outer edges u_i~u_(i+1),
+inner edges v_i~v_(i+k), and spokes u_i~v_i. Here n>=4 is EVEN and k
+is ODD. For existence of the spoke-saturated HP, gcd(n,k)=1 is NOT needed.
+For the Fair conclusion below require additionally k^2=+1 or -1 modulo n.
+This explicit condition supplies a real vertex-transitive action; it is
+not being asserted as a complete classification of all VT GP graphs.
+The parity refers to the ring length n; every GP graph has 2n vertices.
+
+1. EXPLICIT DIRECTED CYCLIC PATH
+Write n=2m, a=(k+1)/2 and b=(1-k)/2 in the integers, so a+b=1.
+Set d=gcd(m,a), h=m/d. In Z_m enumerate the following d blocks:
+  j*(b-a), j*(b-a)+a, ..., j*(b-a)+(h-1)*a,  for j=0,...,d-1.
+The element a has additive order h. Each block visits one entire coset
+of <a>; different blocks are different cosets because b-a=1 modulo d.
+Thus every residue of Z_m occurs exactly once. Within a block the step
+is a; between consecutive blocks it is b, because h*a=0 modulo m.
+This is an actual directed Hamilton vertex order for steps {a,b}.
+Zero generators cause no problem: a=0 means h=1, so no a-step is used;
+b=0 means d=1, so no inter-block b-step is needed.
+This is the elementary two-generator coset construction behind the prior
+ordinary abelian directed-Cayley argument, not a new claim of that theorem.
+
+2. ACTUAL GP HAMILTON PATH USING EVERY SPOKE
+For each residue j in that directed order replace it by the four vertices
+  v_(2j), u_(2j), u_(2j+1), v_(2j+1).
+The three within-block edges are spoke, outer, spoke. If the next residue
+is j+a, the next block starts at v_(2j+1+k); if it is j+b, it starts at
+v_(2j+1-k). Each inter-block join is therefore an actual inner edge.
+The four-vertex blocks are disjoint and cover all 2n vertices. This is an
+actual HP with n spokes, n/2 outer edges, and n/2-1 inner edges.
+No vertex-transitivity or k^2 congruence was used in this construction.
+
+3. ACTUAL TRANSITIVE ACTION WHEN k^2=+1 OR -1
+The congruence implies gcd(n,k)=1, so the inner edges form a single cycle.
+Define rho(u_i)=u_(i+1), rho(v_i)=v_(i+1), and
+sigma(u_i)=v_(ki), sigma(v_i)=u_(ki).
+Both are actual graph automorphisms: sigma maps outer edges to inner
+edges, inner edges to outer edges because k^2=+/-1, and spokes to spokes.
+Their finite permutation group Gamma is vertex-transitive, with exactly
+two edge classes under this chosen action: n spokes and 2n cycle edges.
+These are genuine Gamma-orbits, even if the FULL automorphism group
+merges them further. Gamma has order2n for k^2=1 and4n for k^2=-1.
+
+4. EXACT FAIR FAMILY WITHOUT A FAIR BASE PREMISE
+A LOW HP with only one spoke traverses the entire outer cycle with one
+edge removed, crosses its final spoke, then traverses the entire inner
+cycle with one edge removed. Let HIGH be the HP in section2.
+Their (spokes, cycle edges) profiles are (1,2n-2) and (n,n-1).
+Take n+1 copies of LOW and 2n-4 copies of HIGH, then all their Gamma
+translates. Both coefficients are positive because n>=4. Before averaging,
+the total spoke count is (n-1)(2n-1), and the total cycle-edge count is
+TWICE that. Their orbit sizes also have ratio1:2, hence every actual edge
+gets the same positive integer cover count. Explicitly:
+  number of paths r=|Gamma|*3(n-1),
+  each edge covered K=(|Gamma|/n)*(n-1)*(2n-1) times.
+This proves ordinary Fair for every n>=4 even, k odd, k^2=+/-1 modulo n.
+It is an unconditional result for that specified infinite family. It
+is instantiated by GillibertFairTraversal.EvenGP.fair_even_generalized_petersen
+in FairEvenGPFairness.lean. Its source dependencies have passed an isolated
+26-module rebuild; final axioms are propext, Classical.choice, Quot.sound.
+FairEvenGPSquareFairness.lean also derives the redundant oddness premise
+from the square congruence; its separate isolated audit is recorded with
+the build evidence.
+
+INDEPENDENT CONSTRUCTION CHECK
+verify_even_gp_matching_construction_root.py rebuilds actual graph edges,
+the coset order, the four-vertex blocks, real automorphisms and complete
+weighted translated families. Eight boundary checks include a zero
+generator, two nonunit generators, non-coprime k, and both congruence signs.
+Each actual edge is counted, not only the two scalar profiles. Evidence:
+EVEN-GP-MATCHING-CONSTRUCTION-ROOT-CHECK.json (PASS).
+This checks the implementation of the construction, not a finite census.
+
+THE ODD CASE IS A REAL LIMIT, NOT A PROOF GAP TO IGNORE
+GP(17,4) is vertex-transitive but has no HP using all17spokes. The old
+rotation-barrier-probe.json already recorded maximum16, so this is not
+a newly discovered negative graph. The new short certificate enumerates
+all289 pairs of cycle near-perfect matchings and shows disconnection.
+It also verifies an actual ordinary Fair family (408 paths,264coverages)
+to distinguish this auxiliary failure from a Fair counterexample.
+The current even-ring construction does not cover that odd case.

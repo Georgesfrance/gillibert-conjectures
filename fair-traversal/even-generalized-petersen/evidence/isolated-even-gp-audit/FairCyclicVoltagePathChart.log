@@ -1,0 +1,3 @@
+'GillibertFairTraversal.CyclicVoltage.pathCoordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.CyclicVoltage.pathCoordinates_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.CyclicVoltage.lifted_horizontal_edge' depends on axioms: [propext, Classical.choice, Quot.sound]

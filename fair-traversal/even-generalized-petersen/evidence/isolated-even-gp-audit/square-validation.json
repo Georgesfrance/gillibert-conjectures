@@ -1,0 +1,20 @@
+{
+  "status": "VERIFIED_EXACT_SOURCE_ISOLATED_SQUARE_EXTENSION",
+  "theorem": "GillibertFairTraversal.EvenGP.fair_even_generalized_petersen_of_square",
+  "modules": 27,
+  "base_modules_recompiled": 26,
+  "new_modules_recompiled": 1,
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "manifest_sha256": "236da11797cf3632f2e21cff74434cf5726eb80ab197b537032a33f284195423",
+  "verified_sha256": "5e95d2b138ef11fcc0ee698ecfbe5766dfcda20b500b563f9faec17547a428c6",
+  "dependency_warning_counts": {
+    "Symmetrization": 2,
+    "TruncationReduction": 2
+  },
+  "scope": "Actual even-ring GP square-congruence family, with oddness derived.",
+  "full_catalogue_solution": false
+}

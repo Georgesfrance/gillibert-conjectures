@@ -69,3 +69,5 @@ Mathlib est une dependance externe, soumise a sa propre licence.
 - [Fair Traversal: spanning edge-partition closure and traceable edge-transitive pieces](fair-traversal/edge-partition-closure/README.md), vérifié indépendamment en Lean.
 
 - [Fair: fermeture par fibres cycliques au-dessus de bases regulieres Fair (p>=3)](fair-traversal/cyclic-voltage-bundles/README.md), vérifié indépendamment en Lean.
+
+- [Fair: graphes GP(2m,k), k^2=+/-1 modulo 2m](fair-traversal/even-generalized-petersen/README.md), vérifié indépendamment en Lean.

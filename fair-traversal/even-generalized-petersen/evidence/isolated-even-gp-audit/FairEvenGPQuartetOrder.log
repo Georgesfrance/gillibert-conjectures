@@ -1,0 +1,3 @@
+'GillibertFairTraversal.EvenGP.parityResidueEquiv_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.EvenGP.quartetEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.EvenGP.quartetVertexOrder_apply' depends on axioms: [propext, Classical.choice, Quot.sound]

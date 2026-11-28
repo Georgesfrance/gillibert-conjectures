@@ -1,0 +1,3 @@
+'GillibertFairTraversal.EvenGP.fair_even_generalized_petersen_of_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

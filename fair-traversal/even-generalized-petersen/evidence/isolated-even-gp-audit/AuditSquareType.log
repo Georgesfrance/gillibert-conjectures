@@ -1,0 +1,5 @@
+EvenGP.fair_even_generalized_petersen_of_square : ∀ (m k : ℕ) (hm : 2 ≤ m),
+  0 < k → k < 2 * m → ↑k ^ 2 = 1 ∨ ↑k ^ 2 = -1 → Fair (EvenGP.graph m k)
+'GillibertFairTraversal.EvenGP.fair_even_generalized_petersen_of_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

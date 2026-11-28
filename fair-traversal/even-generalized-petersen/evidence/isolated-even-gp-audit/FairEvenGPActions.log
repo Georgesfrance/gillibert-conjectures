@@ -1,0 +1,4 @@
+'GillibertFairTraversal.EvenGP.shift' depends on axioms: [propext, Quot.sound]
+'GillibertFairTraversal.EvenGP.swapScale' depends on axioms: [propext, Quot.sound]
+'GillibertFairTraversal.EvenGP.layerAut' depends on axioms: [propext, Quot.sound]
+'GillibertFairTraversal.EvenGP.layerAut_vertex_transitive' depends on axioms: [propext, Quot.sound]
