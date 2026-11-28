@@ -11,6 +11,7 @@
   "source_sha256": {
     "FixedStartRegularHeavyPath": "562bacb53be8fb04c46e712d1fd0bf6467c6aa83cc0e420e7eec89963808cf85",
     "CompleteGraphHeavyHamiltonianPath": "79f7924232f60bd16b38d21dd21478507b4b4f61d4ecaeeb99b8c2df2b664423",
+    "TwoValueWeightedFreeGain": "c0e13ecd10002b63c71fdf2284a6250f0988a80c36ef0e471c09369dd909d12a",
     "IntrinsicTwoValueFreeGain": "9273d820297a87696dbe86777accbd4ecf57fdf82de99c725df3402574bed308"
   },
   "local_compile_order": [
