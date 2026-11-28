@@ -1,0 +1,3 @@
+'GillibertGeodesicDeletion.hasGeodesicDeletion_of_three_involution_two_pair_source' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

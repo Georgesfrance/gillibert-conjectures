@@ -31,3 +31,5 @@ Mathlib est une dependance externe, soumise a sa propre licence.
 - [Fair Traversal : 17 théorèmes conditionnels et auxiliaires Lean](fair-traversal/partial-lean-results/THEOREMS.md), avec hypothèses, axiomes, sources et journaux. Aucune résolution complète n'est revendiquée.
 
 - [Geodesic Deletion : réduction conditionnelle à deux cas ouverts et lemmes sur les hexagones](geodesic-deletion/two-core-reduction-and-hexagon-lemmas/README.md).
+
+- [Geodesic Deletion : classe cubique à trois involutions, deux paires minimales et maille 6](geodesic-deletion/three-involution-two-pair-girth-six/README.md), vérifiée indépendamment en Lean.
