@@ -45,3 +45,5 @@ Mathlib est une dependance externe, soumise a sa propre licence.
 - [Geodesic Deletion : tous les graphes de Haar abéliens cubiques connexes, sans restriction de maille](geodesic-deletion/abelian-haar-cubic-all-girths/README.md), vérifié indépendamment en Lean.
 
 - [Geodesic Deletion : famille cubique à relation m f² m=f⁻², sans restriction de maille](geodesic-deletion/oriented-double-run-inversion/README.md), vérifiée indépendamment en Lean.
+
+- [Geodesic Deletion : branches commuting et inverting réunies, sans restriction de maille](geodesic-deletion/oriented-double-run-normalized-square/README.md), vérifié indépendamment en Lean.

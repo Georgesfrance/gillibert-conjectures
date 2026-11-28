@@ -1,0 +1,3 @@
+'GillibertGeodesicDeletion.hasGeodesicDeletion_of_oriented_double_run_commuting_square_all_girth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
