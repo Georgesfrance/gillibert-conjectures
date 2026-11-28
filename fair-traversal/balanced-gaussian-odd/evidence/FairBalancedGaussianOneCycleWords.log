@@ -1,0 +1,36 @@
+/mnt/c/Projets C/gillibert/fair-traversal/isolated-fair-modular/balanced-gaussian-one-cycle-evaluation/59da9f629d5b9fc2/FairBalancedGaussianOneCycleWords.lean:33:2: warning: Unused tactic linter: `push_cast` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/mnt/c/Projets C/gillibert/fair-traversal/isolated-fair-modular/balanced-gaussian-one-cycle-evaluation/59da9f629d5b9fc2/FairBalancedGaussianOneCycleWords.lean:39:2: warning: Unused tactic linter: `push_cast` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/mnt/c/Projets C/gillibert/fair-traversal/isolated-fair-modular/balanced-gaussian-one-cycle-evaluation/59da9f629d5b9fc2/FairBalancedGaussianOneCycleWords.lean:45:2: warning: Unused tactic linter: `push_cast` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/mnt/c/Projets C/gillibert/fair-traversal/isolated-fair-modular/balanced-gaussian-one-cycle-evaluation/59da9f629d5b9fc2/FairBalancedGaussianOneCycleWords.lean:51:2: warning: Unused tactic linter: `push_cast` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/mnt/c/Projets C/gillibert/fair-traversal/isolated-fair-modular/balanced-gaussian-one-cycle-evaluation/59da9f629d5b9fc2/FairBalancedGaussianOneCycleWords.lean:109:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'GillibertFairTraversal.BalancedGaussianOne.legA_pair_index' depends on axioms: [propext, Quot.sound]
+'GillibertFairTraversal.BalancedGaussianOne.legB_pair_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.BalancedGaussianOne.legA_to_legB' depends on axioms: [propext]
+'GillibertFairTraversal.BalancedGaussianOne.legB_to_negativeA' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.BalancedGaussianOne.negativeB_closes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.BalancedGaussianOne.balanced_norm_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.BalancedGaussianOne.actual_outer_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.BalancedGaussianOne.actual_inner_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

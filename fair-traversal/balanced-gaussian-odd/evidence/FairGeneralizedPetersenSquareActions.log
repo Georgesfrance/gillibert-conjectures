@@ -1,0 +1,5 @@
+'GillibertFairTraversal.GeneralizedPetersen.SquareActions.shift' depends on axioms: [propext, Quot.sound]
+'GillibertFairTraversal.GeneralizedPetersen.SquareActions.swapScale' depends on axioms: [propext, Quot.sound]
+'GillibertFairTraversal.GeneralizedPetersen.SquareActions.layerAut' depends on axioms: [propext, Quot.sound]
+'GillibertFairTraversal.GeneralizedPetersen.SquareActions.layerAut_vertex_transitive' depends on axioms: [propext,
+ Quot.sound]

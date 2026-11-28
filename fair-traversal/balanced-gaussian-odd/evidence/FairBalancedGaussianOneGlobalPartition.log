@@ -1,0 +1,12 @@
+'GillibertFairTraversal.BalancedGaussianOne.allCycleVertex_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.BalancedGaussianOne.allCycleVertex_surjective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.BalancedGaussianOne.allCycleVertexEquiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.BalancedGaussianOne.completeVertexEquiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

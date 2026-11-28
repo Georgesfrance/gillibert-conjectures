@@ -1,0 +1,3 @@
+import FairBalancedGaussianOddFairness
+#check @GillibertFairTraversal.fair_balanced_gaussian_odd
+#print axioms GillibertFairTraversal.fair_balanced_gaussian_odd

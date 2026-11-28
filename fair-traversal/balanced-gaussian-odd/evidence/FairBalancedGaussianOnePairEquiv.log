@@ -1,0 +1,7 @@
+'GillibertFairTraversal.BalancedGaussianOne.signedPairCoord_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.BalancedGaussianOne.pairMap_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.BalancedGaussianOne.pairEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]

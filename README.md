@@ -79,3 +79,5 @@ Mathlib est une dependance externe, soumise a sa propre licence.
 - [Fair pour les graphes cycliques a deux choix et differences inversibles](fair-traversal/cyclic-two-choice/README.md), vérifié indépendamment en Lean.
 
 - [Fair pour la famille de Petersen generalisee k=4T-1, n=(k^2+1)/2](fair-traversal/balanced-gaussian-three/README.md), vérifié indépendamment en Lean.
+
+- [Fair pour GP((K^2+1)/2,K), tout K impair au moins 3](fair-traversal/balanced-gaussian-odd/README.md), vérifié indépendamment en Lean.

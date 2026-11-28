@@ -1,0 +1,251 @@
+{
+  "status": "PARENT_INDEPENDENT_MODULAR_ARTIFACT_REVIEW_PASS",
+  "reviewed_at_utc": "2026-11-28T17:32:35.609266+00:00",
+  "stage": "C:\\Projets C\\gillibert\\fair-traversal\\isolated-fair-modular\\balanced-gaussian-one-opened-paths-artifact-validation\\b787dc6e10c1ba6b",
+  "modules": 36,
+  "proofs": [
+    {
+      "theorem": "GillibertFairTraversal.BalancedGaussianOne.opened_spoke_edge_survives",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  ],
+  "source_sha256": {
+    "FairBalancedGaussianOnePairCoordinates.lean": "770106f76571341b6c9f6f1ea9557ba997f29a0b3c3570e8b1c056d61e413541",
+    "FairBalancedGaussianPairCoordinates.lean": "ae637102c29a967c35aaf3c683e5efcd95c9eaceba929d708c4375c2ebde50f0",
+    "FairBalancedGaussianPairCardinality.lean": "d2821d613a27a418f5ab7e0ee85fa773f2e8e1444cefb786770557fb2c664508",
+    "FairBalancedGaussianPairSeparation.lean": "b71f33c8a5c15bc459b0ab59b96b77855f87cb1c0637da6ef9917c4be4c9f68e",
+    "FairBalancedGaussianOnePairSeparation.lean": "6aa1fb7af0d3ef811a622dc89797eba30ca6c295be90306eb948f3e1813f82cc",
+    "FairBalancedGaussianOnePairEquiv.lean": "73f56f6548adcc5d1083bbac7717621266ec742b10d2e1cb4c5e6f102b33e332",
+    "FairBalancedGaussianPairEquiv.lean": "9b56bd61ee4bc064b2b517dd6428b0447a41708c2758d8eced6e953b27c9bdc4",
+    "FairGeneralizedPetersenGraph.lean": "eb28dbb20240a53f23739819a8103b084c7950fbee7116fc863f32d3bb3ebfa9",
+    "FairCyclicVoltageGraph.lean": "17b5699d39479dbfa4a1c684c8d8e1fcfef3fa8494f6f20dccf710e5afd58622",
+    "FairCyclicVoltageResidueStep.lean": "8e5acfca3e54a264d99f2f180b531fcf74262fdec7b7733b81b5ec280e04cc1c",
+    "FairGeneralizedPetersenRimEdges.lean": "fe7fec99386171aad850afc544c1fa8d769ef32d39616bba23aa3cf268d39ff3",
+    "FairBalancedGaussianVertexCharts.lean": "b21ea75d65620c0fe51668ac22364506ed289e5236e172928042ead8faa0b85c",
+    "FairBalancedGaussianOneVertexCharts.lean": "0774d357e49cd1c67ba3f143d8a719e950fe1a76ff81ea1d75ca2c5e9ae0246c",
+    "FairBalancedGaussianOneCycleWords.lean": "a767371eb95dd52c098757e86aa7b41863f1e41f12a90fb077656eba3304c319",
+    "FairBalancedGaussianCycleWords.lean": "178a40e2b70e073c2a643f634cfb5c0a5017a45b5e88e8889278dda980b0d953",
+    "FairOddGPCRTGraph.lean": "5906bc86c3638a26f5bc9fb6e224901cdd263eb7c36a4306100508784ad30601",
+    "FairOddGPCRTSegments.lean": "bc718e19eea0813e86029b3bf0ffbaa2e46aae9ba2cd77a3250e1dd9c80fc4c5",
+    "FairOddGPCRTCycles.lean": "3fd5d01ad1e417865168721870bc620abfed62bd6bf951e810902a576010aec0",
+    "FairOddGPCRTCutOrder.lean": "011e3baab4d076cd8541c00207020b0e893cc3c33c412b33933168dd9e35d331",
+    "FairCyclicVoltagePathChart.lean": "5040594f57f834dd6e8e46bedd8d0bdba97e3791a32c94d7c956659570ec57a6",
+    "FairCyclicVoltageEnumerationWalk.lean": "df181a11ed6de5c8602ca609531a67bbb5c19c0abcd8bb72fc61cbe24b84ab04",
+    "FairCyclicVoltageEnumerationEdges.lean": "d91ea6ff1a5e57986cdd55251db4aa8b9154ce07f823fb4d8ae72871bd1c9ca4",
+    "FairCyclicVoltageEnumerationCounts.lean": "f34542eab51278a704a0626ea29275a69e1d1b2e6e0ff768cc46bb1e22a2e214",
+    "FairCutCyclePredicateCount.lean": "a9a44fb19ace7f509e1e2a2122e4bec98cf231c86fce2baadc87f63af8f8ebd4",
+    "FairBalancedGaussianCycleOrder.lean": "704289a581088ece308c9aca42c097d9aea9c6d2d234c315cc2c94a1ad03d411",
+    "FairBalancedGaussianOneCycleOrder.lean": "e16a4e0f10dca868b1a47124e8558d62f8b2626eb77554add9ac1b10dd009412",
+    "FairBalancedGaussianOneCycleEvaluation.lean": "1140689fc868db4128c6b5d5fa52de992db70960a455010b851b576386f04f47",
+    "FairBalancedGaussianOneGlobalPartition.lean": "82b289b7ca0bd2ac44c2b0bd20869ebbfee608bd34b756ea3f819c3dca909bad",
+    "FairBalancedGaussianOneCycleIndexCoordinates.lean": "b1eac8b0f429baac3684680f1003cfd24ce7194b90554501082af0c74926fc9e",
+    "FairBalancedGaussianOnePairSeams.lean": "c506432d2207d317abaf4bc439b05500b88093903411d1b32e0e1161304a25a4",
+    "FairBalancedGaussianOneRawWordCoordinates.lean": "891b0964b8277e27b53317fd6f82f2907ba1e1b579d160dd9c5d272f3a99ef53",
+    "FairCyclicVoltageIndexStep.lean": "0440f0030680425320f69a7bdab156cfadfa94c34222119e3bba7489bc7211ad",
+    "FairBalancedGaussianOneCyclicEdges.lean": "89ebcfa0f4b87092a0cd4297622582bff02c306b6645281732227124ad163a44",
+    "FairOddGPCRTCycleEdges.lean": "219490a3b22ef0ce734338097bc99f9e6be6bf7b7e0b525db6b417c8f47b15ed",
+    "FairOddGPCRTLinearEdges.lean": "a12d1b4fa8da799c0c396db795914dd499e9e361b291cdf373b55f7f3e2a2128",
+    "FairBalancedGaussianOneOpenedPaths.lean": "4071347b4d30ee784daa8ddbea69f213e50ffdbe4a66a58c0302c71917f7a95b"
+  },
+  "logs": [
+    {
+      "module": "FairBalancedGaussianOnePairCoordinates",
+      "log_sha256": "64e361399caff8c0e46ab5213932ecd38f0bdfcd85f80e217aea81b9de2adab8",
+      "olean_sha256": "6553034784796e893f6bb1a61e4c18037b9746a0994e5a016bd71f21802d9b66"
+    },
+    {
+      "module": "FairBalancedGaussianPairCoordinates",
+      "log_sha256": "a18343bc272456e6eed738c026cb64b8a72cf81f60516eb337faba21dcdd02a4",
+      "olean_sha256": "7fd0da3e959bd70a52cc6129807c20263d70017358d1fbc4e054e51713b7e201"
+    },
+    {
+      "module": "FairBalancedGaussianPairCardinality",
+      "log_sha256": "006da8724bb21e2acb8266c750c1aec2664c7fa918497a75c290644420f9daf4",
+      "olean_sha256": "ac2522b7172c38d797edaa24ff60bf10ae72a943a12c83235e910011aa708da2"
+    },
+    {
+      "module": "FairBalancedGaussianPairSeparation",
+      "log_sha256": "f7af5d4b70395fc082686b0c419edcc55bcdb558ac163a09247442728a4f5851",
+      "olean_sha256": "326822d80df3f33a41e1e4fa48efef4aa318d75c434e1ba4d016d7264158e90f"
+    },
+    {
+      "module": "FairBalancedGaussianOnePairSeparation",
+      "log_sha256": "3a820a7c3a970ee9d4f4d9b137a0ea64586411d87434b226f93fb5f3bb2d0273",
+      "olean_sha256": "a2dbb5df1944774fb9acecc5a1c48827e02f6849b87903ba0afc146c08f9f085"
+    },
+    {
+      "module": "FairBalancedGaussianOnePairEquiv",
+      "log_sha256": "08b631421fe1e7a5b8fa810402a9e9221cd939f7800df810b4681f91dfdd00a3",
+      "olean_sha256": "31cdf67d8ec71496433d76470f510d7549d8da4e8f859894fa7a8b10f475bed2"
+    },
+    {
+      "module": "FairBalancedGaussianPairEquiv",
+      "log_sha256": "a7834904062aeaba7bc983422e37ed06ab8b7fd7ce093c75f4c3c0e5884d2ca5",
+      "olean_sha256": "f60eaa1959bedc0928ac2dc2febc4b17ed09cd75f3498a2e57c056ad64eacd76"
+    },
+    {
+      "module": "FairGeneralizedPetersenGraph",
+      "log_sha256": "96485b879d1b12c33d94e6a690ea2a92d5be4a7f594b86c63d3f445c808f3c99",
+      "olean_sha256": "d8bf408413e8b6b40a644f17f8bac7167dc23b046b1b9d0c3134e16bb528f4b4"
+    },
+    {
+      "module": "FairCyclicVoltageGraph",
+      "log_sha256": "135bba4ee82921078062a8e443064f7b93980af0a0a6c367143f84cf7c8f1766",
+      "olean_sha256": "560501f4d0d79fe39a96d1edd3d56d3e282bd1c7b8dfacfbf03f073086070c94"
+    },
+    {
+      "module": "FairCyclicVoltageResidueStep",
+      "log_sha256": "ea35f8a4371ee6f0c3f8f939ccc74f344f06d2dbc9dc6f8226aebead27b805a2",
+      "olean_sha256": "866ea20643b62710cd612476cb713790c0b8df7b65a30d053fd6cc32c679685f"
+    },
+    {
+      "module": "FairGeneralizedPetersenRimEdges",
+      "log_sha256": "cf82b8b5bc5aec245f5589f36e49b2d4ce2af6c73728c8faa3de999f26a642a2",
+      "olean_sha256": "ed404cb8e7433a1592ed22629f2c72f0eea6c386ff6aca79204207adef401bdb"
+    },
+    {
+      "module": "FairBalancedGaussianVertexCharts",
+      "log_sha256": "f74e46734aceda0f995bd5ef4ae8f04a798e84394b3603ae36f4bb4a42c7a351",
+      "olean_sha256": "8324a7eab29a24cdf68e8b2c06e7a381f83f28afcca4de3cbc925a153dae52f0"
+    },
+    {
+      "module": "FairBalancedGaussianOneVertexCharts",
+      "log_sha256": "2c55bb27ec6048dd52e7e7576484be37a3b4976358d7c027744bb204f981d74f",
+      "olean_sha256": "b414f79408d3fc6e86ad8b78ac37bc04718e739f852df2c45d6aea8fa969ecc3"
+    },
+    {
+      "module": "FairBalancedGaussianOneCycleWords",
+      "log_sha256": "9f20cdcf8cc09d7cf61f865b5f7a445746f24df967f25aafcd8f652177b1fa86",
+      "olean_sha256": "28f27cad1bbed98aa81ad70dd29d3b1acfe9d0d6fedad0bad7ddfc632aee240a"
+    },
+    {
+      "module": "FairBalancedGaussianCycleWords",
+      "log_sha256": "9f39e1c58822c01bd9eb326d2158b7a7e410c626233cdb63b51d753f8413935f",
+      "olean_sha256": "3e164faa10dc1da945d7b8a2f00b32d1e932563367a3585be5195c84977919b2"
+    },
+    {
+      "module": "FairOddGPCRTGraph",
+      "log_sha256": "766c38008a6020d9dd229cbe4371033fc08d408c67686696e2becd6cd3d2bc6d",
+      "olean_sha256": "e1f7ae060ab5ff9161c6999b07a30fa147e2800cf8d65d42822db7a51edb38d4"
+    },
+    {
+      "module": "FairOddGPCRTSegments",
+      "log_sha256": "dadd7f4b2eaebaa32abc3fe3366d5ba74c7bf80e33e6028e0456e069b2ec91a2",
+      "olean_sha256": "dfc8a59f1dbc4e0664fdef87a98dd06ccf83bd4c94bb5354499d57eb0c251757"
+    },
+    {
+      "module": "FairOddGPCRTCycles",
+      "log_sha256": "2de79652fe7ecefe1dbcac7a7c71868aa6702ec92e3386f0d99c0023ab34a6a8",
+      "olean_sha256": "c64639df01b3df9740721f83a15ed33b93c15c73c871da1c427e6e5e62ae9e50"
+    },
+    {
+      "module": "FairOddGPCRTCutOrder",
+      "log_sha256": "770719294899dc675b310016a5960820c20e28933ad0d1d970130413c8145b0a",
+      "olean_sha256": "3a1de34e14b803484e6c6d45037f78afcfc4bf8757a33aaabb8c445f236a4ecf"
+    },
+    {
+      "module": "FairCyclicVoltagePathChart",
+      "log_sha256": "486e5cc845f81bcf61609b83b1150e2634cff0ab0a2d42435aafb9a44a9a1470",
+      "olean_sha256": "3c8f33960d16bbf7a2d53b846bba51b978946a6f47ab9b8058f6e97c5ac95d72"
+    },
+    {
+      "module": "FairCyclicVoltageEnumerationWalk",
+      "log_sha256": "4e7aeedb34aa24e007e39778f431db58d34cba2aa8a98fe0d99d0adec5df367b",
+      "olean_sha256": "d24870735e41e4ee02126a67fb05fa515deccd42972c13b74c85daca8f780842"
+    },
+    {
+      "module": "FairCyclicVoltageEnumerationEdges",
+      "log_sha256": "f59f64dc4d1d98116b3580c5b31bf240c6fcecb3a1496d6e440573ad356ab796",
+      "olean_sha256": "7c9376be4a24711b0e0eae9ba11a712e7acb706ef9986e36118a004e865fe5de"
+    },
+    {
+      "module": "FairCyclicVoltageEnumerationCounts",
+      "log_sha256": "d781a194667670262f50f167511dc9decb04e79b5d07b5fea5133d98b1dacf81",
+      "olean_sha256": "a6492a9c31639d2431858961d406b4d9e8031ba51011e66466c0da0cdbf9c646"
+    },
+    {
+      "module": "FairCutCyclePredicateCount",
+      "log_sha256": "be375a9dc2cba396330c783135fce6e1a6dc7a505a1a1ae1810fce3bc79e4fe1",
+      "olean_sha256": "460183c285b50c306cade110c26491d8987dfa225363400effb9989fab172465"
+    },
+    {
+      "module": "FairBalancedGaussianCycleOrder",
+      "log_sha256": "129f082cb90ba0352530582854089f61f8d8e359319f11d8b8649ab89d668fd4",
+      "olean_sha256": "1da3ad36754f1a4e9ce63689cd81eff85b47ea56dcb81f04a1fc97a233075256"
+    },
+    {
+      "module": "FairBalancedGaussianOneCycleOrder",
+      "log_sha256": "e8030f9fc5e2cb3b53ba38d29bceb78ec8746df72bd209d3090bae576671b906",
+      "olean_sha256": "23b928d26528ceea220cb18ff9c6c53e9ccb16302605a7a8518e2cf67a1d756a"
+    },
+    {
+      "module": "FairBalancedGaussianOneCycleEvaluation",
+      "log_sha256": "f184e475f3af6aed494f6eaebd4ee44e9fc31e880d3a1bbdb0a5c4f8be06d8b7",
+      "olean_sha256": "b03d669da94e1662b9fa16c44fa180bc91aa8fd39eb5d5976f6bd90a67e6858f"
+    },
+    {
+      "module": "FairBalancedGaussianOneGlobalPartition",
+      "log_sha256": "169f1d086dc9e44415ce03bff5010682ec920433ffb994f2cb7d85b74b8a17c4",
+      "olean_sha256": "c984b29938db97a9996ea9bbf92aae2d575baf28e77e8e3589becdb5378d9c1d"
+    },
+    {
+      "module": "FairBalancedGaussianOneCycleIndexCoordinates",
+      "log_sha256": "d6a24a20eee954a56ebf730c4e246d1c1d258ac558547b355a2c25cc81e262d8",
+      "olean_sha256": "a0b0e03a66f1c99a7e7a9b2121cc59a663d16393791f38618cc85ecf1b8d7d5a"
+    },
+    {
+      "module": "FairBalancedGaussianOnePairSeams",
+      "log_sha256": "bda491ba6233895cf28efb14f6a128aea25f4f551d50450831c0760db792ef86",
+      "olean_sha256": "eaa66cfdd1d5ea4aa241c9726c3b91c880eae9abe47d100ebc5fe759764ddf50"
+    },
+    {
+      "module": "FairBalancedGaussianOneRawWordCoordinates",
+      "log_sha256": "01bd50475cb0eb13ae387636131f63cd33bd6e0000af4db9454857e40b9f2d31",
+      "olean_sha256": "c621c1af6e35671f3380d8e5f2591cb801b34cde3c8dbeda8ac778eb601b2edc"
+    },
+    {
+      "module": "FairCyclicVoltageIndexStep",
+      "log_sha256": "ee82543e2c3e7ef284d1a9551e8cafc9ed3d4f60eb8ee49d17e00a0270cd9ac2",
+      "olean_sha256": "f5504789fc857cb5e6efc21a908b7978d9ace602d01f3d06f0f1708d1cb77c16"
+    },
+    {
+      "module": "FairBalancedGaussianOneCyclicEdges",
+      "log_sha256": "ac467052d03d3664e702be5041709913988a930125ef10981f1d743384c1a8a0",
+      "olean_sha256": "81ba15477a662a4a7bd352df95e9a8dda8a172c63b57d699397a28b587d065da"
+    },
+    {
+      "module": "FairOddGPCRTCycleEdges",
+      "log_sha256": "22f43bfcb2210043d08799b420619fe69af9395344fab16a4a8abb50ab5f6483",
+      "olean_sha256": "6ca076170eed520194bad5762dcef09e64541496a5c193164717a0ec47b73392"
+    },
+    {
+      "module": "FairOddGPCRTLinearEdges",
+      "log_sha256": "f398c500ca8213a0b89e34955f8fcf165a5347201ec4a941c8c4202f4b59d67d",
+      "olean_sha256": "a2fb7d3ceb1f5f103aab4388811d733348bffdc2966def21826b126fb2204f3d"
+    },
+    {
+      "module": "FairBalancedGaussianOneOpenedPaths",
+      "log_sha256": "692825b445495a895fa8d380803c597010ff178d4b34a2b651969bd411a179ae",
+      "olean_sha256": "8127fb7c1038f52828bcc664f7f9ee8fa3d608a7e730d0918dc9160c4e1602d7"
+    }
+  ],
+  "manifest_sha256": "73bcd716591bd8db7c64455a5ff3a8d40ed4d4a6279bdad2bbf7fdbd697cb522",
+  "audit_type_log_sha256": "deea0d1771400941b3ec11d3a10595bbd70f0d28fee07d3e7be430815a98106d",
+  "runtime_evidence": {
+    "mode": "cross_platform_postvalidation",
+    "original_stage": "C:\\Projets C\\gillibert\\fair-traversal\\isolated-fair-modular\\balanced-gaussian-one-opened-paths-stream\\b787dc6e10c1ba6b",
+    "original_runner_session_id": 12372,
+    "original_runner_exit": 1,
+    "module_compile_exit": 0,
+    "audit_type_exit": 0,
+    "validator_windows_exit": 0,
+    "no_lean_rerun": true,
+    "original_stage_preserved": true,
+    "artifact_hash_ledger": "C:\\Projets C\\gillibert\\BALANCED-GAUSSIAN-ONE-OPENED-CROSS-PLATFORM-ARTIFACT-LEDGER.json",
+    "artifact_hash_ledger_sha256": "91cc7f6803900c927b4a68b88e1fe36699651c528b1580b5369cef91158c4a35"
+  },
+  "full_fair_result": false
+}

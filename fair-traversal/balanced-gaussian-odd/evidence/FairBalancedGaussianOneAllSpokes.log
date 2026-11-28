@@ -1,0 +1,9 @@
+'GillibertFairTraversal.BalancedGaussianOne.component_consecutive_mem_highWalk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.BalancedGaussianOne.highWalk_contains_spokes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.BalancedGaussianOne.exists_all_spoke_high' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

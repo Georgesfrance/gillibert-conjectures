@@ -1,0 +1,15 @@
+/mnt/c/Projets C/gillibert/fair-traversal/isolated-fair-modular/balanced-gaussian-one-opened-paths-stream/b787dc6e10c1ba6b/FairBalancedGaussianOneOpenedPaths.lean:73:58: warning: This simp argument is unused:
+  h0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [OddGPCRT.cutIndexFun, OddGPCRT.cyclicNextIndex, h1, show ¬(cycleSize d - 1 + 1 < cycleSize d) by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'GillibertFairTraversal.BalancedGaussianOne.openedVertex_adj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.BalancedGaussianOne.openedVertex_first' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.BalancedGaussianOne.openedVertex_last' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.BalancedGaussianOne.opened_spoke_edge_survives' depends on axioms: [propext, Quot.sound]

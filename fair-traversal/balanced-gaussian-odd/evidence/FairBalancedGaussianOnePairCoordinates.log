@@ -1,0 +1,6 @@
+'GillibertFairTraversal.BalancedGaussianOne.coordA_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.BalancedGaussianOne.coordB_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.BalancedGaussianOne.signedPairCoord_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.BalancedGaussianOne.pairIndex_card' depends on axioms: [propext, Classical.choice, Quot.sound]

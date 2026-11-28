@@ -1,0 +1,7 @@
+'GillibertFairTraversal.BalancedGaussian.raw_pair_seam' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.BalancedGaussian.actualCycleVertex_raw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.BalancedGaussian.actualCycleVertex_cyclic_adj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

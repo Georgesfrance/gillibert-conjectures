@@ -1,0 +1,10 @@
+'GillibertFairTraversal.CyclicVoltage.consecutiveEdge_injective' depends on axioms: [propext, Quot.sound]
+'GillibertFairTraversal.CyclicVoltage.enumerationWalk_edges_toFinset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.CyclicVoltage.enumerationWalk_filtered_edge_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.CyclicVoltage.base_path_step_fiber_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

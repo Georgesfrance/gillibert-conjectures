@@ -1,0 +1,2 @@
+'GillibertFairTraversal.fair_of_uniform_finite_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.fair_of_two_weighted_families' depends on axioms: [propext, Classical.choice, Quot.sound]

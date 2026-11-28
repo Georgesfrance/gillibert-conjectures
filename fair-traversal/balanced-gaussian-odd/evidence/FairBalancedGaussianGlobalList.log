@@ -1,0 +1,33 @@
+/mnt/c/Projets C/gillibert/fair-traversal/isolated-fair-modular/balanced-gaussian-all-spoke-high/71370b237aedbe5d/FairBalancedGaussianGlobalList.lean:97:37: warning: Variable name `hT` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hT
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/mnt/c/Projets C/gillibert/fair-traversal/isolated-fair-modular/balanced-gaussian-all-spoke-high/71370b237aedbe5d/FairBalancedGaussianGlobalList.lean:128:6: warning: `List.getLast?_eq_getLast` has been deprecated: Use `List.getLast?_eq_some_getLast` instead
+/mnt/c/Projets C/gillibert/fair-traversal/isolated-fair-modular/balanced-gaussian-all-spoke-high/71370b237aedbe5d/FairBalancedGaussianGlobalList.lean:129:6: warning: `List.head?_eq_head` has been deprecated: Use `List.head?_eq_some_head` instead
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+/mnt/c/Projets C/gillibert/fair-traversal/isolated-fair-modular/balanced-gaussian-all-spoke-high/71370b237aedbe5d/FairBalancedGaussianGlobalList.lean:134:74: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/mnt/c/Projets C/gillibert/fair-traversal/isolated-fair-modular/balanced-gaussian-all-spoke-high/71370b237aedbe5d/FairBalancedGaussianGlobalList.lean:135:14: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/mnt/c/Projets C/gillibert/fair-traversal/isolated-fair-modular/balanced-gaussian-all-spoke-high/71370b237aedbe5d/FairBalancedGaussianGlobalList.lean:168:13: warning: `List.head?_eq_head` has been deprecated: Use `List.head?_eq_some_head` instead
+'GillibertFairTraversal.BalancedGaussian.highVertexList_nodup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.BalancedGaussian.highVertexList_covers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.BalancedGaussian.highVertexList_chain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.BalancedGaussian.highWalk_isHamiltonian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
