@@ -49,3 +49,5 @@ Mathlib est une dependance externe, soumise a sa propre licence.
 - [Geodesic Deletion : branches commuting et inverting réunies, sans restriction de maille](geodesic-deletion/oriented-double-run-normalized-square/README.md), vérifié indépendamment en Lean.
 
 - [Fair Traversal : critère pondéré global vers famille équitable exacte](fair-traversal/global-weighted-criterion/README.md), vérifié indépendamment en Lean.
+
+- [Fair Traversal : caractérisation exacte des troncatures en cliques arc-transitives, degré au moins3](fair-traversal/arc-transitive-clique-truncations/README.md), vérifié indépendamment en Lean.
