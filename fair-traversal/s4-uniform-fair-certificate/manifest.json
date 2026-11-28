@@ -1,0 +1,37 @@
+{
+  "theorem": "GillibertFairTraversal.S4UniformSmallCertificate.fair_s4",
+  "full_conjecture_solution": false,
+  "lean": "4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "root_source_sha256": "d54fec066be9243e95068cdfa4a9e5fd2a77f8c3ade23be5a7ee232b38cb156c",
+  "local_compile_order": [
+    "S4UniformFairSmallData",
+    "TruncationReduction",
+    "FiniteFairFamily",
+    "NaturalWeightedHamiltonianFamily",
+    "S4UniformFairSmallAssembly"
+  ],
+  "external_imports": [
+    "Mathlib",
+    "Mathlib.Combinatorics.SimpleGraph.Hamiltonian",
+    "Mathlib.Combinatorics.SimpleGraph.Walk.Operations",
+    "Mathlib.Data.Fintype.BigOperators"
+  ],
+  "files": {
+    "fair-traversal/s4-uniform-fair-certificate/README.md": "a614de39a9e4fa161c498803f7480e02b1787b01b24ad7f7cd726bb46b9f172d",
+    "fair-traversal/s4-uniform-fair-certificate/evidence/check-S4UniformFairSmallAssembly.sh": "b2eadf8c3dbc6d50455782c35f698f0ff527445d9ecea36c15aef49419b3a0dd",
+    "fair-traversal/s4-uniform-fair-certificate/evidence/check-S4UniformFairSmallData.sh": "ba1cde19b41ebf8f83beb1aab2625f817cce82989a5fe3bc4c1852049413b5e9",
+    "fair-traversal/s4-uniform-fair-certificate/evidence/check-independent-s4-uniform-small.sh": "60f29351d4046ccc9bf0b37589afd48cde89fb20b2886c9a5285a72931aa4b3f",
+    "fair-traversal/s4-uniform-fair-certificate/evidence/s4-uniform-fair-small-certificate.json": "3fe2a18c5b9feef28a238d46b73b716dfb0e4466b22166783ce758128f6f711b",
+    "fair-traversal/s4-uniform-fair-certificate/evidence/verify_s4_uniform_fair_small.py": "d9c1f22114b5429b77981dd3fb43257a5536881b4a74c1a311d78d602d465552",
+    "fair-traversal/s4-uniform-fair-certificate/lean/FiniteFairFamily.lean": "01920d4810e193db2fe22f9b056b5f2974aa2432c431930a852f960ca1aa716e",
+    "fair-traversal/s4-uniform-fair-certificate/lean/NaturalWeightedHamiltonianFamily.lean": "3444ef28fdcb75fbb788c4aee9669d21c9d3757869eeb9def89708a83b6e7929",
+    "fair-traversal/s4-uniform-fair-certificate/lean/S4UniformFairSmallAssembly.lean": "d54fec066be9243e95068cdfa4a9e5fd2a77f8c3ade23be5a7ee232b38cb156c",
+    "fair-traversal/s4-uniform-fair-certificate/lean/S4UniformFairSmallData.lean": "dbefebdec76d4454aad761bf7c6169686505e8ebccb97182ab7c5b76cfe4756b",
+    "fair-traversal/s4-uniform-fair-certificate/lean/TruncationReduction.lean": "54428e5864578c92263714f3fb1a44e10e96392b13a4722bfbfaeac3f440ab8f",
+    "fair-traversal/s4-uniform-fair-certificate/logs/S4UniformFairSmallAssembly-check.log": "bc64704d6f2402ebfbfd327b09712452fc0f43ee1f82333a4c79590bdca87794",
+    "fair-traversal/s4-uniform-fair-certificate/logs/S4UniformFairSmallData-check.log": "91053bc156f5105299f22cd2f1bb2184280e9e792c664c5d696e671d3ff44ef6",
+    "fair-traversal/s4-uniform-fair-certificate/logs/independent-S4UniformFairSmallAssembly-check.log": "bc64704d6f2402ebfbfd327b09712452fc0f43ee1f82333a4c79590bdca87794",
+    "fair-traversal/s4-uniform-fair-certificate/logs/independent-S4UniformFairSmallData-check.log": "91053bc156f5105299f22cd2f1bb2184280e9e792c664c5d696e671d3ff44ef6"
+  }
+}

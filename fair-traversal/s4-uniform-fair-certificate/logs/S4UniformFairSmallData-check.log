@@ -1,0 +1,6 @@
+'GillibertFairTraversal.S4UniformSmallCertificate.path_hamiltonian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.S4UniformSmallCertificate.exact_coverage' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
