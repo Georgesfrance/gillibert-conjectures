@@ -37,3 +37,5 @@ Mathlib est une dependance externe, soumise a sa propre licence.
 - [Geodesic Deletion : tous les graphes cubiques sommet-transitifs à deux paires minimales et maille 6](geodesic-deletion/all-two-pair-girth-six/README.md), vérifiés indépendamment en Lean.
 
 - [Fair Traversal : gain local pondéré à deux valeurs et chemins lourds](fair-traversal/two-value-local-gain/README.md), lemmes auxiliaires revérifiés en Lean.
+
+- [Geodesic Deletion robuste : supergraphes des cubes de cycles](geodesic-deletion/supergraphs-of-cycle-cubes/README.md), complément hamiltonien puis suppression d’une arête, vérifié indépendamment en Lean.

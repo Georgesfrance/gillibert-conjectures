@@ -1,0 +1,38 @@
+{
+  "theorems": [
+    "GillibertGeodesicDeletion.cyclic_power_three_geodesic_complement_isHamiltonian",
+    "GillibertGeodesicDeletion.cyclic_power_three_geodesic_complement_delete_edge_connected"
+  ],
+  "full_conjecture_solution": false,
+  "lean": "4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "root_source_sha256": "2e30eb61c225d479e73e6ee11a34c3e698a128468001c8f4b68b7634081b9742",
+  "local_compile_order": [
+    "GeodesicNeighbourBound",
+    "CyclicSurvivorInfrastructure",
+    "CyclicSurvivorGapOrder",
+    "CyclicSurvivorGapBounds",
+    "CyclicSurvivorSpanningCycle",
+    "CyclicPowerThreeRobustDeletion"
+  ],
+  "external_imports": [
+    "Lean.Elab.Tactic.Omega",
+    "Mathlib",
+    "Mathlib.Combinatorics.SimpleGraph.CycleGraph",
+    "Mathlib.Combinatorics.SimpleGraph.Hamiltonian",
+    "Mathlib.Data.Finset.Sort"
+  ],
+  "files": {
+    "geodesic-deletion/supergraphs-of-cycle-cubes/README.md": "8a6c4d0b080f531a336064229b16f9747fed3c0a42e51254acebff3c966aa6c5",
+    "geodesic-deletion/supergraphs-of-cycle-cubes/evidence/check-cyclic-power-three-robust-deletion.sh": "745be3214ee68e047f828e86cdc9085aeb52bc26e0fb9d3aecacaa7fd4256f7c",
+    "geodesic-deletion/supergraphs-of-cycle-cubes/evidence/check-independent-cyclic-power-three-robust-deletion.sh": "80db4439ef0b7140d6b6bb66cbe3d4412226f49a016633452f36e6753d8ff8d9",
+    "geodesic-deletion/supergraphs-of-cycle-cubes/lean/CyclicPowerThreeRobustDeletion.lean": "2e30eb61c225d479e73e6ee11a34c3e698a128468001c8f4b68b7634081b9742",
+    "geodesic-deletion/supergraphs-of-cycle-cubes/lean/CyclicSurvivorGapBounds.lean": "8fe894d66d77eed3ba72f7b46f43b94f84f875c7c306340c27ec8716b0c4dad3",
+    "geodesic-deletion/supergraphs-of-cycle-cubes/lean/CyclicSurvivorGapOrder.lean": "f89f1e1d36cdda6e6fe37a808fc589c031b68dc878bf418ae927f3ce807ca003",
+    "geodesic-deletion/supergraphs-of-cycle-cubes/lean/CyclicSurvivorInfrastructure.lean": "bb863474745d5b25831b2548b8bd841efb21bc21428ed1e43375e27c102eefbe",
+    "geodesic-deletion/supergraphs-of-cycle-cubes/lean/CyclicSurvivorSpanningCycle.lean": "8109e282bf6147714416783dd88ae48f094dfc68531cf76e9e1bb0928b5243d7",
+    "geodesic-deletion/supergraphs-of-cycle-cubes/lean/GeodesicNeighbourBound.lean": "0e8ddb29cbcf3a135486b5e34c26cc5d41ca6abf648d9cdbcf6e9869c6850c04",
+    "geodesic-deletion/supergraphs-of-cycle-cubes/logs/cyclic-power-three-robust-deletion-check.log": "0dc47dda82039b2f223a38709eb387efebdf06ad7dbaea20cedf2c9d634e98f0",
+    "geodesic-deletion/supergraphs-of-cycle-cubes/logs/independent-cyclic-power-three-robust-deletion-check.log": "0dc47dda82039b2f223a38709eb387efebdf06ad7dbaea20cedf2c9d634e98f0"
+  }
+}

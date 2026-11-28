@@ -1,0 +1,6 @@
+'GillibertGeodesicDeletion.cyclic_power_three_geodesic_complement_isHamiltonian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertGeodesicDeletion.cyclic_power_three_geodesic_complement_delete_edge_connected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
