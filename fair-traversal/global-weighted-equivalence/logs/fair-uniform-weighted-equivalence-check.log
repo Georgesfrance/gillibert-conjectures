@@ -1,0 +1,8 @@
+'GillibertFairTraversal.graphWalkWeight_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.weighted_target_calibration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.fair_iff_uniform_weighted_hamiltonian_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.not_fair_of_strict_weighted_separator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

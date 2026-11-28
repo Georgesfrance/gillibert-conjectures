@@ -55,3 +55,5 @@ Mathlib est une dependance externe, soumise a sa propre licence.
 - [Fair Traversal : caractérisation exacte des troncatures en cliques arc-transitives, degré au moins3](fair-traversal/arc-transitive-clique-truncations/README.md), vérifié indépendamment en Lean.
 
 - [Geodesic Deletion: actual hexagons with exactly two matching steps](geodesic-deletion/actual-two-matching-hexagon/README.md), vérifié indépendamment en Lean.
+
+- [Fair Traversal: equivalence ponderee globale exacte et obstruction par poids](fair-traversal/global-weighted-equivalence/README.md), vérifié indépendamment en Lean.
