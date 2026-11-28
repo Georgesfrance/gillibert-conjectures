@@ -2,9 +2,11 @@
 
 Georges Gillibert (@Georgesfrance), avec l'assistance de Codex.
 
-Fair Traversal et Geodesic Deletion restent ouvertes dans leur generalite.
-Ce depot contient des resultats partiels et leurs preuves Lean ; il ne
-revendique aucune resolution complete ni nouveaute mathematique.
+Fair Traversal reste ouverte dans sa generalite.
+Geodesic Deletion : preuve complete de @amcolex verifiee independamment
+localement ; [audit, theorem exact, axiomes et source originale](geodesic-deletion/external-amcolex-full-audit/README.md).
+Ce depot contient nos resultats partiels historiques et notre audit de la
+preuve externe ; nous ne revendiquons pas la resolution de @amcolex.
 
 ## Geodesic Deletion : classe cubique avec stabilisateur non trivial
 

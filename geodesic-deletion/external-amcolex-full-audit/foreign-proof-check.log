@@ -1,0 +1,38 @@
+/mnt/c/Projets C/gillibert/geodesic-deletion/audit-amcolex-full/ExternalAmcolexFull.lean:1794:5: warning: Variable name `hXS` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hXS
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/mnt/c/Projets C/gillibert/geodesic-deletion/audit-amcolex-full/ExternalAmcolexFull.lean:1794:26: warning: Variable name `hYS` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hYS
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/mnt/c/Projets C/gillibert/geodesic-deletion/audit-amcolex-full/ExternalAmcolexFull.lean:1893:40: warning: Variable name `hB` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hB
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/mnt/c/Projets C/gillibert/geodesic-deletion/audit-amcolex-full/ExternalAmcolexFull.lean:2069:5: warning: Variable name `hdAB` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hdAB
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/mnt/c/Projets C/gillibert/geodesic-deletion/audit-amcolex-full/ExternalAmcolexFull.lean:2394:32: warning: This simp argument is unused:
+  p.getVert_mem_support 0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/mnt/c/Projets C/gillibert/geodesic-deletion/audit-amcolex-full/ExternalAmcolexFull.lean:2645:23: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+/mnt/c/Projets C/gillibert/geodesic-deletion/audit-amcolex-full/ExternalAmcolexFull.lean:2698:25: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+/mnt/c/Projets C/gillibert/geodesic-deletion/audit-amcolex-full/ExternalAmcolexFull.lean:2812:23: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+/mnt/c/Projets C/gillibert/geodesic-deletion/audit-amcolex-full/ExternalAmcolexFull.lean:2825:23: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+/mnt/c/Projets C/gillibert/geodesic-deletion/audit-amcolex-full/ExternalAmcolexFull.lean:2831:23: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+/mnt/c/Projets C/gillibert/geodesic-deletion/audit-amcolex-full/ExternalAmcolexFull.lean:2964:30: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+/mnt/c/Projets C/gillibert/geodesic-deletion/audit-amcolex-full/ExternalAmcolexFull.lean:2969:23: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
