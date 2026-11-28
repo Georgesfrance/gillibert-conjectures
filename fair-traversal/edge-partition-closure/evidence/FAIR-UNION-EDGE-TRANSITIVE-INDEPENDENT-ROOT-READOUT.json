@@ -1,0 +1,20 @@
+{
+  "terminal_session": 4045,
+  "terminal_exit": 0,
+  "warnings": 0,
+  "axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "source_hashes": {
+    "FairEdgeDisjointUnion.lean": "b43b4037417bac50fa8cfc03f9d77c021b03b102eee619f1b6706df66f228260",
+    "EdgeTransitiveHamiltonianFairness.lean": "848231b3070772cf61d1acf9cc720b11c04a7a844c75cc0689ae1a20540af925"
+  },
+  "theorems": [
+    "GillibertFairTraversal.fair_of_edge_disjoint_union",
+    "GillibertFairTraversal.fair_of_edge_transitive_hamiltonian",
+    "GillibertFairTraversal.fair_of_edge_transitive_traceable_partition"
+  ],
+  "actual_walks_and_integer_families": true,
+  "exact_orbit_partition_construction_formalized": false,
+  "primitive_action_consequence_formalized": false,
+  "full_fair_resolution": false,
+  "runner": "check-independent-union-edge-transitive-root.sh"
+}

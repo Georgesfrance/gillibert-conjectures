@@ -65,3 +65,5 @@ Mathlib est une dependance externe, soumise a sa propre licence.
 - [Fair Traversal: certificat fini S4,144 chemins et46 couvertures par arete](fair-traversal/s4-uniform-fair-certificate/README.md), vérifié indépendamment en Lean.
 
 - [Auxiliary weighted GD extension: checked C22 counterexample; catalogue GD unchanged](geodesic-deletion/weighted-extension-obstruction-c22/README.md), vérifié indépendamment en Lean.
+
+- [Fair Traversal: spanning edge-partition closure and traceable edge-transitive pieces](fair-traversal/edge-partition-closure/README.md), vérifié indépendamment en Lean.

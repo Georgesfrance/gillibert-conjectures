@@ -1,0 +1,29 @@
+{
+    "full_catalogue_resolution":  false,
+    "last_session":  49002,
+    "primitive_consequence_formalized":  false,
+    "modules":  [
+                    {
+                        "module":  "FairEdgeDisjointUnion",
+                        "status":  "local_exit0_no_warnings",
+                        "sha256":  "b43b4037417bac50fa8cfc03f9d77c021b03b102eee619f1b6706df66f228260",
+                        "axioms":  [
+                                       "propext",
+                                       "Classical.choice",
+                                       "Quot.sound"
+                                   ]
+                    },
+                    {
+                        "module":  "EdgeTransitiveHamiltonianFairness",
+                        "status":  "local_exit0_no_warnings",
+                        "sha256":  "848231b3070772cf61d1acf9cc720b11c04a7a844c75cc0689ae1a20540af925",
+                        "axioms":  [
+                                       "propext",
+                                       "Classical.choice",
+                                       "Quot.sound"
+                                   ]
+                    }
+                ],
+    "status":  "locally_verified_root_audit_pending",
+    "exact_orbit_partition_construction_formalized":  false
+}

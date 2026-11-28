@@ -1,0 +1,34 @@
+{
+  "theorem": "GillibertFairTraversal.fair_of_edge_transitive_traceable_partition",
+  "full_conjecture_solution": false,
+  "lean": "4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "root_source_sha256": "848231b3070772cf61d1acf9cc720b11c04a7a844c75cc0689ae1a20540af925",
+  "local_compile_order": [
+    "AutEdgeAction",
+    "Symmetrization",
+    "TruncationReduction",
+    "FiniteFairFamily",
+    "NaturalWeightedHamiltonianFamily",
+    "FairEdgeDisjointUnion",
+    "EdgeTransitiveHamiltonianFairness"
+  ],
+  "external_imports": [
+    "Mathlib"
+  ],
+  "files": {
+    "fair-traversal/edge-partition-closure/README.md": "d21f8ab5de8b2799b11f01fcc4903010a33ead2f4106d46193c6786742c89e90",
+    "fair-traversal/edge-partition-closure/evidence/FAIR-UNION-EDGE-TRANSITIVE-INDEPENDENT-ROOT-READOUT.json": "890f5996fbb2da1f0d5f8623a828a3bc51e9d4aec8bb2321ae017576142c66a5",
+    "fair-traversal/edge-partition-closure/evidence/FAIR-UNION-EDGE-TRANSITIVE-VERIFIED.json": "e24784a7d6d1716566c07bd203c18ca0f9e68242312295d7df8135d16ab86717",
+    "fair-traversal/edge-partition-closure/evidence/check-independent-union-edge-transitive-root.sh": "f60cb45ac9597bac4795ec10146bb393868e5a3b3dcb74d82811598e0d64b1d8",
+    "fair-traversal/edge-partition-closure/lean/AutEdgeAction.lean": "2b1d124e8d4c7ad44c499378c372138bfaa234d8b0d2a12fa861e09ade5e1ca0",
+    "fair-traversal/edge-partition-closure/lean/EdgeTransitiveHamiltonianFairness.lean": "848231b3070772cf61d1acf9cc720b11c04a7a844c75cc0689ae1a20540af925",
+    "fair-traversal/edge-partition-closure/lean/FairEdgeDisjointUnion.lean": "b43b4037417bac50fa8cfc03f9d77c021b03b102eee619f1b6706df66f228260",
+    "fair-traversal/edge-partition-closure/lean/FiniteFairFamily.lean": "01920d4810e193db2fe22f9b056b5f2974aa2432c431930a852f960ca1aa716e",
+    "fair-traversal/edge-partition-closure/lean/NaturalWeightedHamiltonianFamily.lean": "3444ef28fdcb75fbb788c4aee9669d21c9d3757869eeb9def89708a83b6e7929",
+    "fair-traversal/edge-partition-closure/lean/Symmetrization.lean": "eae1a56b89fe3b94658e6b0f40baa46e83a17a597fe2eb5e49f301fa4a4950ce",
+    "fair-traversal/edge-partition-closure/lean/TruncationReduction.lean": "54428e5864578c92263714f3fb1a44e10e96392b13a4722bfbfaeac3f440ab8f",
+    "fair-traversal/edge-partition-closure/logs/independent-root-EdgeTransitiveHamiltonianFairness-check.log": "679f8844e84a59c8c1e9c5f1e652cfa726cac3715d2c1d0806932674dfb540b5",
+    "fair-traversal/edge-partition-closure/logs/independent-root-FairEdgeDisjointUnion-check.log": "85c61f1a112468f45ed529347af68e773d33387d9c203f43b0a7096a5c911acb"
+  }
+}
