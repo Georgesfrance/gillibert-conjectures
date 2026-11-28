@@ -1,0 +1,3 @@
+import FairGPMultiplesOfTwentyFive
+#check @GillibertFairTraversal.GeneralizedPetersen.NormLift.fair_multiples_of_twenty_five
+#print axioms GillibertFairTraversal.GeneralizedPetersen.NormLift.fair_multiples_of_twenty_five

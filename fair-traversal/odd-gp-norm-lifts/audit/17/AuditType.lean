@@ -1,0 +1,3 @@
+import FairGPMultiplesOfSeventeen
+#check @GillibertFairTraversal.GeneralizedPetersen.NormLift.fair_multiples_of_seventeen
+#print axioms GillibertFairTraversal.GeneralizedPetersen.NormLift.fair_multiples_of_seventeen

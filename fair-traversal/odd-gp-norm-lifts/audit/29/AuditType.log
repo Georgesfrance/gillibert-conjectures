@@ -1,0 +1,6 @@
+GillibertFairTraversal.GeneralizedPetersen.NormLift.fair_multiples_of_twenty_nine : ∀ (r k : ℕ)
+  [inst : NeZero (29 * r)],
+  Odd r → ↑k ^ 2 = -1 → GillibertFairTraversal.Fair (GillibertFairTraversal.GeneralizedPetersen.graph (29 * r) k)
+'GillibertFairTraversal.GeneralizedPetersen.NormLift.fair_multiples_of_twenty_nine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

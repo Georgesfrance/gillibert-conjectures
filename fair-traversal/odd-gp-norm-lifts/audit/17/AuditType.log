@@ -1,0 +1,5 @@
+GillibertFairTraversal.GeneralizedPetersen.NormLift.fair_multiples_of_seventeen : ∀ (r k : ℕ) [inst : NeZero (17 * r)],
+  Odd r → ↑k ^ 2 = -1 → GillibertFairTraversal.Fair (GillibertFairTraversal.GeneralizedPetersen.graph (17 * r) k)
+'GillibertFairTraversal.GeneralizedPetersen.NormLift.fair_multiples_of_seventeen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

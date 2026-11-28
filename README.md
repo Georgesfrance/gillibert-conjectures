@@ -81,3 +81,4 @@ Mathlib est une dependance externe, soumise a sa propre licence.
 - [Fair pour la famille de Petersen generalisee k=4T-1, n=(k^2+1)/2](fair-traversal/balanced-gaussian-three/README.md), vérifié indépendamment en Lean.
 
 - [Fair pour GP((K^2+1)/2,K), tout K impair au moins 3](fair-traversal/balanced-gaussian-odd/README.md), vérifié indépendamment en Lean.
+- [Graphes de Petersen généralisés, multiples impairs de 17, 25 et 29](fair-traversal/odd-gp-norm-lifts/README.md) — preuves Lean et relevés des axiomes.
