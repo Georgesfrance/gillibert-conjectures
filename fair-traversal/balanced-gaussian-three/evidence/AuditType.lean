@@ -1,0 +1,3 @@
+import FairBalancedGaussianThreeFairness
+#check @GillibertFairTraversal.BalancedGaussian.fair_balanced_gaussian_three
+#print axioms GillibertFairTraversal.BalancedGaussian.fair_balanced_gaussian_three

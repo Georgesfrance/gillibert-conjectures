@@ -1,0 +1,49 @@
+/mnt/c/Projets C/gillibert/fair-traversal/isolated-fair-modular/generalized-petersen-square-edge-classes/d6f3e639e1fe15ec/FairGeneralizedPetersenSquareEdgeClasses.lean:128:48: warning: This simp argument is unused:
+  hx
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hy, Sym2.eq_iff]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/mnt/c/Projets C/gillibert/fair-traversal/isolated-fair-modular/generalized-petersen-square-edge-classes/d6f3e639e1fe15ec/FairGeneralizedPetersenSquareEdgeClasses.lean:128:51: warning: This simp argument is unused:
+  hy
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hx, Sym2.eq_iff]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/mnt/c/Projets C/gillibert/fair-traversal/isolated-fair-modular/generalized-petersen-square-edge-classes/d6f3e639e1fe15ec/FairGeneralizedPetersenSquareEdgeClasses.lean:128:54: warning: This simp argument is unused:
+  Sym2.eq_iff
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hx, hy]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'GillibertFairTraversal.GeneralizedPetersen.SquareActions.spokes_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.GeneralizedPetersen.SquareActions.edge_classification' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.GeneralizedPetersen.SquareActions.mk_mem_spokes_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.GeneralizedPetersen.SquareActions.two_ne_zero' depends on axioms: [propext, Quot.sound]
+'GillibertFairTraversal.GeneralizedPetersen.SquareActions.spokes_stable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.GeneralizedPetersen.SquareActions.cycles_stable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.GeneralizedPetersen.SquareActions.spokes_eq_filter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.GeneralizedPetersen.SquareActions.spokes_transitive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.GeneralizedPetersen.SquareActions.cycles_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.GeneralizedPetersen.SquareActions.cycles_transitive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

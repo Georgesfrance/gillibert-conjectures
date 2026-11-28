@@ -1,0 +1,7 @@
+GillibertFairTraversal.BalancedGaussian.fair_balanced_gaussian_three : ∀ (T : ℕ) (hT : 0 < T),
+  GillibertFairTraversal.Fair
+    (GillibertFairTraversal.GeneralizedPetersen.graph (GillibertFairTraversal.BalancedGaussian.vertexModulus T)
+      (GillibertFairTraversal.BalancedGaussian.innerParameter T))
+'GillibertFairTraversal.BalancedGaussian.fair_balanced_gaussian_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

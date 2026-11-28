@@ -1,0 +1,6 @@
+'GillibertFairTraversal.BalancedGaussian.cycleIndexOrder_inverse_val' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.BalancedGaussian.cycleIndexOrder_inverse_div_mod' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

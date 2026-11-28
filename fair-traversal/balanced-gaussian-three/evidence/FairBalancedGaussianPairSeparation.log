@@ -1,0 +1,12 @@
+'GillibertFairTraversal.BalancedGaussian.coordA_coordB_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.BalancedGaussian.coordA_complementB_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.BalancedGaussian.coordA_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.BalancedGaussian.coordB_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.BalancedGaussian.coordA_complementA_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.BalancedGaussian.coordB_complementB_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

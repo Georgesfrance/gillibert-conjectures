@@ -1,0 +1,7 @@
+'GillibertFairTraversal.OddGPCRT.phaseIndex_consecutive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.OddGPCRT.phaseIndex_wrap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.OddGPCRT.cutCycleOrder_consecutive' depends on axioms: [propext, Quot.sound]
+'GillibertFairTraversal.OddGPCRT.pairCutOrder_consecutive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.OddGPCRT.tripleCutOrder_consecutive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.OddGPCRT.pairCutWalk_isHamiltonian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.OddGPCRT.tripleCutWalk_isHamiltonian' depends on axioms: [propext, Classical.choice, Quot.sound]

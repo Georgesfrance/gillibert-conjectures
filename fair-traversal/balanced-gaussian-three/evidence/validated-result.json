@@ -1,0 +1,18 @@
+{
+  "status": "MODULAR_VERIFIED",
+  "theorem": "GillibertFairTraversal.BalancedGaussian.fair_balanced_gaussian_three",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "new_modules": [
+    "FairGeneralizedPetersenOneSpokePath",
+    "FairGeneralizedPetersenAllSpokeFairness",
+    "FairBalancedGaussianThreeFairness"
+  ],
+  "reused_count": 43,
+  "source_hashes_after_match": true,
+  "pin": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "full_fair_result": false
+}

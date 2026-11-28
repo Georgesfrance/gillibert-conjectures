@@ -1,0 +1,5 @@
+/mnt/c/Projets C/gillibert/fair-traversal/isolated-fair-modular/balanced-gaussian-all-spoke-high/71370b237aedbe5d/FairFiniteHamiltonianList.lean:43:36: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'GillibertFairTraversal.walkFromList_isHamiltonian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.walkFromList_edge_of_factor' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+'GillibertFairTraversal.OddGPCRT.pairSegment_consecutive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.OddGPCRT.tripleSegment_consecutive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.OddGPCRT.pairSegment_isChain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.OddGPCRT.tripleSegment_isChain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.OddGPCRT.pairCycleVertex_phase_join' depends on axioms: [propext, Quot.sound]
+'GillibertFairTraversal.OddGPCRT.tripleCycleVertex_phase_join' depends on axioms: [propext, Quot.sound]

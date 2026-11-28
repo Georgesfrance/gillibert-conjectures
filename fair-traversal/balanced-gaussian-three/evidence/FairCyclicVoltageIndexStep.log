@@ -1,0 +1,4 @@
+'GillibertFairTraversal.CyclicVoltage.successor_quotient_remainder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.CyclicVoltage.quotient_lt_of_index_lt' depends on axioms: [propext]

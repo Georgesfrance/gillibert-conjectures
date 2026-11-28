@@ -1,0 +1,10 @@
+'GillibertFairTraversal.BalancedGaussian.cycleVertexAt_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.BalancedGaussian.cycleRangeEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.BalancedGaussian.openedCycleOrder_first' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.BalancedGaussian.openedCycleOrder_last' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
