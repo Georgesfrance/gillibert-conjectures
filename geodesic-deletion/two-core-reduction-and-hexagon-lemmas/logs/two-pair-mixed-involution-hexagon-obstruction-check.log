@@ -1,0 +1,3 @@
+'GillibertGeodesicDeletion.mixed_involution_hexagon_impossible_of_common_matching_neighbour' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

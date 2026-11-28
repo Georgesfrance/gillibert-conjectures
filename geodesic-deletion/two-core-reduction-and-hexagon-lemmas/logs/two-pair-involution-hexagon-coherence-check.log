@@ -1,0 +1,3 @@
+'GillibertGeodesicDeletion.alternating_involution_hexagon_factor_labels_coherent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

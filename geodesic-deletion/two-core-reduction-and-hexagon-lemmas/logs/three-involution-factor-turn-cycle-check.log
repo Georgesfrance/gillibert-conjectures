@@ -1,0 +1,3 @@
+'GillibertGeodesicDeletion.mixed_involution_hexagon_supplies_actual_factor_turn_cycle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

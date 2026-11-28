@@ -29,3 +29,5 @@ Mathlib est une dependance externe, soumise a sa propre licence.
 
 - [Geodesic Deletion : restrictions vérifiées sur les contre-exemples cubiques](geodesic-deletion/cubic-counterexample-cayley/README.md).
 - [Fair Traversal : 17 théorèmes conditionnels et auxiliaires Lean](fair-traversal/partial-lean-results/THEOREMS.md), avec hypothèses, axiomes, sources et journaux. Aucune résolution complète n'est revendiquée.
+
+- [Geodesic Deletion : réduction conditionnelle à deux cas ouverts et lemmes sur les hexagones](geodesic-deletion/two-core-reduction-and-hexagon-lemmas/README.md).

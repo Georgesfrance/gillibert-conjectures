@@ -1,0 +1,4 @@
+/mnt/c/Projets C/gillibert/geodesic-deletion/GeodesicDeletionTwoCoreReduction.lean:26:2: warning: Try this: intro V _ G hG hVT hcard a b p hpath hp
+'GillibertGeodesicDeletion.geodesicDeletion_of_high_degree_and_free_cubic_cases' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

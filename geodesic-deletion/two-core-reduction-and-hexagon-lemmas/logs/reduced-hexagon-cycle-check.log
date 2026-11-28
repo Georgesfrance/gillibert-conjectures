@@ -1,0 +1,3 @@
+'GillibertGeodesicDeletion.reduced_hexagon_isCycle_of_girth_ge_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
