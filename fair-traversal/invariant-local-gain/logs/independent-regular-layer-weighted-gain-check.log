@@ -1,0 +1,3 @@
+'GillibertFairTraversal.RegularLayerWeightedGain.exists_weighted_hamiltonian_regular_layer_gain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

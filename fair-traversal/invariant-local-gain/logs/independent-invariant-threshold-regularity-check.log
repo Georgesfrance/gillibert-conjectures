@@ -1,0 +1,6 @@
+'GillibertFairTraversal.InvariantThresholds.invariant_threshold_degree_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.InvariantThresholds.invariant_threshold_degree_strict' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

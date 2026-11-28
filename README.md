@@ -39,3 +39,5 @@ Mathlib est une dependance externe, soumise a sa propre licence.
 - [Fair Traversal : gain local pondéré à deux valeurs et chemins lourds](fair-traversal/two-value-local-gain/README.md), lemmes auxiliaires revérifiés en Lean.
 
 - [Geodesic Deletion robuste : supergraphes des cubes de cycles](geodesic-deletion/supergraphs-of-cycle-cubes/README.md), complément hamiltonien puis suppression d’une arête, vérifié indépendamment en Lean.
+
+- [Fair Traversal : gain local intrinsèque général pour toute pondération transitive](fair-traversal/invariant-local-gain/README.md), vérifié indépendamment en Lean ; conjecture globale toujours ouverte.
