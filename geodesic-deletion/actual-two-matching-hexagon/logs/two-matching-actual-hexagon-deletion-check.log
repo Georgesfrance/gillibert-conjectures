@@ -1,0 +1,6 @@
+'GillibertGeodesicDeletion.actual_two_matching_hexagon_forces_normalized_square_relation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertGeodesicDeletion.hasGeodesicDeletion_of_actual_two_matching_hexagon' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
