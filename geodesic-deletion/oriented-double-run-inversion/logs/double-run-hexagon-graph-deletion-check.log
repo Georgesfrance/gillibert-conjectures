@@ -1,0 +1,6 @@
+'GillibertGeodesicDeletion.doubleRunEvaluation_surjective_of_connected_generator_graph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertGeodesicDeletion.hasGeodesicDeletion_of_oriented_double_run_inverting_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -43,3 +43,5 @@ Mathlib est une dependance externe, soumise a sa propre licence.
 - [Fair Traversal : gain local intrinsèque général pour toute pondération transitive](fair-traversal/invariant-local-gain/README.md), vérifié indépendamment en Lean ; conjecture globale toujours ouverte.
 
 - [Geodesic Deletion : tous les graphes de Haar abéliens cubiques connexes, sans restriction de maille](geodesic-deletion/abelian-haar-cubic-all-girths/README.md), vérifié indépendamment en Lean.
+
+- [Geodesic Deletion : famille cubique à relation m f² m=f⁻², sans restriction de maille](geodesic-deletion/oriented-double-run-inversion/README.md), vérifiée indépendamment en Lean.
