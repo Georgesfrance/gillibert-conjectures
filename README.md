@@ -59,3 +59,5 @@ Mathlib est une dependance externe, soumise a sa propre licence.
 - [Fair Traversal: equivalence ponderee globale exacte et obstruction par poids](fair-traversal/global-weighted-equivalence/README.md), vérifié indépendamment en Lean.
 
 - [Fair Traversal: caracterisation exacte des troncatures a ports paralleles](fair-traversal/parallel-clique-truncations/README.md), vérifié indépendamment en Lean.
+
+- [Fair Traversal: critere exact entier et certificats de separation](fair-traversal/natural-weighted-equivalence/README.md), vérifié indépendamment en Lean.

@@ -1,0 +1,10 @@
+'GillibertFairTraversal.graphWalkNaturalWeight_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.natural_uniform_bound_iff_cross_multiplied' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.fair_iff_natural_cross_multiplied_hamiltonian_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.not_fair_iff_natural_strict_separator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
