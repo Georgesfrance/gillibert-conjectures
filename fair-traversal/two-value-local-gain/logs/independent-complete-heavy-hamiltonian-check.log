@@ -1,0 +1,4 @@
+'GillibertFairTraversal.CompleteHeavyPath.regular_heavy_hamiltonian_from' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.CompleteHeavyPath.extend_heavy_seed' depends on axioms: [propext, Classical.choice, Quot.sound]

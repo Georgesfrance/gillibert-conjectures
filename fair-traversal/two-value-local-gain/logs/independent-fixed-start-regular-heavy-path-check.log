@@ -1,0 +1,4 @@
+'GillibertFairTraversal.FixedStartHeavyPath.exists_long_path_from_regular_connected_noncomplete' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.FixedStartHeavyPath.terminalRotation_isPath' depends on axioms: [propext, Quot.sound]

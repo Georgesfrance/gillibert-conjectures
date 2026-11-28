@@ -35,3 +35,5 @@ Mathlib est une dependance externe, soumise a sa propre licence.
 - [Geodesic Deletion : classe cubique à trois involutions, deux paires minimales et maille 6](geodesic-deletion/three-involution-two-pair-girth-six/README.md), vérifiée indépendamment en Lean.
 
 - [Geodesic Deletion : tous les graphes cubiques sommet-transitifs à deux paires minimales et maille 6](geodesic-deletion/all-two-pair-girth-six/README.md), vérifiés indépendamment en Lean.
+
+- [Fair Traversal : gain local pondéré à deux valeurs et chemins lourds](fair-traversal/two-value-local-gain/README.md), lemmes auxiliaires revérifiés en Lean.

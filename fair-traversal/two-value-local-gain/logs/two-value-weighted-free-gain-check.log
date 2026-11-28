@@ -1,0 +1,6 @@
+'GillibertFairTraversal.TwoValueFreeGain.walkWeight_eq_length_heavyCount' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.TwoValueFreeGain.exists_weighted_hamiltonian_gain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
