@@ -5,20 +5,23 @@
   "theorems": [
     "GillibertFairTraversal.FixedStartHeavyPath.exists_long_path_from_regular_connected_noncomplete",
     "GillibertFairTraversal.CompleteHeavyPath.regular_heavy_hamiltonian_from",
-    "GillibertFairTraversal.TwoValueFreeGain.exists_weighted_hamiltonian_gain"
+    "GillibertFairTraversal.TwoValueFreeGain.exists_weighted_hamiltonian_gain",
+    "GillibertFairTraversal.IntrinsicTwoValueGain.exists_intrinsic_two_value_hamiltonian_gain"
   ],
   "source_sha256": {
     "FixedStartRegularHeavyPath": "562bacb53be8fb04c46e712d1fd0bf6467c6aa83cc0e420e7eec89963808cf85",
     "CompleteGraphHeavyHamiltonianPath": "79f7924232f60bd16b38d21dd21478507b4b4f61d4ecaeeb99b8c2df2b664423",
-    "TwoValueWeightedFreeGain": "c0e13ecd10002b63c71fdf2284a6250f0988a80c36ef0e471c09369dd909d12a"
+    "IntrinsicTwoValueFreeGain": "9273d820297a87696dbe86777accbd4ecf57fdf82de99c725df3402574bed308"
   },
   "local_compile_order": [
     "FixedStartRegularHeavyPath",
     "CompleteGraphHeavyHamiltonianPath",
-    "TwoValueWeightedFreeGain"
+    "TwoValueWeightedFreeGain",
+    "IntrinsicTwoValueFreeGain"
   ],
   "external_imports": [
     "Lean.Elab.Tactic.Omega",
+    "Mathlib.Algebra.BigOperators.Ring.Finset",
     "Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected",
     "Mathlib.Combinatorics.SimpleGraph.Hamiltonian",
     "Mathlib.Combinatorics.SimpleGraph.Paths",
@@ -27,21 +30,26 @@
     "Mathlib.Tactic.Ring"
   ],
   "files": {
-    "fair-traversal/two-value-local-gain/README.md": "0290962ccb48eaf085765b0d538c0f8179c8ea4311ef497d102638f771b6a50c",
+    "fair-traversal/two-value-local-gain/README.md": "09a9605a97d71dce7467d38ea3a52a9e3ddf89ed29b6cbfd55c1475d75492df3",
     "fair-traversal/two-value-local-gain/evidence/check-complete-heavy-hamiltonian.sh": "ae2d661d0f52faa527f143c7b425abb790d03b2e0de825e138b8b0155ecf1033",
     "fair-traversal/two-value-local-gain/evidence/check-fixed-start-regular-heavy-path.sh": "a812f94e008b98263f160d05aa8b8821c6a17a917eda25523c0e2a3d37ad5477",
     "fair-traversal/two-value-local-gain/evidence/check-independent-complete-heavy-hamiltonian.sh": "aff00120d93642466f82b482d10eed11cc0ecafb17ddd68dc280b0f748edbf62",
     "fair-traversal/two-value-local-gain/evidence/check-independent-fixed-start-regular-heavy-path.sh": "fca0e837e4f36c12502af7cfc5f402554bb5c622e482c7d713510cdcc24f52c1",
+    "fair-traversal/two-value-local-gain/evidence/check-independent-intrinsic-two-value-free-gain.sh": "86835f00bef995bbad3d0bd34aec3cfe78d3a5187bac03bff692f19ae5c33c93",
     "fair-traversal/two-value-local-gain/evidence/check-independent-two-value-weighted-free-gain.sh": "968e3db5ba63f82c0832763748c49548684a958920da1e6a8d367e534b8a523d",
+    "fair-traversal/two-value-local-gain/evidence/check-intrinsic-two-value-free-gain.sh": "0e7e9f96b991ce22029450fa23ed7245a436e806fd09395a9640cb3d61cc2b68",
     "fair-traversal/two-value-local-gain/evidence/check-two-value-weighted-free-gain.sh": "6e59ded3a99b9298dcac7b95cdfdc52828bda22c2ac86143d19e828bda6e24bb",
     "fair-traversal/two-value-local-gain/lean/CompleteGraphHeavyHamiltonianPath.lean": "79f7924232f60bd16b38d21dd21478507b4b4f61d4ecaeeb99b8c2df2b664423",
     "fair-traversal/two-value-local-gain/lean/FixedStartRegularHeavyPath.lean": "562bacb53be8fb04c46e712d1fd0bf6467c6aa83cc0e420e7eec89963808cf85",
+    "fair-traversal/two-value-local-gain/lean/IntrinsicTwoValueFreeGain.lean": "9273d820297a87696dbe86777accbd4ecf57fdf82de99c725df3402574bed308",
     "fair-traversal/two-value-local-gain/lean/TwoValueWeightedFreeGain.lean": "c0e13ecd10002b63c71fdf2284a6250f0988a80c36ef0e471c09369dd909d12a",
     "fair-traversal/two-value-local-gain/logs/complete-heavy-hamiltonian-check.log": "97b80ab005b1e2806f9b77029c3792d3ff969d53537c8422fb7dc4945a1858e9",
     "fair-traversal/two-value-local-gain/logs/fixed-start-regular-heavy-path-check.log": "451742828803654c3be07db64307bc26891edc85fcf9846c16302ea39a0a63db",
     "fair-traversal/two-value-local-gain/logs/independent-complete-heavy-hamiltonian-check.log": "97b80ab005b1e2806f9b77029c3792d3ff969d53537c8422fb7dc4945a1858e9",
     "fair-traversal/two-value-local-gain/logs/independent-fixed-start-regular-heavy-path-check.log": "451742828803654c3be07db64307bc26891edc85fcf9846c16302ea39a0a63db",
+    "fair-traversal/two-value-local-gain/logs/independent-intrinsic-two-value-free-gain-check.log": "4a6f57189b977291aa0ac080a1def02bf4d61aefb2bafb92953fce68af198bed",
     "fair-traversal/two-value-local-gain/logs/independent-two-value-weighted-free-gain-check.log": "277949cdaf6e0478fda143722fc3cf02446ef66d6d3cdff7de4cf711922da621",
+    "fair-traversal/two-value-local-gain/logs/intrinsic-two-value-free-gain-check.log": "4a6f57189b977291aa0ac080a1def02bf4d61aefb2bafb92953fce68af198bed",
     "fair-traversal/two-value-local-gain/logs/two-value-weighted-free-gain-check.log": "277949cdaf6e0478fda143722fc3cf02446ef66d6d3cdff7de4cf711922da621"
   }
 }

@@ -7,13 +7,21 @@ These are local clique lemmas for a proposed weighted construction.
 They do not assert Fair for every vertex-transitive graph, or even by
 themselves prove Fair for a clique truncation.
 
-The final lemma concerns a complete graph K_d with real edge weights lo<hi.
-The edges of weight hi form a k-regular graph G, where 1<=k<d-1.
-From ANY prescribed starting vertex there is an actual Hamiltonian path
-with weight at least D+(hi-lo), where
-D=(d-1)*lo+k*(hi-lo) is the common weighted row sum. Negative lo is allowed.
+The final INTRINSIC lemma concerns a complete graph K_d with real edge
+weights taking exactly two values lo<hi, each actually attained on a
+nonloop edge. Suppose every weighted row has the same sum D. From ANY
+prescribed starting vertex there is an actual Hamiltonian path with
+weight at least D+(hi-lo). Negative lo is allowed. No auxiliary graph,
+degree or orbit structure is supplied in this final signature.
 
-Exact Lean theorem:
+Exact final Lean theorem:
+`GillibertFairTraversal.IntrinsicTwoValueGain.exists_intrinsic_two_value_hamiltonian_gain`
+in [IntrinsicTwoValueFreeGain.lean](lean/IntrinsicTwoValueFreeGain.lean).
+The high-weight graph is constructed internally, and equal real row sums
+force its regularity. Actual occurrence of both values proves that its
+degree k satisfies 1<=k<d-1, so the prior weighted theorem applies.
+
+Underlying weighted theorem:
 `GillibertFairTraversal.TwoValueFreeGain.exists_weighted_hamiltonian_gain`
 in [TwoValueWeightedFreeGain.lean](lean/TwoValueWeightedFreeGain.lean).
 The weight is a genuine sum of weights of undirected walk edges, not a
@@ -38,8 +46,8 @@ external heavy edge through a complete-graph join. Extend the resulting
 simple seed to a Hamiltonian complete-graph path without losing heavy edges.
 The exact real-weight identity then gives the range-sized local gain.
 
-All three final source files passed local checks and independent source
-rechecks with exit 0 and no warnings. Axioms of all three stated theorems:
+All four final source files passed local checks and independent source
+rechecks with exit 0 and no warnings. Axioms of all four stated theorems:
 propext, Classical.choice, Quot.sound. No sorry/admit/native_decide/custom
 axiom occurs outside comments and strings in the local source closure.
 The terminal-rotation path lemma uses only propext and Quot.sound.
@@ -52,7 +60,7 @@ These are research artifacts, not official OMA checker acceptance.
 
 Environment: Lean 4.33.1;
 Mathlib 0df444a360eaa60ab8c11dca51a86af692955474.
-Compile the three local modules in manifest order with the source folder
+Compile the four local modules in manifest order with the source folder
 on LEAN_PATH; adapt the preserved runners to your checkout.
 Independent rechecks use the same environment and compiled dependencies.
 
