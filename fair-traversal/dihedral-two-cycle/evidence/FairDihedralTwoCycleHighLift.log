@@ -1,0 +1,9 @@
+'GillibertFairTraversal.DihedralTwoCycle.highVertexOrder_consecutive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.DihedralTwoCycle.highLift_isHamiltonian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.DihedralTwoCycle.exists_high_hamiltonian_path' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

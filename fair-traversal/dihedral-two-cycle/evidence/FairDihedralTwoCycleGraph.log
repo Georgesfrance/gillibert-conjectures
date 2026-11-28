@@ -1,0 +1,6 @@
+'GillibertFairTraversal.DihedralTwoCycle.rim_adj' depends on axioms: [propext, Quot.sound]
+'GillibertFairTraversal.DihedralTwoCycle.inner_two_steps' depends on axioms: [propext, Quot.sound]
+'GillibertFairTraversal.DihedralTwoCycle.leftTranslationHom' depends on axioms: [propext, Quot.sound]
+'GillibertFairTraversal.DihedralTwoCycle.leftTranslate_transitive_on_layer' depends on axioms: [propext, Quot.sound]
+'GillibertFairTraversal.DihedralTwoCycle.spokes_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.DihedralTwoCycle.rimClass_card' depends on axioms: [propext, Classical.choice, Quot.sound]

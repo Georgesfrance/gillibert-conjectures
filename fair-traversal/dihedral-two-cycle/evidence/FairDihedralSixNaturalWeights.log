@@ -1,0 +1,4 @@
+'GillibertFairTraversal.DihedralTwoCycle.six_scalar_balances' depends on axioms: [propext, Quot.sound]
+'GillibertFairTraversal.DihedralTwoCycle.exists_six_natural_weights' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

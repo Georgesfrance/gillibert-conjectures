@@ -1,0 +1,70 @@
+/mnt/c/Projets C/gillibert/fair-traversal/isolated-dihedral-six-path-audit-r3/FairDihedralLowCounts.lean:125:0: warning: automatically included section variable(s) unused in theorem `GillibertFairTraversal.DihedralTwoCycle.raw_spoke_not_rim`:
+  hm
+  hAB
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit hm hAB in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/mnt/c/Projets C/gillibert/fair-traversal/isolated-dihedral-six-path-audit-r3/FairDihedralLowCounts.lean:230:63: warning: This simp argument is unused:
+  and_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Bool.false_eq_true, Bool.true_eq_false, true_and, false_and, if_false, if_true,
+    Nat.add_zero] at ho hi
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/mnt/c/Projets C/gillibert/fair-traversal/isolated-dihedral-six-path-audit-r3/FairDihedralLowCounts.lean:162:4: warning: Unused tactic linter: `all_goals try (apply congrArg Finset.card)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/mnt/c/Projets C/gillibert/fair-traversal/isolated-dihedral-six-path-audit-r3/FairDihedralLowCounts.lean:218:4: warning: Unused tactic linter: `all_goals try congr 1` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/mnt/c/Projets C/gillibert/fair-traversal/isolated-dihedral-six-path-audit-r3/FairDihedralLowCounts.lean:219:4: warning: Unused tactic linter: `all_goals try (apply congrArg Finset.card)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/mnt/c/Projets C/gillibert/fair-traversal/isolated-dihedral-six-path-audit-r3/FairDihedralLowCounts.lean:220:4: warning: Unused tactic linter: `all_goals try ext j` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/mnt/c/Projets C/gillibert/fair-traversal/isolated-dihedral-six-path-audit-r3/FairDihedralLowCounts.lean:221:4: warning: Unused tactic linter: `all_goals simp` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/mnt/c/Projets C/gillibert/fair-traversal/isolated-dihedral-six-path-audit-r3/FairDihedralLowCounts.lean:222:4: warning: Unused tactic linter: `all_goals
+  first
+  | rfl
+  | constructor
+    · intro h
+      exact (@Finset.mem_filter _ _ (fun _ => Classical.propDecidable _) _ _).mpr ⟨Finset.mem_univ _, h⟩
+    · intro h
+      exact ((@Finset.mem_filter _ _ (fun _ => Classical.propDecidable _) _ _).mp h).2` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/mnt/c/Projets C/gillibert/fair-traversal/isolated-dihedral-six-path-audit-r3/FairDihedralLowCounts.lean:218:14: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/mnt/c/Projets C/gillibert/fair-traversal/isolated-dihedral-six-path-audit-r3/FairDihedralLowCounts.lean:219:14: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/mnt/c/Projets C/gillibert/fair-traversal/isolated-dihedral-six-path-audit-r3/FairDihedralLowCounts.lean:220:14: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/mnt/c/Projets C/gillibert/fair-traversal/isolated-dihedral-six-path-audit-r3/FairDihedralLowCounts.lean:221:14: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/mnt/c/Projets C/gillibert/fair-traversal/isolated-dihedral-six-path-audit-r3/FairDihedralLowCounts.lean:223:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'GillibertFairTraversal.DihedralTwoCycle.lowWalk_predicate_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.DihedralTwoCycle.lowWalk_rim_count_with_cut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.DihedralTwoCycle.lowWalk_rim_count_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.DihedralTwoCycle.lowWalk_spoke_seed_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.DihedralTwoCycle.lowWalk_edgeClass_count_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

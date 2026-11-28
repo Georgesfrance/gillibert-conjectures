@@ -1,0 +1,9 @@
+'GillibertFairTraversal.DihedralTwoCycle.highLift_quartet_edge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.DihedralTwoCycle.highLift_contains_spokes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.DihedralTwoCycle.highLift_contains_selected_rim' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

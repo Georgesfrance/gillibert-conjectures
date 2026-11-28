@@ -1,0 +1,6 @@
+'GillibertFairTraversal.CyclicVoltage.enumerationWalk_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.CyclicVoltage.enumerationWalk_isHamiltonian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

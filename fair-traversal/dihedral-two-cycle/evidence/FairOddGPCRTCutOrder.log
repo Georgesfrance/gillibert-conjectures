@@ -1,0 +1,7 @@
+'GillibertFairTraversal.OddGPCRT.cutIndexFun_involutive' depends on axioms: [propext, Quot.sound]
+'GillibertFairTraversal.OddGPCRT.cutCycleOrder_first' depends on axioms: [propext, Quot.sound]
+'GillibertFairTraversal.OddGPCRT.cutCycleOrder_last' depends on axioms: [propext, Quot.sound]
+'GillibertFairTraversal.OddGPCRT.pairCutOrder_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.OddGPCRT.pairCutOrder_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.OddGPCRT.tripleCutOrder_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.OddGPCRT.tripleCutOrder_last' depends on axioms: [propext, Classical.choice, Quot.sound]

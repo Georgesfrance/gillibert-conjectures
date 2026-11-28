@@ -1,0 +1,6 @@
+'GillibertFairTraversal.DihedralTwoCycle.five_class_seed_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.DihedralTwoCycle.actualHighWalk_other_rim_row' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.DihedralTwoCycle.highMatrixX_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.DihedralTwoCycle.highMatrixY_rows' depends on axioms: [propext, Classical.choice, Quot.sound]

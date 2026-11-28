@@ -1,0 +1,12 @@
+'GillibertFairTraversal.DihedralTwoCycle.highLift_spoke_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.DihedralTwoCycle.highLift_selected_rim_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.DihedralTwoCycle.high_dominant_step_selected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.DihedralTwoCycle.highLift_opposite_rim_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

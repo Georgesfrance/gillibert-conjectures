@@ -73,3 +73,5 @@ Mathlib est une dependance externe, soumise a sa propre licence.
 - [Fair: graphes GP(2m,k), k^2=+/-1 modulo 2m](fair-traversal/even-generalized-petersen/README.md), vérifié indépendamment en Lean.
 
 - [Fair: tous les GP(n,k) avec n impair et k^2=1 modulo n](fair-traversal/odd-involutory-generalized-petersen/README.md), vérifié indépendamment en Lean.
+
+- [Fair pour deux cycles diédraux et leur couplage identité](fair-traversal/dihedral-two-cycle/README.md), vérifié indépendamment en Lean.

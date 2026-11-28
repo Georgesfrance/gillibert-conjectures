@@ -1,0 +1,5 @@
+'GillibertFairTraversal.hamiltonian_walkSeedEdges_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.seed_complement_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.seed_inter_card_of_containment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.even_gp_profile_balance' depends on axioms: [propext, Quot.sound]
+'GillibertFairTraversal.fair_of_even_gp_orbit_profiles' depends on axioms: [propext, Classical.choice, Quot.sound]

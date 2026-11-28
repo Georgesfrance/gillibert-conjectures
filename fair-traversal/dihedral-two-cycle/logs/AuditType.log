@@ -1,0 +1,5 @@
+GillibertFairTraversal.DihedralTwoCycle.fair_dihedral_two_cycle : ∀ (m : ℕ) (hm : 2 ≤ m) (A B : ZMod m),
+  IsUnit (B - A) → GillibertFairTraversal.Fair (GillibertFairTraversal.DihedralTwoCycle.graph m A B)
+'GillibertFairTraversal.DihedralTwoCycle.fair_dihedral_two_cycle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

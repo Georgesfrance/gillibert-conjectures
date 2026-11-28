@@ -1,0 +1,30 @@
+{
+  "status": "ISOLATED_MODULAR_VERIFIED_AWAITING_PARENT_INDEPENDENT_REVIEW",
+  "session_id": 81698,
+  "terminal_exit_code": 0,
+  "observed_at_utc": "2026-11-28T12:43:25.949064+00:00",
+  "stage": "C:\\Projets C\\gillibert\\fair-traversal\\isolated-dihedral-six-path-audit-r3",
+  "theorem": "GillibertFairTraversal.DihedralTwoCycle.fair_dihedral_two_cycle",
+  "signature": "forall m : Nat, 2 <= m -> forall A B : ZMod m, IsUnit (B-A) -> Fair (DihedralTwoCycle.graph m A B)",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "modules": 50,
+  "fresh_prefix_modules": 43,
+  "fresh_prefix_provenance_session": 52464,
+  "fresh_prefix_provenance": "C:\\Projets C\\gillibert\\fair-traversal\\isolated-dihedral-six-path-audit-r3\\reused-prefix-provenance.json",
+  "remaining_modules_recompiled_in_session": 7,
+  "source_hashes_before_and_after_match": true,
+  "live_original_hashes_after_match": true,
+  "source_manifest_sha256": "2d13bf5baf5377531d4f0cce55e4e43c2c9e892bdc65fcb0e7bd7e191e4b37c2",
+  "validated_result_sha256": "09a53a21b145e2631ca9f0f894bd54dfab08b1c77219e0b0d53c9c36228b1d4b",
+  "final_type_log_sha256": "b80bacc5cb85596207cb4288faba89b2bd30e489a39f386b5658a2e26053e604",
+  "root_source_sha256": "d77bc0ea009633faad445a9481d0f5cc42fecb8cea18dcc361f5284f0cd944ef",
+  "two_block_source_sha256": "c338e4c9802c2022c952be33d8709f20a794014a5af5055554ec95a70cf7f3c1",
+  "style_warnings_preserved": true,
+  "full_fair_conjecture_solved": false,
+  "published_by_this_agent": false,
+  "no_tanuki_transfer": true
+}

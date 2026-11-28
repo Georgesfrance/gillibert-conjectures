@@ -1,0 +1,12 @@
+'GillibertFairTraversal.DihedralTwoCycle.actualHighWalk_isHamiltonian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.DihedralTwoCycle.actualHighWalk_spoke_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.DihedralTwoCycle.actualHighWalk_selected_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.DihedralTwoCycle.actualHighWalk_opposite_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

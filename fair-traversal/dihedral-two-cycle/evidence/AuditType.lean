@@ -1,0 +1,3 @@
+import FairDihedralSixPathFairness
+#check @GillibertFairTraversal.DihedralTwoCycle.fair_dihedral_two_cycle
+#print axioms GillibertFairTraversal.DihedralTwoCycle.fair_dihedral_two_cycle

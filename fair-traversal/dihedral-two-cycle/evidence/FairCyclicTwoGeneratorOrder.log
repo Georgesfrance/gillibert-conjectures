@@ -1,0 +1,7 @@
+'GillibertFairTraversal.CyclicTwoGenerator.twoGeneratorOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.CyclicTwoGenerator.twoGeneratorOrder_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.CyclicTwoGenerator.exists_two_generator_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

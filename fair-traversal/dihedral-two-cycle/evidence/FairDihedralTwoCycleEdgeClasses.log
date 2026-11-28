@@ -1,0 +1,9 @@
+'GillibertFairTraversal.DihedralTwoCycle.mk_mem_rimClass_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.DihedralTwoCycle.edgeClass_exists_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.DihedralTwoCycle.edgeClass_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.DihedralTwoCycle.edgeClass_stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.DihedralTwoCycle.edgeClass_transitive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

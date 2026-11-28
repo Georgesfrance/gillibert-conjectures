@@ -1,0 +1,36 @@
+/mnt/c/Projets C/gillibert/fair-traversal/isolated-dihedral-six-path-audit/FairDihedralRimCycleOrder.lean:43:26: warning: This simp argument is unused:
+  Equiv.refl_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [rimCycleOrder, Equiv.trans_apply, Equiv.symm_apply_apply, Equiv.prodCongr_apply,
+    Equiv.prodComm_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/mnt/c/Projets C/gillibert/fair-traversal/isolated-dihedral-six-path-audit/FairDihedralRimCycleOrder.lean:53:26: warning: This simp argument is unused:
+  Equiv.refl_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [rimCycleOrder, Equiv.trans_apply, Equiv.symm_apply_apply, Equiv.prodCongr_apply,
+    Equiv.prodComm_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/mnt/c/Projets C/gillibert/fair-traversal/isolated-dihedral-six-path-audit/FairDihedralRimCycleOrder.lean:62:4: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/mnt/c/Projets C/gillibert/fair-traversal/isolated-dihedral-six-path-audit/FairDihedralRimCycleOrder.lean:63:4: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/mnt/c/Projets C/gillibert/fair-traversal/isolated-dihedral-six-path-audit/FairDihedralRimCycleOrder.lean:75:54: warning: Variable name `hm` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hm
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'GillibertFairTraversal.DihedralTwoCycle.rimChart' depends on axioms: [propext, Quot.sound]
+'GillibertFairTraversal.DihedralTwoCycle.rimCycleOrder_consecutive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.DihedralTwoCycle.rimCycleOrder_wrap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.DihedralTwoCycle.rimCutOrder_consecutive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

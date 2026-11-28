@@ -1,0 +1,6 @@
+'GillibertFairTraversal.TwoByTwoRationalMix.clear_mix_equation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.TwoByTwoRationalMix.exists_positive_natural_four_weight_mix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

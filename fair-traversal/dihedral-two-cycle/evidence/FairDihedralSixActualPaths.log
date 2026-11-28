@@ -1,0 +1,6 @@
+'GillibertFairTraversal.DihedralTwoCycle.sixActualPath_isHamiltonian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.DihedralTwoCycle.exists_actual_six_weights' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

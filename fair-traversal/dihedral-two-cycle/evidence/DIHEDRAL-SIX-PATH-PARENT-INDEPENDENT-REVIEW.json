@@ -1,0 +1,28 @@
+{
+  "status": "PARENT_INDEPENDENT_ARTIFACT_REVIEW_PASS",
+  "reviewed_at_utc": "2026-11-28T12:45:07.461397+00:00",
+  "stage": "C:\\Projets C\\gillibert\\fair-traversal\\isolated-dihedral-six-path-audit-r3",
+  "modules": 50,
+  "fresh_prefix_modules": 43,
+  "remaining_modules": 7,
+  "root_sha256": "d77bc0ea009633faad445a9481d0f5cc42fecb8cea18dcc361f5284f0cd944ef",
+  "source_manifest_sha256": "2d13bf5baf5377531d4f0cce55e4e43c2c9e892bdc65fcb0e7bd7e191e4b37c2",
+  "type_log_sha256": "b80bacc5cb85596207cb4288faba89b2bd30e489a39f386b5658a2e26053e604",
+  "theorem": "GillibertFairTraversal.DihedralTwoCycle.fair_dihedral_two_cycle",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "checks": [
+    "All current and isolated source hashes",
+    "All log and olean hashes",
+    "No forbidden proof tokens after comment removal",
+    "Topological local imports",
+    "43 reused artifacts equal actual first fresh audit artifacts",
+    "Exact compiler and Mathlib pins",
+    "Isolated Lean path without live project module cache",
+    "Final typed theorem and standard axioms only"
+  ],
+  "full_catalogue_solution": false
+}

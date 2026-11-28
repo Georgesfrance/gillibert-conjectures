@@ -1,0 +1,9 @@
+'GillibertFairTraversal.CyclicVoltage.enumerationWalk_length_add_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.CyclicVoltage.enumerationWalk_getVert' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.CyclicVoltage.enumerationWalk_mk_mem_edges_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,95 @@
+/mnt/c/Projets C/gillibert/fair-traversal/isolated-dihedral-six-path-audit-r3/FairDihedralSixPathFairness.lean:13:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/mnt/c/Projets C/gillibert/fair-traversal/isolated-dihedral-six-path-audit-r3/FairDihedralSixPathFairness.lean:64:45: warning: This simp argument is unused:
+  hcolor₁
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [highMatrixY, hcolor₀, hop₀, hop₁]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/mnt/c/Projets C/gillibert/fair-traversal/isolated-dihedral-six-path-audit-r3/FairDihedralSixPathFairness.lean:64:53: warning: This simp argument is unused:
+  hop₀
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [highMatrixY, hcolor₀, hcolor₁, hop₁]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/mnt/c/Projets C/gillibert/fair-traversal/isolated-dihedral-six-path-audit-r3/FairDihedralSixPathFairness.lean:64:58: warning: This simp argument is unused:
+  hop₁
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [highMatrixY, hcolor₀, hcolor₁, hop₀]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/mnt/c/Projets C/gillibert/fair-traversal/isolated-dihedral-six-path-audit-r3/FairDihedralSixPathFairness.lean:70:37: warning: This simp argument is unused:
+  hcolor₀
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [highMatrixY, hcolor₁, hop₀, hop₁]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/mnt/c/Projets C/gillibert/fair-traversal/isolated-dihedral-six-path-audit-r3/FairDihedralSixPathFairness.lean:70:53: warning: This simp argument is unused:
+  hop₀
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [highMatrixY, hcolor₀, hcolor₁, hop₁]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/mnt/c/Projets C/gillibert/fair-traversal/isolated-dihedral-six-path-audit-r3/FairDihedralSixPathFairness.lean:70:58: warning: This simp argument is unused:
+  hop₁
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [highMatrixY, hcolor₀, hcolor₁, hop₀]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/mnt/c/Projets C/gillibert/fair-traversal/isolated-dihedral-six-path-audit-r3/FairDihedralSixPathFairness.lean:76:45: warning: This simp argument is unused:
+  hcolor₁
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [highMatrixX, hcolor₀, hop₀, hop₁]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/mnt/c/Projets C/gillibert/fair-traversal/isolated-dihedral-six-path-audit-r3/FairDihedralSixPathFairness.lean:76:53: warning: This simp argument is unused:
+  hop₀
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [highMatrixX, hcolor₀, hcolor₁, hop₁]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/mnt/c/Projets C/gillibert/fair-traversal/isolated-dihedral-six-path-audit-r3/FairDihedralSixPathFairness.lean:76:58: warning: This simp argument is unused:
+  hop₁
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [highMatrixX, hcolor₀, hcolor₁, hop₀]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/mnt/c/Projets C/gillibert/fair-traversal/isolated-dihedral-six-path-audit-r3/FairDihedralSixPathFairness.lean:82:37: warning: This simp argument is unused:
+  hcolor₀
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [highMatrixX, hcolor₁, hop₀, hop₁]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/mnt/c/Projets C/gillibert/fair-traversal/isolated-dihedral-six-path-audit-r3/FairDihedralSixPathFairness.lean:82:53: warning: This simp argument is unused:
+  hop₀
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [highMatrixX, hcolor₀, hcolor₁, hop₁]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/mnt/c/Projets C/gillibert/fair-traversal/isolated-dihedral-six-path-audit-r3/FairDihedralSixPathFairness.lean:82:58: warning: This simp argument is unused:
+  hop₁
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [highMatrixX, hcolor₀, hcolor₁, hop₀]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'GillibertFairTraversal.DihedralTwoCycle.fair_dihedral_two_cycle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

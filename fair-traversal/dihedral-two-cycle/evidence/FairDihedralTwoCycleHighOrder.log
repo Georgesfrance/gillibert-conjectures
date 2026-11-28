@@ -1,0 +1,8 @@
+'GillibertFairTraversal.DihedralTwoCycle.highStep_unit' depends on axioms: [propext, Quot.sound]
+'GillibertFairTraversal.DihedralTwoCycle.exists_high_base_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.DihedralTwoCycle.highVertexOrder_quartet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.DihedralTwoCycle.high_bridge_adj' depends on axioms: [propext, Quot.sound]

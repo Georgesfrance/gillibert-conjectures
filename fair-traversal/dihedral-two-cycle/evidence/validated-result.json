@@ -1,0 +1,268 @@
+{
+  "status": "ISOLATED_MODULAR_BUILD_VALIDATED",
+  "root": "FairDihedralSixPathFairness",
+  "modules": 50,
+  "theorem": "GillibertFairTraversal.DihedralTwoCycle.fair_dihedral_two_cycle",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "source_manifest_sha256": "2d13bf5baf5377531d4f0cce55e4e43c2c9e892bdc65fcb0e7bd7e191e4b37c2",
+  "type_log_sha256": "b80bacc5cb85596207cb4288faba89b2bd30e489a39f386b5658a2e26053e604",
+  "logs": [
+    {
+      "module": "FairDihedralTwoCycleGraph",
+      "log_sha256": "482824c2803047b8963987484af8c97caee4c7914c9007905b824f976e5bc7ec",
+      "olean_sha256": "261c0512827155278daf1c3a4e84734c9d14b75dfff9d6eefa03abdc89b96fe9"
+    },
+    {
+      "module": "FairCyclicTwoGeneratorCoordinates",
+      "log_sha256": "08cbeb072cbd73116ac58ee9f164e178df4e931cefff74a5542159c9b1b4bc4d",
+      "olean_sha256": "47f8c25766910a07274f203d4d410b3c3da15cf2c68a671dc0e752ae4f5dffaf"
+    },
+    {
+      "module": "FairCyclicVoltageIndexStep",
+      "log_sha256": "ee82543e2c3e7ef284d1a9551e8cafc9ed3d4f60eb8ee49d17e00a0270cd9ac2",
+      "olean_sha256": "f5504789fc857cb5e6efc21a908b7978d9ace602d01f3d06f0f1708d1cb77c16"
+    },
+    {
+      "module": "FairCyclicTwoGeneratorOrder",
+      "log_sha256": "8730aaf234433dd08719493e9acca6f991299d6c25ac6c773938fbb2daaefcc6",
+      "olean_sha256": "bbdce7f34e455a65c4c0b15929b78ca79974b0a9f4eb96eba1a9fd5d79b87b8b"
+    },
+    {
+      "module": "FairCyclicTwoGeneratorUnitDifference",
+      "log_sha256": "5f3a6e244691da4663b833d043c2b4187eabe8f6f9e961077c3fde0ed2cd6e28",
+      "olean_sha256": "ca2497f21183fc9fed75bf54d1a3f03bbe320b3dc269afbd7b1d6bb8e2271008"
+    },
+    {
+      "module": "FairDihedralTwoCycleHighOrder",
+      "log_sha256": "0951179f8771e1d5514f055912ba1c086745d6e2071169efbe140018db2d37b1",
+      "olean_sha256": "47f112383764478f2e0380d087a16fa8b8d11aba564219b194baac0c5fdaa649"
+    },
+    {
+      "module": "FairCyclicVoltageGraph",
+      "log_sha256": "135bba4ee82921078062a8e443064f7b93980af0a0a6c367143f84cf7c8f1766",
+      "olean_sha256": "560501f4d0d79fe39a96d1edd3d56d3e282bd1c7b8dfacfbf03f073086070c94"
+    },
+    {
+      "module": "FairCyclicVoltagePathChart",
+      "log_sha256": "486e5cc845f81bcf61609b83b1150e2634cff0ab0a2d42435aafb9a44a9a1470",
+      "olean_sha256": "3c8f33960d16bbf7a2d53b846bba51b978946a6f47ab9b8058f6e97c5ac95d72"
+    },
+    {
+      "module": "FairCyclicVoltageEnumerationWalk",
+      "log_sha256": "4e7aeedb34aa24e007e39778f431db58d34cba2aa8a98fe0d99d0adec5df367b",
+      "olean_sha256": "d24870735e41e4ee02126a67fb05fa515deccd42972c13b74c85daca8f780842"
+    },
+    {
+      "module": "FairCyclicVoltageEnumerationEdges",
+      "log_sha256": "f59f64dc4d1d98116b3580c5b31bf240c6fcecb3a1496d6e440573ad356ab796",
+      "olean_sha256": "7c9376be4a24711b0e0eae9ba11a712e7acb706ef9986e36118a004e865fe5de"
+    },
+    {
+      "module": "FairDihedralTwoCycleHighLift",
+      "log_sha256": "3626cf648008fc19ee1d3f9a8eff5a12a9409e93d8654145c7dcaef90d149317",
+      "olean_sha256": "96fb6af83dfcd69c699710543ea3c1707a09c6dac7a0c375380277af4e9938f4"
+    },
+    {
+      "module": "FairDihedralTwoCycleHighCoverage",
+      "log_sha256": "5cc0c9c5a90767b52122a7dacad40738167458f07bf36ebac2f8801b676346cb",
+      "olean_sha256": "9fba3c3430b6e08fd4ccd4c2a9e60284e9b87bdbf08c0d26f3410d454646d8b3"
+    },
+    {
+      "module": "AutEdgeAction",
+      "log_sha256": "e0ae0599a1d1cbccae41daf8867a82a10809e83c820d0bdb1f63942d701f757a",
+      "olean_sha256": "ad018ce77b6326a03c60c98034a3845abf0a18cb4a42bf6855c663266e1a0a62"
+    },
+    {
+      "module": "FairDihedralTwoCycleEdgeClasses",
+      "log_sha256": "ae67bdd5c0bad161b5a32717b3f7853dd7e760793ef95c6083ec039e73bd4e5b",
+      "olean_sha256": "d9a447b16c2bca429772c495659a01c6bd4c42b953d745590df33786865b38df"
+    },
+    {
+      "module": "FairDihedralTwoCycleHighProfiles",
+      "log_sha256": "c51294bf86f73c0328facf7d3e3ab37ebb47b623e8c667036e5863f721ffbe6a",
+      "olean_sha256": "437b3f06fee0102e5664ae9673c2b374f0546c9a2572883ff1c9db64d9c2c54b"
+    },
+    {
+      "module": "FairTwoByTwoRationalMix",
+      "log_sha256": "3b16dfec37a61a6f2a04455be09f0db6a591850219197de7280d288956f34fe1",
+      "olean_sha256": "c6fabf2e54c312886e79e196d028848e9450f65e2fe1e57379ded5d4e79a362e"
+    },
+    {
+      "module": "NonnegativeRationalDenominators",
+      "log_sha256": "c8b70a21e2165d48d01288091a60090eed8b226c9d6c1094f5876560abb52503",
+      "olean_sha256": "35f88f53fe8f82a446162d845fcb931e176115ed5dbebcca3a52ee2ef9497c2d"
+    },
+    {
+      "module": "FairTwoByTwoNaturalMix",
+      "log_sha256": "48b138811f22662d2350f5a89eeb785083caacd6fcd4b00deb1203f1a9a6c6fd",
+      "olean_sha256": "329af15c624b7f2efe694c76f605b518249996955c3b198deae4ca7c725159b5"
+    },
+    {
+      "module": "FairDihedralHighMatrix",
+      "log_sha256": "6325a621c2f963b2385400521ec72414a1e03bde4350d4e53e4d1bec87c7ef67",
+      "olean_sha256": "44132dcf531c94a109d996d3b3a22c68ef2ebb9c19c9b2e06ee873ee47f991c9"
+    },
+    {
+      "module": "Symmetrization",
+      "log_sha256": "1e3f87c8712cab489a2ef1a7714b815ad9455c3779399ab2c29530a785a8df5f",
+      "olean_sha256": "a833cd755d570ded0a643ac8ce15268582609d971eccc13dd8acd4771391b6ee"
+    },
+    {
+      "module": "TwoOrbitFairness",
+      "log_sha256": "1c0add9417431210efb1fe5a8cc7d56550bc5152b3b3de4aeed078929074b142",
+      "olean_sha256": "41abc05fed7666604bad647219c8892b501689a543ea5e8bfb3d0e04eea5746e"
+    },
+    {
+      "module": "TwoWeightedOrbitFairness",
+      "log_sha256": "b5a68355e4e67720013a05be824c0790196522f92690ccf41cc31bcba9aeaa93",
+      "olean_sha256": "28fe57b8e87387d307d4caf477d9b0a0a5967de60d23a93370f41e28208811f4"
+    },
+    {
+      "module": "TruncationReduction",
+      "log_sha256": "f5accdbfcb0a5a103c8ddfb2e35668b87bacc52dff97536ad1c55f128d580745",
+      "olean_sha256": "cdb3821db6b7cd92674b109952c9032b8ae03bb0241f990a470f3642a010ae86"
+    },
+    {
+      "module": "FiniteFairFamily",
+      "log_sha256": "82f3be8d3255b81517e0dedf349d6ac371068846317277318607bced2ea5080d",
+      "olean_sha256": "204a4f63c7eddb3a92951eae9921cef75814cdd100df316aa0185c2c28b62098"
+    },
+    {
+      "module": "FiniteFairDoubleWeightedAssembly",
+      "log_sha256": "3f0df564f18f3c6a003562a11ec26532518652b87c98f7d25f3997b20c60f283",
+      "olean_sha256": "1a5c24bfe7d4476efe18e7e1cd605d4af2a6407bb02391aa029a78b43654cdcc"
+    },
+    {
+      "module": "TwoWeightedOrbitWalkFairness",
+      "log_sha256": "97cd411f0c07907824ada7a31b3920450a3cefbade3b45b77c6254d7105b3c80",
+      "olean_sha256": "c3b85256eb66ff87d6343a812c659b1db15b28e0e01c1235510a3a7b2f50d1ee"
+    },
+    {
+      "module": "FairEvenGPOrbitAssembly",
+      "log_sha256": "f44162b20aac1230859561b0c96c4b7a2463cdd978f42229106d38ff6dfaa6d7",
+      "olean_sha256": "94a9b7ec232c67555f285d9bea0e161d3801d52dff93aa64bbdfd954a84e6d63"
+    },
+    {
+      "module": "FairFiniteClassSeedDecomposition",
+      "log_sha256": "4d2963383aebb309ef73bda2246f8f77590874dad7d264e1ba05a96e64052d0d",
+      "olean_sha256": "53bac9ed007ed113cde11389d01d12fbc203059df9a9cdd32cdbc059b7946799"
+    },
+    {
+      "module": "FairDihedralHighMatrixRows",
+      "log_sha256": "c741121494b780933b21ba62501d59c163e08791af27a2614d77c013c9271428",
+      "olean_sha256": "0e6eee5e700e3f1f59291133f57aad958cd2fa308582fb25f7195db72681a320"
+    },
+    {
+      "module": "FairCyclicVoltageResidueStep",
+      "log_sha256": "ea35f8a4371ee6f0c3f8f939ccc74f344f06d2dbc9dc6f8226aebead27b805a2",
+      "olean_sha256": "866ea20643b62710cd612476cb713790c0b8df7b65a30d053fd6cc32c679685f"
+    },
+    {
+      "module": "FairOddGPCRTGraph",
+      "log_sha256": "766c38008a6020d9dd229cbe4371033fc08d408c67686696e2becd6cd3d2bc6d",
+      "olean_sha256": "e1f7ae060ab5ff9161c6999b07a30fa147e2800cf8d65d42822db7a51edb38d4"
+    },
+    {
+      "module": "FairOddGPCRTSegments",
+      "log_sha256": "dadd7f4b2eaebaa32abc3fe3366d5ba74c7bf80e33e6028e0456e069b2ec91a2",
+      "olean_sha256": "dfc8a59f1dbc4e0664fdef87a98dd06ccf83bd4c94bb5354499d57eb0c251757"
+    },
+    {
+      "module": "FairOddGPCRTCycles",
+      "log_sha256": "2de79652fe7ecefe1dbcac7a7c71868aa6702ec92e3386f0d99c0023ab34a6a8",
+      "olean_sha256": "c64639df01b3df9740721f83a15ed33b93c15c73c871da1c427e6e5e62ae9e50"
+    },
+    {
+      "module": "FairOddGPCRTCycleEdges",
+      "log_sha256": "22f43bfcb2210043d08799b420619fe69af9395344fab16a4a8abb50ab5f6483",
+      "olean_sha256": "6ca076170eed520194bad5762dcef09e64541496a5c193164717a0ec47b73392"
+    },
+    {
+      "module": "FairOddGPCRTCutOrder",
+      "log_sha256": "770719294899dc675b310016a5960820c20e28933ad0d1d970130413c8145b0a",
+      "olean_sha256": "3a1de34e14b803484e6c6d45037f78afcfc4bf8757a33aaabb8c445f236a4ecf"
+    },
+    {
+      "module": "FairOddGPCRTLinearEdges",
+      "log_sha256": "f398c500ca8213a0b89e34955f8fcf165a5347201ec4a941c8c4202f4b59d67d",
+      "olean_sha256": "a2fb7d3ceb1f5f103aab4388811d733348bffdc2966def21826b126fb2204f3d"
+    },
+    {
+      "module": "FairDihedralRimCycleOrder",
+      "log_sha256": "ea2c32e08c87aea04e702d1e7e72b79442975f0f6f1ecc8454111fb286db07ea",
+      "olean_sha256": "481c86ea71ea6860d06cbdc03a2c186f7b0a6dac48a115e1eeee2b588f291150"
+    },
+    {
+      "module": "FairCyclicVoltageEnumerationCounts",
+      "log_sha256": "d781a194667670262f50f167511dc9decb04e79b5d07b5fea5133d98b1dacf81",
+      "olean_sha256": "a6492a9c31639d2431858961d406b4d9e8031ba51011e66466c0da0cdbf9c646"
+    },
+    {
+      "module": "FairDihedralOneSpokePath",
+      "log_sha256": "cfdb95a0acaf5825c03a3f4bc0ecf5c4afd47a7228169d99011eaef363bff562",
+      "olean_sha256": "d749df8946c39c374be43f740e0055a7ad8668e166f3f436cf06d0764335c707"
+    },
+    {
+      "module": "FairCutCyclePredicateCount",
+      "log_sha256": "be375a9dc2cba396330c783135fce6e1a6dc7a505a1a1ae1810fce3bc79e4fe1",
+      "olean_sha256": "460183c285b50c306cade110c26491d8987dfa225363400effb9989fab172465"
+    },
+    {
+      "module": "FairCutCycleDeletedPredicateCount",
+      "log_sha256": "d432e0740bb147670279415d54246e76e838b119ea9a1db7f3134567c4e1d598",
+      "olean_sha256": "4b146985a7d1e9a2f50d1092316fab7765070a8f5576ac2a9496eaa3ba23d86a"
+    },
+    {
+      "module": "FairWalkSeedRawClassCount",
+      "log_sha256": "159beb60ae2c88c7b56d96e76b66189e24c3ea5acdd29df41af02d2f27c2a2f8",
+      "olean_sha256": "97d784c02e366849af7d6bfce7214e9eb6caac64a61125faa827c3c0877d008c"
+    },
+    {
+      "module": "FairDihedralRimCycleCounts",
+      "log_sha256": "1a06774d1b28eee0690105c6835e7cf7943769456029fc47bcda0b3b23fa8a32",
+      "olean_sha256": "8081f0c8b4bb161cd2067be3944f804dccd0273360168a2cb61c3809f06f6008"
+    },
+    {
+      "module": "FairTwoBlockIndexCounts",
+      "log_sha256": "6ccf63514d549deb1013974fd45d598a2148f07da2a2008dae838110cba206fe",
+      "olean_sha256": "d536425036461cf02001a501f91a0ccfacf9050ae1616291c70382675e13f45a"
+    },
+    {
+      "module": "FairDihedralLowCounts",
+      "log_sha256": "fbf312c961dc755cee6e9efa73bc16138097d9a5bd9400602fca49e78d3c9498",
+      "olean_sha256": "cab4f443c4ad02159312e5c13feb762b82dd32e8471eb55c992dd10df6c2333c"
+    },
+    {
+      "module": "FairDihedralSixNaturalWeights",
+      "log_sha256": "4f58621f6fa9ed6306c9c36ad0f8054bb9ce47691736bfea567850f9c12b5560",
+      "olean_sha256": "76939a447f073f0e832ea44df4590edb2b822fecede6de57b14041b1206e9f0c"
+    },
+    {
+      "module": "NaturalWeightedHamiltonianFamily",
+      "log_sha256": "6d83e245aea77077f182218a7be797565b6af353c2aea1f89dc641dfaa9da7f7",
+      "olean_sha256": "e9104d61a0d0ac73455745e34f504d97c1d39524f6780d69c0a6342db1148bd3"
+    },
+    {
+      "module": "FiniteWeightedOrbitClassFairness",
+      "log_sha256": "0b895daab07e31727507db09e47277548e0ee14a5115703c219b87e86b8d8804",
+      "olean_sha256": "569f03048303e7d6bb3a4dd7655e07d7952abab17b289518ef53a3345629ed3d"
+    },
+    {
+      "module": "FairDihedralSixActualPaths",
+      "log_sha256": "8dd20d607cbd546a9cec13d0bd8aebd2a1446b375940ab023c55a8b615d64403",
+      "olean_sha256": "ad78aaf5d56f70f8efc3fc8b2a5fe7dde867c3dc79dd9dc293c7457bfdbdefb0"
+    },
+    {
+      "module": "FairDihedralSixPathFairness",
+      "log_sha256": "5cd3aba63e5391e4e917806d31694ea493c5e59984fb5c33167d84cac2a2e3b6",
+      "olean_sha256": "b4fbb30c9ad1a28fec609fc2332361a8bb7d95f65d412cf51164d65b01b206bb"
+    }
+  ],
+  "environment": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)\n0df444a360eaa60ab8c11dca51a86af692955474\n",
+  "lean_path": "/mnt/c/Projets C/gillibert/fair-traversal/isolated-dihedral-six-path-audit-r3:/root/erdos-lean-20261126/formal-conjectures/.lake/packages/Cli/.lake/build/lib/lean:/root/erdos-lean-20261126/formal-conjectures/.lake/packages/batteries/.lake/build/lib/lean:/root/erdos-lean-20261126/formal-conjectures/.lake/packages/Qq/.lake/build/lib/lean:/root/erdos-lean-20261126/formal-conjectures/.lake/packages/aesop/.lake/build/lib/lean:/root/erdos-lean-20261126/formal-conjectures/.lake/packages/proofwidgets/.lake/build/lib/lean:/root/erdos-lean-20261126/formal-conjectures/.lake/packages/importGraph/.lake/build/lib/lean:/root/erdos-lean-20261126/formal-conjectures/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/root/erdos-lean-20261126/formal-conjectures/.lake/packages/plausible/.lake/build/lib/lean:/root/erdos-lean-20261126/formal-conjectures/.lake/packages/mathlib/.lake/build/lib/lean:/root/erdos-lean-20261126/lean-4.33.1-linux/lib/lean\n",
+  "full_catalogue_solution": false
+}
