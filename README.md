@@ -57,3 +57,5 @@ Mathlib est une dependance externe, soumise a sa propre licence.
 - [Geodesic Deletion: actual hexagons with exactly two matching steps](geodesic-deletion/actual-two-matching-hexagon/README.md), vérifié indépendamment en Lean.
 
 - [Fair Traversal: equivalence ponderee globale exacte et obstruction par poids](fair-traversal/global-weighted-equivalence/README.md), vérifié indépendamment en Lean.
+
+- [Fair Traversal: caracterisation exacte des troncatures a ports paralleles](fair-traversal/parallel-clique-truncations/README.md), vérifié indépendamment en Lean.

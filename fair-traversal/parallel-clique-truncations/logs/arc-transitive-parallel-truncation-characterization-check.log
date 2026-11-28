@@ -1,0 +1,3 @@
+'GillibertFairTraversal.fair_parallelCliqueTruncation_iff_traceable_of_arcTransitive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
