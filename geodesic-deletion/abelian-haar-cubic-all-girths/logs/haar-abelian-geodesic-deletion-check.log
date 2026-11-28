@@ -1,0 +1,9 @@
+'GillibertGeodesicDeletion.abelianHaarGraph_odd_cons_geodesic_complement_connected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertGeodesicDeletion.abelianHaarGraph_odd_geodesic_complement_connected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertGeodesicDeletion.hasGeodesicDeletion_abelianHaarGraph_of_girth_ge_five' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

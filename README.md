@@ -41,3 +41,5 @@ Mathlib est une dependance externe, soumise a sa propre licence.
 - [Geodesic Deletion robuste : supergraphes des cubes de cycles](geodesic-deletion/supergraphs-of-cycle-cubes/README.md), complément hamiltonien puis suppression d’une arête, vérifié indépendamment en Lean.
 
 - [Fair Traversal : gain local intrinsèque général pour toute pondération transitive](fair-traversal/invariant-local-gain/README.md), vérifié indépendamment en Lean ; conjecture globale toujours ouverte.
+
+- [Geodesic Deletion : tous les graphes de Haar abéliens cubiques connexes, sans restriction de maille](geodesic-deletion/abelian-haar-cubic-all-girths/README.md), vérifié indépendamment en Lean.
