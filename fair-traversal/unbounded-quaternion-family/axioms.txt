@@ -1,0 +1,21 @@
+'GillibertFairTraversal.PairedPhysicalCatalogue.quaternion_vertex_transitive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.PairedPhysicalCatalogue.unbounded_quaternion_examples' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.PairedPhysicalCatalogue.no_dedekind_cayley_iso' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.PairedPhysicalCatalogue.no_bitranslation_iso' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.PairedPhysicalCatalogue.no_conjugation_invariant_cayley_iso' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.PairedPhysicalCatalogue.two_step_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.PairedPhysicalCatalogue.no_square_at_origin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
