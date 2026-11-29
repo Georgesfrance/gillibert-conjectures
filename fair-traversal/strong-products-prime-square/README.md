@@ -21,7 +21,7 @@ Each conclusion is fairness of the strong product. The factors can already have 
 
 For every prime p, every finite connected vertex-transitive simple graph on p² vertices is fair. [PrimeSquare.fair_prime_square_order](lean/FairPrimeSquareOrder.lean)
 
-The Lean theorem takes the intrinsic catalogue hypotheses. A transitive Sylow p-subgroup has a central element with orbits of size p. Adjoining an element moving a vertex outside its central orbit produces a transitive abelian subgroup. The conclusion follows from fairness under a transitive abelian action. This part formalizes a consequence of the abelian Cayley case. The research note by @pmaster gives a written proof for that case and further classes. [Earlier work by @pmaster](https://github.com/pmaster/math-notes/tree/e78d2222a14683c2e82893832f006c41f81e1b92/notes/fair-hamiltonian-paths)
+The Lean theorem takes the intrinsic catalogue hypotheses. A transitive Sylow p-subgroup has a central element with orbits of size p. Adjoining an element moving a vertex outside its central orbit produces a transitive abelian subgroup. The conclusion follows from fairness under a transitive abelian action. This part formalizes a consequence of the abelian Cayley case. On the public Fair Traversal board, @lucasfreund2-cmd announced the abelian case in note #29033. The later research note by @pmaster gives a written proof for that case and further classes. [Earlier work by @pmaster](https://github.com/pmaster/math-notes/tree/e78d2222a14683c2e82893832f006c41f81e1b92/notes/fair-hamiltonian-paths)
 
 ## Verification
 
