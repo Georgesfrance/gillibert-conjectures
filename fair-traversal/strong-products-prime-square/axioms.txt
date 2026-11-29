@@ -1,0 +1,10 @@
+'GillibertFairTraversal.StrongSnake.fair_strong_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.StrongSnake.fair_strong_equal_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.StrongSnake.Rectangular.fair_rectangular' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.StrongSnake.Rectangular.fair_of_odd_orders' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GillibertFairTraversal.StrongSnake.FiniteProduct.fair_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GillibertFairTraversal.PrimeSquare.fair_prime_square_order' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,12 @@
+import FairStrongSquare
+import FairStrongEqualDegree
+import FairStrongOddFiniteProduct
+import FairPrimeSquareOrder
+import FairStrongRectangularAssembly
+
+#print axioms GillibertFairTraversal.StrongSnake.fair_strong_square
+#print axioms GillibertFairTraversal.StrongSnake.fair_strong_equal_degree
+#print axioms GillibertFairTraversal.StrongSnake.Rectangular.fair_rectangular
+#print axioms GillibertFairTraversal.StrongSnake.Rectangular.fair_of_odd_orders
+#print axioms GillibertFairTraversal.StrongSnake.FiniteProduct.fair_odd
+#print axioms GillibertFairTraversal.PrimeSquare.fair_prime_square_order
